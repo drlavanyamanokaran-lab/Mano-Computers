@@ -66,7 +66,9 @@ main.wrap{padding-bottom:55px}
 @media(max-width:740px){.shop-heading{display:none}.shop-head-inner{min-height:60px}.shop-nav-inner{gap:14px}.shop-nav-inner>a,.shop-dropdown>a{font-size:12px;padding:12px 0}.shop-menu{min-width:175px}.new-hero-mark{display:none}.new-hero{padding:18px 0 22px}.catalog-head h2{font-size:21px}}
 .product .visual{position:relative;background:#f8fbff;overflow:hidden}
 .product .visual img{object-fit:contain;object-position:center;background:#f8fbff}
-.photo-status{position:absolute;top:9px;left:9px;right:9px;width:fit-content;max-width:calc(100% - 18px);z-index:2;background:#fffef5ed;border:1px solid #d8e6f4;border-radius:20px;padding:4px 9px;color:#314e73;font-size:10px;font-weight:700;line-height:1.25;box-shadow:0 2px 7px #112a4b15}
+.visual{flex-direction:column;gap:6px}
+.visual img{order:1;height:calc(100% - 27px);flex:1;min-height:0;object-fit:contain}
+.photo-status{position:static;order:2;max-width:100%;background:transparent;border:0;border-radius:0;padding:0 4px;color:#58708b;font-size:10px;font-weight:650;line-height:1.2;text-align:center;box-shadow:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 </style>
 </head>
 <body>
@@ -158,10 +160,25 @@ function cleanPhotoFallback(prefix){
   const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><defs><linearGradient id="w" x2="1" y2="1"><stop stop-color="${t[1]}"/><stop offset="1" stop-color="${t[2]}"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop stop-color="${t[0]}"/><stop offset="1" stop-color="#3c4856"/></linearGradient></defs><rect width="600" height="400" fill="#f8fafc"/><g transform="translate(82 32)"><path d="M30 14Q30 4 43 4H396Q410 4 410 18V262H30Z" fill="#25313f"/><rect x="40" y="14" width="360" height="237" fill="url(#w)"/><path d="M75 185Q140 28 345 36Q251 66 217 212Q180 260 75 185" fill="#fff" opacity=".23"/><path d="M45 264H402L451 316Q455 324 444 326H-6Q-20 324-11 314Z" fill="url(#b)"/><path d="M100 277H345L378 303H73Z" fill="#2c3846" opacity=".8"/><g stroke="#9faab9" opacity=".45">${Array.from({length:12},(_,i)=>'<path d="M'+(84+i*24)+' 279v21"/>').join('')}</g><path d="M164 307H284L291 318H155Z" fill="#9aa5ad" opacity=".5"/></g></svg>`;
   return 'data:image/svg+xml;charset=UTF-8,'+encodeURIComponent(svg);
 }
+// Verified representative Lenovo-family photography, selected by model code/series.
+// Do not apply one device photo to unrelated Lenovo series.
+const VERIFIED_LENOVO_SERIES_PHOTOS={
+  "83HX":"https://japon.vtexassets.com/arquivos/ids/225931/83HX00AFLM_3.jpg?v=639057463942430000", // IdeaPad Slim 5 14AKP10 family
+  "83JX":"https://p1-ofp.static.pub/ShareResource/optimized/pdp/yoga/yoga-slim-series/len101y0053/lenovo-yoga-slim-7i-gen-10-aura-edition-14-intel.hero.208e02195d80636b.png", // Yoga Slim 7i Aura 14ILL10
+  "83TD":"https://cdn.dwyn.ro/images/products/img_202508191322/332549/full/lenovo-laptop-2-in-1-lenovo-yoga-7-14akp10-amd-ryzen-ai-5-340-14-inch-touch-ram-16gb-ssd-512gb-amd-radeon-840m-windows-11-tidal-teal-946961.png" // Yoga 7 14AKP10 convertible family
+};
 function imageForProduct(p,key){
   const prefix=String(p.model||'').slice(0,4).toUpperCase();
   const modelPhotos=key==='slim3'?(MODEL_SERIES_PHOTOS[prefix]||[]):[];
   const illustration=svgData(key,p.name);
+  // Match a photographed series only to a product from that same series.
+  const verifiedSeriesPhoto=VERIFIED_LENOVO_SERIES_PHOTOS[prefix];
+  if(verifiedSeriesPhoto && ((prefix==='83HX' && key==='slim5')||
+      (prefix==='83JX' && key==='yogaSlim')||
+      (prefix==='83TD' && key==='yoga2in1'))){
+    return {src:verifiedSeriesPhoto,alternates:[],fallback:illustration,
+      label:'Representative Lenovo '+p.name+' series photo · appearance may vary by SKU',isPhoto:true};
+  }
   // Prioritise matching model SERIES pictures over unrelated family or retailer thumbnails.
   // An illustration is preferable to showing a photograph of another Lenovo model.
   if(key==='slim3'){
