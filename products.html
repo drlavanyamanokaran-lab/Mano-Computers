@@ -140,11 +140,10 @@ const FAMILY_PHOTOS={"slim3": "https://cdn.store-assets.com/s/752630/i/54406962.
 // 82XM = 15ABR8. Keep family picture for product lines without a verified close match.
 const MODEL_SERIES_PHOTOS={
   "82XQ": [
-    "https://saatec.ec/696-large_default/portatil-lenovo-15amn8-ideapad-slim-3-156.jpg",
+    "https://www.cdiscount.com/pdt2/m/f/r/1/700x700/82xq00emfr/rw/pc-portable-lenovo-ideapad-slim-3-15amn8-sans-wi.jpg",
     "https://mobileplanet.ua/uploads/product/2026-09-22/lenovo-ideapad-slim-3-15amn8-82xq01k5ra-1790026733-398421.webp"
   ],
   "82X7": [
-    "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_154559534?align=center&cdx=960&cdy=720&cox=0&coy=0&ex=960&ey=720&format=jpg&quality=80&resizesource=&sp=yes&strip=yes&trim=&unsharp=1.5x1+0.7+0.02&x=960&y=720",
     "https://www.myg.in/images/thumbnails/600/600/detailed/113/Lenovo-ideapad-slim-3-intel-core-i3-13th-gen-windows-11-home-laptop-82x700g3in-arctic-grey-8gb-512gb-Front-Left-View.png.png"
   ],
   "83K1": [
@@ -162,23 +161,38 @@ function cleanPhotoFallback(prefix){
 function imageForProduct(p,key){
   const prefix=String(p.model||'').slice(0,4).toUpperCase();
   const modelPhotos=key==='slim3'?(MODEL_SERIES_PHOTOS[prefix]||[]):[];
-  // We must not present a different tablet/monitor/gaming-laptop family as the exact product.
-  const familyImageKey=['lenovoTab','ideaTab','ideaTabPlus','tabPlus','ideaTabPro','yogaTab','monitor'].includes(key);
-  const isSpecificMonitor=p.group==='Monitors';
-  if(isSpecificMonitor){
-    // The existing catalogue has nine different monitor models, but only one generic
-    // L27-4C photograph. Avoid misidentifying other monitors as the L27-4C.
-    if(p.model==='L27-4C') return {src:FAMILY_PHOTOS.monitor,alternates:[],fallback:svgData('monitor',p.name),label:'Lenovo L27-4C product-family photo',isPhoto:true};
-    return {src:svgData('monitor',p.name),alternates:[],fallback:svgData('monitor',p.name),label:'Illustration: product photo awaiting model verification',isPhoto:false};
+  const illustration=svgData(key,p.name);
+  // Prioritise matching model SERIES pictures over unrelated family or retailer thumbnails.
+  // An illustration is preferable to showing a photograph of another Lenovo model.
+  if(key==='slim3'){
+    if(modelPhotos.length) return {
+      src:modelPhotos[0], alternates:modelPhotos.slice(1), fallback:cleanPhotoFallback(prefix),
+      label:'IdeaPad Slim 3 model-series image (appearance may vary by SKU)',isPhoto:true
+    };
+    return {src:illustration,alternates:[],fallback:illustration,
+      label:'IdeaPad Slim 3 illustration · photo pending model verification',isPhoto:false};
   }
-  if(familyImageKey){
-    // One shared Lenovo Idea Tab image cannot accurately represent every tablet series.
-    if(key==='ideaTab') return {src:FAMILY_PHOTOS.ideaTab,alternates:[],fallback:svgData(key,p.name),label:'Representative Idea Tab family photo',isPhoto:true};
-    return {src:svgData(key,p.name),alternates:[],fallback:svgData(key,p.name),label:'Illustration: exact product photo not verified',isPhoto:false};
+  if(p.group==='Monitors'){
+    if(p.model==='L27-4C') return {src:FAMILY_PHOTOS.monitor,alternates:[],
+      fallback:illustration,label:'Lenovo L27-4C product-series photo',isPhoto:true};
+    return {src:illustration,alternates:[],fallback:illustration,
+      label:'Monitor illustration · exact model photo pending',isPhoto:false};
   }
-  const sources=modelPhotos;
+  if(p.group==='Tablets'){
+    if(key==='ideaTab') return {src:FAMILY_PHOTOS.ideaTab,alternates:[],
+      fallback:illustration,label:'Representative Lenovo Idea Tab family photo',isPhoto:true};
+    return {src:illustration,alternates:[],fallback:illustration,
+      label:'Tablet illustration · exact model photo pending',isPhoto:false};
+  }
+  // These formerly reused a photo across different device designs (notably
+  // IdeaPad 2-in-1 vs Yoga 7). Do not misrepresent them as the same laptop.
+  const needsVerifiedPhoto=['convertible','yoga2in1','yogaSlim','tower','laptop'].includes(key);
+  if(needsVerifiedPhoto) return {src:illustration,alternates:[],fallback:illustration,
+    label:'Lenovo '+p.name+' illustration · exact model photo pending',isPhoto:false};
   const family=FAMILY_PHOTOS[key];
-  return {src:sources[0]||family||svgData(key,p.name),alternates:sources.slice(1),fallback:sources.length?cleanPhotoFallback(prefix):svgData(key,p.name),label:sources.length?'Representative model-series photo':'Representative Lenovo product-family photo',isPhoto:!!(sources.length||family)};
+  return {src:family||illustration,alternates:[],fallback:illustration,
+    label:family?'Representative Lenovo '+p.name+' family photo':'Model illustration · photo pending',
+    isPhoto:!!family};
 }
 function tryAlternateImage(img){
   let alternatives=[];
