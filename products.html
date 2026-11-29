@@ -163,7 +163,6 @@ function cleanPhotoFallback(prefix){
 // Verified representative Lenovo-family photography, selected by model code/series.
 // Do not apply one device photo to unrelated Lenovo series.
 const VERIFIED_LENOVO_SERIES_PHOTOS={
-  "83HX":"https://japon.vtexassets.com/arquivos/ids/225931/83HX00AFLM_3.jpg?v=639057463942430000", // IdeaPad Slim 5 14AKP10 family
   "83JX":"https://p1-ofp.static.pub/ShareResource/optimized/pdp/yoga/yoga-slim-series/len101y0053/lenovo-yoga-slim-7i-gen-10-aura-edition-14-intel.hero.208e02195d80636b.png", // Yoga Slim 7i Aura 14ILL10
   "83TD":"https://cdn.dwyn.ro/images/products/img_202508191322/332549/full/lenovo-laptop-2-in-1-lenovo-yoga-7-14akp10-amd-ryzen-ai-5-340-14-inch-touch-ram-16gb-ssd-512gb-amd-radeon-840m-windows-11-tidal-teal-946961.png" // Yoga 7 14AKP10 convertible family
 };
@@ -173,8 +172,7 @@ function imageForProduct(p,key){
   const illustration=svgData(key,p.name);
   // Match a photographed series only to a product from that same series.
   const verifiedSeriesPhoto=VERIFIED_LENOVO_SERIES_PHOTOS[prefix];
-  if(verifiedSeriesPhoto && ((prefix==='83HX' && key==='slim5')||
-      (prefix==='83JX' && key==='yogaSlim')||
+  if(verifiedSeriesPhoto && ((prefix==='83JX' && key==='yogaSlim')||
       (prefix==='83TD' && key==='yoga2in1'))){
     return {src:verifiedSeriesPhoto,alternates:[],fallback:illustration,
       label:'Representative Lenovo '+p.name+' series photo · appearance may vary by SKU',isPhoto:true};
