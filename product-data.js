@@ -398,14 +398,15 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11; Office 2024",
       "Warranty": "1 year with ADP"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/lenovo-83jx00epin.png",
+    "imageNote": "Official Yoga Slim 7 14ILL10 chassis image; exact model confirmed as this chassis. Colour and configuration may vary.",
     "expires": "2026-12-31",
     "offer": "",
     "subcategory": "Laptops",
     "manufacturerUrl": "https://psref.lenovo.com/Detail/Yoga_Slim_7_14ILL10?M=83JX00EPIN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Product/Yoga/Yoga_Slim_7_14ILL10"
   },
   {
     "brand": "Lenovo",
@@ -423,14 +424,15 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11; Office 2024",
       "Warranty": "1 year with ADP"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/lenovo-83jx00epin.png",
+    "imageNote": "Official Yoga Slim 7 14ILL10 chassis image; exact model confirmed as this chassis. Colour and configuration may vary.",
     "expires": "2026-12-31",
     "offer": "",
     "subcategory": "Laptops",
     "manufacturerUrl": "https://psref.lenovo.com/Detail/Yoga_Slim_7_14ILL10?M=83JX001LIN",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Product/Yoga/Yoga_Slim_7_14ILL10"
   },
   {
     "brand": "Lenovo",
@@ -549,14 +551,15 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11; Office 2024",
       "Warranty": "1 year with ADP"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/lenovo-83dv01k8in.png",
+    "imageNote": "Official LOQ 15IRX9 chassis image; exact model confirmed as this chassis. Colour and configuration may vary.",
     "expires": "2026-12-31",
     "offer": "Card EMI offer ₹10000 as printed; conditions apply",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://psref.lenovo.com/Detail/LOQ_15IRX9?M=83DV01K8IN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://www.lenovo.com/za/en/p/laptops/loq-laptops/lenovo-loq-15irx9/len101q0005"
   },
   {
     "brand": "Lenovo",
@@ -687,14 +690,15 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11; Office 2024",
       "Warranty": "1 year with ADP"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/lenovo-83f000bsin.png",
+    "imageNote": "Official Legion 5 15IAX10 chassis image; exact model confirmed as this chassis. Colour and configuration may vary.",
     "expires": "2026-12-31",
     "offer": "Card EMI offer ₹18000 as printed; conditions apply",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://psrefstuff.lenovo.com/Detail/legion_5_15iax10?M=83F000BSIN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Product/Legion/Legion_5_15IAX10"
   },
   {
     "brand": "Lenovo",
