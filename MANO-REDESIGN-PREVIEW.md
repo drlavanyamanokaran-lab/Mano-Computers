@@ -8,7 +8,7 @@ Pure JavaScript checks: 183 unique brand/model IDs; all 183 canonical detail lin
 
 ## Before production
 - Historical listed prices are not approved selling prices. Confirm current retail price, tax treatment, warranty and availability.
-- 7 exact photos absent; 23 series/uncertain photos intentionally omitted from the new shop. 123 model-linked photos still need visual/load/usage review (including old Brother listings). 30 model-matched source photos still require final rights/load check. Legacy photo review remains in photo-review.html.
+- 5 exact photos absent; 23 series/uncertain photos intentionally omitted from the new shop. 125 model-linked photos still need visual/load/usage review (including old Brother listings). 30 model-matched source photos still require final rights/load check. Two further source photos were visually checked on exact model pages (83UR009JIN and X1607CA-MB350WS). Other missing items require confirmed full model IDs or source photographs. Legacy photo review remains in photo-review.html.
 - Accessories/components/networking/CCTV have no verified model rows in this catalogue. Import real inventory, not competitor data. No sales history or approved offers supplied; bestsellers are not represented as sales.
 - WhatsApp share generates exact model, configuration and canonical product URL; recipient-phone confirmation is required before changing it to a direct-chat link.
 - The staff CSV tool (staff-catalogue.html) validates public catalogue changes and exports a review JSON; no live write, no auth credentials, no dealer or cost data. Do not use as a production admin panel. Central updates require secure staff authentication, authorisation and a server-side write workflow.
