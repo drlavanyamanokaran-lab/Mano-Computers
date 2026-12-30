@@ -1,77 +1,36 @@
-# Mano Computers catalogue verification — 30 December 2026
+# Mano Computers catalogue audit — 30 December 2026
 
-216 preserved records; 57 additional official manufacturer product/family photographs; 177 pictured, 39 unresolved. No generic or AI product substitutions. Model-family images carry explicit finish/configuration notes. Exact variant imagery is not implied.
+All 216 records retained. 38 of 39 outstanding image entries have a sourced exact-model or explicitly labelled family photo, stored locally. 215/216 now have an image; one unconfirmed SKU (83UG00HIN) remains without a photograph. No generated product imagery. Two monitor photos are rear/port views. Some photos depict the shared chassis rather than SKU accessories or finish.
 
-| Brand | Products | Pictured | Manufacturer reference | Manufacturer fields verified | Date-current customer price |
-|---|---:|---:|---:|---:|---:|
-| Lenovo | 77 | 54 | 56 | 15 | 42 |
-| ASUS | 55 | 53 | 51 | 46 | 0 |
-| HP | 17 | 7 | 5 | 0 | 16 |
-| Epson | 33 | 30 | 31 | 16 | 0 |
-| Brother | 34 | 33 | 32 | 27 | 0 |
-| Total | 216 | 177 | 175 | 104 | 58 |
+## Price verification
 
-Prices: 42 dated through 31 December 2026, 16 from the 30 December 2026 customer price list, 143 historical and 15 expired. All 216 retain original catalogue price and provenance; 158 require quotation rather than representing a verified current selling price. Manufacturer/retailer prices are not Mano-approved selling prices. Availability remains enquiry-based. No prices inferred, no model records removed. The model-level field verification column means some fields, not every technical attribute, were verified. See CATALOGUE-AUDIT.csv for each record and discrepancies.
+58 records have date-current customer pricing evidence (42 Lenovo brochure entries valid through December 31 and 16 HP from supplied January 2027 customer price sheets dated December 30). 143 historic and 15 expired entries are still reference prices only. Current Mano-approved selling prices cannot be independently derived from competing retailers. Prices remain unchanged. Expired offers are not shown as active. All values are labelled by evidence status; the quote cart requests current confirmation.
 
-## Unresolved photos
-- Lenovo 83K101LLIN — IdeaPad Slim 3
-- Lenovo 82XM01C9IN — IdeaPad Slim 3
-- Lenovo 83HX00DCIN — IdeaPad Slim 5
-- Lenovo 83S000JCIN — LOQ Essential
-- Lenovo 83S000FPIN — LOQ Essential
-- Lenovo 83S000GLIN — LOQ Essential
-- Lenovo 83LY0105IN — Legion 5
-- Lenovo 90XS007LIN — iC3 Tower
-- Lenovo 90XW008YIN — iC3 Tower
-- Lenovo Legion 24 — Legion 24
-- Lenovo Legion 27 — Legion 27
-- Lenovo R27QC — Lenovo R27QC
-- Lenovo ZAFR0900IN — Idea Tab
-- Lenovo ZAFM0706IN — Idea Tab
-- Lenovo ZAFM0746IN — Idea Tab
-- ASUS UX3407QA-QD259WS — Zenbook A14 OLED
-- ASUS FA607NUQ-RL208W — TUF Gaming A16
-- HP 16-AM0277TX — HP OMEN 16-AM0277TX
-- Epson Epson L130 — Epson L130
-- Epson L3311 — L3311
-- Epson Epson L3352 — Epson L3352
-- Brother DCP 230 — DCP 230
-- HP Victus 15-FB3359AX — HP Victus 15-FB3359AX
-- HP 15-FA2554TX — HP Victus 15-FA2554TX
-- HP 15-FA2190TX — HP Victus 15-FA2190TX
-- HP 15-FB3120AX — HP Victus 15-FB3120AX
-- HP 15-FA2504TX — HP Victus 15-FA2504TX
-- HP 15-FB3118AX — HP Victus 15-FB3118AX
-- HP 15-FA2495TX — HP Victus 15-FA2495TX
-- Lenovo 83K101MFIN — IdeaPad Slim 3
-- Lenovo 83UG00HIN — IdeaPad 5 2-in-1
-- Lenovo 83QM0048IN — Yoga Slim 7
-- Lenovo 83JG00H11N — LOQ
-- Lenovo 83RW004JIN — Legion 5
-- Lenovo L24-4R — Lenovo L24-4R
-- Lenovo L27-4r — Lenovo L27-4r
-- Lenovo ZAFM0782IN — Idea Tab
-- HP 15-FA2303TX — HP Victus 15-FA2303TX
-- HP 15-FA2315TX — HP Victus 15-FA2315TX
+## Specification verification
 
-## Review notes
-- Lenovo 83HX00DCIN: Processor/display conflict with prior verified 83HX00DCIN specifications; confirm exact configuration.
-- Lenovo 90XS007LIN: Catalogue advertises three years; manufacturer base warranty is one year. Extended coverage must be confirmed with Mano.
-- Lenovo 91CF003JIN: Catalogue advertises three years; manufacturer base warranty is one year. Extended coverage must be confirmed with Mano.
-- Lenovo D22-39: Repeated part number across five monitor models; verify exact SKU
-- Lenovo L22-42: Repeated part number across five monitor models; verify exact SKU
-- Lenovo ZAFM0746IN: Source poster says 11.5 inches; exact SKU PSREF states 11 inches. Manufacturer size displayed.
-- ASUS UX3407QA-QD259WS: Catalogue colour wording differs from the exact ASUS listing (Iceland Gray).
-- Epson Epson L3310: Original listing grouped variant models; confirm price and specs per variant.
-- Epson L3311: Original listing grouped variant models; confirm price and specs per variant.
-- Epson Epson L3352: Original listing grouped variant models; confirm price and specs per variant.
-- Epson L3350: Original listing grouped variant models; confirm price and specs per variant.
-- Epson Epson L5290: Original listing grouped variant models; confirm price and specs per variant.
-- Epson L5390: Original listing grouped variant models; confirm price and specs per variant.
-- Lenovo 83RR00RSIN: Transcribed model/processor from brochure; verify part number against distributor.
-- Lenovo 83UG00HIN: Transcribed model/processor from brochure; verify part number against distributor.
-- Lenovo 83DX00HPIN: Transcribed model/processor from brochure; verify part number against distributor.
-- Lenovo 83JG00H11N: Transcribed model/processor from brochure; verify part number against distributor.
-- Lenovo D20-39: Repeated part number across five monitor models; verify exact SKU
-- Lenovo L24-4R: Repeated part number across five monitor models; verify exact SKU
-- Lenovo L27-4r: Repeated part number across five monitor models; verify exact SKU
+The new review checks all 39 unresolved photo records individually against manufacturer, distributor, and retailer sources where available. A source does not establish every specification; ambiguous values are disclosed, not invented. Exact SKU, RAM, finish, warranty and GPU conflicts remain as noted in the record. Earlier verification results retained. See the complete row-level audit CSV.
+
+| Model | New image | Specification status |
+|---|---|---|
+| 82XM01C9IN | Sourced photo | Core specifications corroborated by exact-model distributor (manufacturer confirmation pending) |
+| 83HX00DCIN | Sourced photo | Exact manufacturer model reference; CPU and display corroborated by exact-SKU listing |
+| 83S000JCIN | Sourced photo | Manufacturer fields verified; remaining details from catalogue |
+| 83S000GLIN | Sourced photo | Exact-SKU specification document found on third-party host; manufacturer direct confirmation pending |
+| 83LY0105IN | Sourced photo | Exact SKU manufacturer listing found; GPU conflict flagged |
+| 90XW008YIN | Sourced photo | Exact model distributor corroborates CPU, memory and storage; bundle warranty unresolved |
+| ZAFM0706IN | Sourced photo | Exact manufacturer SKU confirms 11-inch, 8 GB, 256 GB, 5G and pen |
+| ZAFM0782IN | Sourced photo | Exact SKU retailer confirms key specifications; direct manufacturer confirmation pending |
+| FA607NUQ-RL208W | Sourced photo | Exact model reference; display resolution based on official model family, remaining configuration from brochure |
+| 16-AM0277TX | Sourced photo | Exact model retailer corroborated major fields; colour conflict flagged |
+| Epson L3352 | Sourced photo | Manufacturer fields verified; Epson page itself contains conflicting speed figures, disclosed |
+| DCP 230 | Sourced photo | Manufacturer DCP-T230 specifications verified; catalogue uses shorthand model |
+| Victus 15-FB3359AX | Sourced photo | Exact retailer corroborates core specifications; manufacturer direct confirmation pending |
+| 15-FA2554TX | Sourced photo | Exact distributor corroborates core specifications; colour conflict flagged |
+| 15-FA2190TX | Sourced photo | Exact retailer corroborates core specifications; colour conflict flagged |
+| 15-FA2495TX | Sourced photo | Exact retailer corroborates core specifications; manufacturer direct confirmation pending |
+| 83UG00HIN | Pending | Printed SKU unresolved; no matching exact chassis photograph found. Brochure specifications only. |
+| 83JG00H11N | Sourced photo | Printed SKU unresolved; manufacturer 83JG model-family exists, exact configuration not independently established |
+| 83RW004JIN | Sourced photo | Exact manufacturer SKU and major fields corroborated; remaining details from catalogue |
+| L24-4R | Sourced photo | Manufacturer model specifications verified; exact printed part number needs confirmation |
+| L27-4r | Sourced photo | Manufacturer model specifications verified; exact printed part number needs confirmation |
+| 15-FA2315TX | Sourced photo | Exact distributor corroborates CPU, storage and model; RAM conflict flagged |

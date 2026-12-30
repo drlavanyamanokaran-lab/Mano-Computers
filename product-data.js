@@ -70,12 +70,13 @@ window.MANO_CATALOGUE = [
       "Display": "15.3-inch IPS",
       "Software / other": "Windows 11 · Office 2024"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im2-ideapad15irh10-1.png",
+    "imageNote": "IdeaPad Slim 3 15IRH10 (83K1) family. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Everyday laptops",
     "priceVerification": "Historical source price — current quotation required",
     "manufacturerUrl": "https://pcsupport.lenovo.com/in/en/products/laptops-and-netbooks/ideapad-s-series-netbooks/ideapad-slim-3-15irh10/83k1/83k101llin",
-    "verification": "Exact model manufacturer reference found"
+    "verification": "Exact model manufacturer reference found",
+    "imageSource": "https://gearvn.com/products/laptop-lenovo-ideapad-slim-3-15irh10-83k1000jvn?srsltid=AfmBOoob0rlxLvHjLMm7RVU0ZcZvxaO30pVfRRIo3CXqHDieSNZH-PP8"
   },
   {
     "brand": "Lenovo",
@@ -138,15 +139,19 @@ window.MANO_CATALOGUE = [
       "Storage": "512GB",
       "Display": "15.6\" Full HD",
       "Software": "Windows 11; Office 2024",
-      "Warranty": "1 year with ADP"
+      "Warranty": "1 year with ADP",
+      "Graphics": "Integrated AMD Radeon",
+      "Colour": "Arctic Grey"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-click-82xm01c9in-0.png",
+    "imageNote": "Exact model distributor photograph. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "expires": "2026-12-31",
     "offer": "",
     "subcategory": "Laptops",
     "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
-    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
+    "verification": "Core specifications corroborated by exact-model distributor (manufacturer confirmation pending)",
+    "imageSource": "https://www.redingtononline.com/_next/image?q=75&url=https%3A%2F%2Funbxd-pim-assets.s3.us-east-1.amazonaws.com%2Fimages%2Fcc8dcdfa06aa8325038897985e80cf08%2F1784722503%2FLHNB000780_1.webp&w=1920",
+    "specificationSource": "https://www.redingtononline.com/82xm01c9in-r7-ip3-5825u-16-512-15-6-lhnb000780"
   },
   {
     "brand": "Lenovo",
@@ -227,22 +232,24 @@ window.MANO_CATALOGUE = [
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
     "source": "Lenovo Thin & Light poster",
     "specs": {
-      "Processor": "Ryzen AI 5 350",
+      "Processor": "AMD Ryzen AI 5 330 (exact-SKU retailer listing)",
       "Memory": "16GB",
       "Storage": "512GB",
-      "Display": "14\" Full HD",
+      "Display": "14-inch WUXGA (1920 × 1200) IPS",
       "Software": "Windows 11; Office 2024",
       "Warranty": "1 year with ADP"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im2-83hx-1.png",
+    "imageNote": "IdeaPad Slim 5 14AKP10 (83HX) family. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "expires": "2026-12-31",
     "offer": "",
     "review": "Processor/display conflict with prior verified 83HX00DCIN specifications; confirm exact configuration.",
     "subcategory": "Laptops",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/laptops/ideapad/ideapad-s-series/lenovo-ideapad-slim-5-gen-10-14-inch-amd/83hx00dcin",
-    "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "verification": "Exact manufacturer model reference; CPU and display corroborated by exact-SKU listing",
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://www.clicknet.com.my/product-page/lenovo-ideapad-slim-5-14akp10-83hx0094mj-83hx0095mj-laptop-ai-5-330-16gb-512gb",
+    "specificationSource": "https://pricehistory.app/p/lenovo-ideapad-slim-5-amd-ryzen-ai-XaZhKF2h"
   },
   {
     "brand": "Lenovo",
@@ -463,17 +470,20 @@ window.MANO_CATALOGUE = [
     "source": "products.html",
     "specs": {
       "Processor": "AMD Ryzen 5 7535HS",
-      "Memory": "16 GB",
-      "Storage": "512 GB NVMe",
+      "Memory": "16 GB DDR5-4800",
+      "Storage": "512 GB PCIe 4.0 NVMe SSD",
       "Display": "15.6-inch IPS 144Hz",
-      "Software / other": "NVIDIA RTX 3050 6 GB · Windows 11 · Office 2024"
+      "Software / other": "NVIDIA RTX 3050 6 GB · Windows 11 · Office 2024",
+      "Graphics": "NVIDIA RTX 3050 6 GB GDDR6 (65 W)",
+      "Colour": "Luna Grey"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im2-loqe-2.png",
+    "imageNote": "Official LOQ 15ARP10E (83S0) family. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://psrefstuff.lenovo.com/Detail/LOQ_15ARP10E?M=83S000JCIN",
-    "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Historical source price — current quotation required"
+    "verification": "Manufacturer fields verified; remaining details from catalogue",
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://psref.lenovo.com/Product/LOQ_15ARP10E"
   },
   {
     "brand": "Lenovo",
@@ -505,12 +515,13 @@ window.MANO_CATALOGUE = [
       "Manufacturer base warranty": "1 year courier/carry-in",
       "Manufacturer warranty upgrade": "1 year ADP and onsite upgrade"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im2-loqe-2.png",
+    "imageNote": "Official LOQ 15ARP10E (83S0) family. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://psref.lenovo.com/Detail/?M=83S000FPIN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://psref.lenovo.com/Product/LOQ_15ARP10E"
   },
   {
     "brand": "Lenovo",
@@ -522,16 +533,20 @@ window.MANO_CATALOGUE = [
     "source": "products.html",
     "specs": {
       "Processor": "AMD Ryzen 7 7735HS",
-      "Memory": "16 GB",
-      "Storage": "512 GB NVMe",
+      "Memory": "16 GB DDR5-4800",
+      "Storage": "512 GB PCIe 4.0 NVMe SSD",
       "Display": "15.6-inch IPS 144Hz",
-      "Software / other": "NVIDIA RTX 4050 6 GB · Windows 11 · Office 2024"
+      "Software / other": "NVIDIA RTX 4050 6 GB · Windows 11 · Office 2024",
+      "Graphics": "NVIDIA RTX 4050 6 GB GDDR6 (65 W)",
+      "Colour": "Luna Grey"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im2-loqe-2.png",
+    "imageNote": "Official LOQ 15ARP10E (83S0) family. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Gaming laptops",
     "priceVerification": "Historical source price — current quotation required",
-    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
+    "verification": "Exact-SKU specification document found on third-party host; manufacturer direct confirmation pending",
+    "imageSource": "https://psref.lenovo.com/Product/LOQ_15ARP10E",
+    "specificationSource": "https://www.scribd.com/document/1103870274/LOQ-15ARP10E-83S000GLIN-Specification-20261104061017-pdf"
   },
   {
     "brand": "Lenovo",
@@ -666,18 +681,20 @@ window.MANO_CATALOGUE = [
       "Processor": "Intel i7 13650HX",
       "Memory": "16GB",
       "Storage": "512GB",
-      "Display": "15.3\" IPS 165Hz",
-      "Graphics": "8GB RTX 5050",
+      "Display": "15.3-inch IPS 165 Hz (brochure; exact panel not confirmed)",
+      "Graphics": "RTX 5060 8 GB per Lenovo; Mano brochure says RTX 5050 — confirm before sale",
       "Software": "Windows 11; Office 2024",
       "Warranty": "1 year with ADP"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-extra-83ly-1.png",
+    "imageNote": "Legion 5 15IRX10 (83LY) family. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "expires": "2026-12-31",
     "offer": "Card EMI offer ₹18000 as printed; conditions apply",
     "subcategory": "Gaming laptops",
     "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
-    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
+    "verification": "Exact SKU manufacturer listing found; GPU conflict flagged",
+    "imageSource": "https://www.foxtrot.com.ua/uk/shop/noutbuki-lenovo-legion-5-15irx10-83ly00f0ra.html",
+    "manufacturerUrl": "https://www.lenovo.com/in/en/p/laptops/legion-laptops/legion-5-series/lenovo-legion-5i-gen-10-15-inch-intel/len101g0042"
   },
   {
     "brand": "Lenovo",
@@ -807,14 +824,15 @@ window.MANO_CATALOGUE = [
       "Warranty": "3 years advertised in Mano brochure; confirm extended coverage",
       "Security": "Firmware TPM 2.0"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im2-90xs-1.png",
+    "imageNote": "IdeaCentre Tower 08IRR9 (90XS) family; monitor and accessories not shown. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "expires": "2026-12-31",
     "subcategory": "Desktops",
     "manufacturerUrl": "https://psref.lenovo.com/Detail/IdeaCentre/IdeaCentre_Tower_08IRR9?M=90XS007LIN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
     "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
-    "review": "Catalogue advertises three years; manufacturer base warranty is one year. Extended coverage must be confirmed with Mano."
+    "review": "Catalogue advertises three years; manufacturer base warranty is one year. Extended coverage must be confirmed with Mano.",
+    "imageSource": "https://elenovo.pl/lenovo-ideacentre-tower-08irr9-intel-core-i5-14400-32-gb-1tb-ssd-1"
   },
   {
     "brand": "Lenovo",
@@ -830,15 +848,18 @@ window.MANO_CATALOGUE = [
       "Storage": "512GB",
       "Display": "21.5\" D22-39",
       "Accessories": "Wired keyboard & mouse",
-      "Software": "Windows 11",
-      "Warranty": "3 years"
+      "Software": "Windows 11 Home; Office Home 2024 (distributor)",
+      "Warranty": "3 years advertised in Mano brochure; exact distributor lists 1 year, extended coverage unconfirmed",
+      "Colour": "Cloud Grey"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-finalimgs-0.png",
+    "imageNote": "Official IdeaCentre Tower Gen 9 (90XW) family; monitor and accessories not shown. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "expires": "2026-12-31",
     "subcategory": "Desktops",
     "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
-    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
+    "verification": "Exact model distributor corroborates CPU, memory and storage; bundle warranty unresolved",
+    "imageSource": "https://www.lenovo.com/in/en/p/desktops/ideacentre/500-series/lenovo-ideacentre-tower-gen-9-8l%2C-intel/90xwcto1wwin1",
+    "specificationSource": "https://gbssystems.in/products/lenovo-ideacentre-90xw008yin-i5-13420h-8gb-512gb-win-11-home-mso-home-2024-cloud-grey-1-year-warranty-desktop"
   },
   {
     "brand": "Lenovo",
@@ -963,12 +984,13 @@ window.MANO_CATALOGUE = [
       "Display": "23.8-inch",
       "Software / other": ""
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im2-legion24-1.png",
+    "imageNote": "Legion 24-10 monitor family, exact part number not confirmed. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Monitors",
     "manufacturerUrl": "https://psref.lenovo.com/Detail/Lenovo_Legion_24_10?M=68C4GAC4LA",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://www.dateks.lv/en/cenas/lcd-monitori/1282107-lenovo-legion-24-10-23-8-"
   },
   {
     "brand": "Lenovo",
@@ -1030,12 +1052,13 @@ window.MANO_CATALOGUE = [
       "Display": "27-inch",
       "Software / other": ""
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im2-legion27-0.jpg",
+    "imageNote": "Official Legion 27-10 monitor family, exact part number not confirmed. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Monitors",
     "manufacturerUrl": "https://psref.lenovo.com/Product/Lenovo_Monitors/Legion_27_10_Monitor",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://www.lenovo.com/lv/lv/p/monitors/legion/lenovo-legion-27-10-monitor/mong0007"
   },
   {
     "brand": "Lenovo",
@@ -1052,12 +1075,13 @@ window.MANO_CATALOGUE = [
       "Display": "27-inch",
       "Software / other": ""
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im2-r27qc-2.png",
+    "imageNote": "Official Legion R27qc-30 monitor family. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Monitors",
     "manufacturerUrl": "https://psref.lenovo.com/Detail/Legion_R27qc_30_Monitor?M=67C6GAC2IN",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://www.lenovo.com/us/en/p/accessories-and-software/monitors/gaming/67c6gac2us?srsltid=AfmBOorRN3wtuKyCkqcqTf_UxFq3qdOnhrOfN33euc6AdIe50y3F0BrW"
   },
   {
     "brand": "Lenovo",
@@ -1175,14 +1199,15 @@ window.MANO_CATALOGUE = [
       "Power adapter": "20 W",
       "Manufacturer base warranty": "1 year carry-in"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-finalimgs-1.png",
+    "imageNote": "Idea Tab 11-inch Luna Grey family, accessories not shown. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-idea-tab/zafr0900in?CID=in%3Aemail%3Aox1s7j&bc_pid=WkFGUjA5MDBJTg%3D%3D&bvstate=pg%3A6%2Fct%3Ar",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Expired source — quotation required"
+    "priceVerification": "Expired source — quotation required",
+    "imageSource": "https://www.medion.com/de/shop/p/tablets-geraete-lenovo-idea-tab-11-5g-128-gb-luna-grey-tb336fu-30042718A1"
   },
   {
     "brand": "Lenovo",
@@ -1197,21 +1222,22 @@ window.MANO_CATALOGUE = [
       "Memory": "8GB",
       "Storage": "256GB",
       "Battery": "7040mAh",
-      "Display": "11.5\" 2.5K",
+      "Display": "11-inch 2560 × 1600 IPS touchscreen",
       "Camera": "8MP + 5MP",
       "Software": "Android 15",
       "Network": "5G + Wi-Fi",
       "Accessories": "Tab Pen",
       "Warranty": "1 year"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-finalimgs-1.png",
+    "imageNote": "Idea Tab 11-inch Luna Grey family, accessories not shown. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-idea-tab/zafm0706in?CID=in%3Aemail%3A2gbyd0&bc_pid=WkFGTTA3MDZJTg%3D%3D&bvstate=pg%3A6%2Fct%3Ar",
-    "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Expired source — quotation required"
+    "verification": "Exact manufacturer SKU confirms 11-inch, 8 GB, 256 GB, 5G and pen",
+    "priceVerification": "Expired source — quotation required",
+    "imageSource": "https://www.medion.com/de/shop/p/tablets-geraete-lenovo-idea-tab-11-5g-128-gb-luna-grey-tb336fu-30042718A1"
   },
   {
     "brand": "Lenovo",
@@ -1238,15 +1264,16 @@ window.MANO_CATALOGUE = [
       "Speakers": "4 speakers with Dolby Atmos",
       "Voice calls": "Supported"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-finalimgs-1.png",
+    "imageNote": "Idea Tab 11-inch Luna Grey family, accessories not shown. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://psrefstuff.lenovo.com/Detail/Idea_Tab?M=ZAFM0746IN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
     "priceVerification": "Expired source — quotation required",
-    "review": "Source poster says 11.5 inches; exact SKU PSREF states 11 inches. Manufacturer size displayed."
+    "review": "Source poster says 11.5 inches; exact SKU PSREF states 11 inches. Manufacturer size displayed.",
+    "imageSource": "https://www.medion.com/de/shop/p/tablets-geraete-lenovo-idea-tab-11-5g-128-gb-luna-grey-tb336fu-30042718A1"
   },
   {
     "brand": "Lenovo",
@@ -2048,13 +2075,14 @@ window.MANO_CATALOGUE = [
       "Warranty": "1 year manufacturer limited warranty",
       "Accessories": "65W USB-C adapter, sleeve, user guide"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-extra-asusgrey-0.png",
+    "imageNote": "Official ASUS Zenbook A14 UX3407 grey family. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Zenbook laptops",
     "manufacturerUrl": "https://in.store.asus.com/ai-powered-light-weight-laptop-asus-zenbook-a14-ux3407qa-qd259ws.html",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
     "priceVerification": "Historical source price — current quotation required",
-    "review": "Catalogue colour wording differs from the exact ASUS listing (Iceland Gray)."
+    "review": "Catalogue colour wording differs from the exact ASUS listing (Iceland Gray).",
+    "imageSource": "https://vn.store.asus.com/laptop-ai-asus-zenbook-a14-ux3407-copilot-pc.html"
   },
   {
     "brand": "ASUS",
@@ -2278,14 +2306,22 @@ window.MANO_CATALOGUE = [
     "priceNote": "November 2026 reference SRP, not current showroom price",
     "source": "asus.html",
     "specs": {
-      "Configuration (brochure)": "R7 170/RTX4050 6GB/DDR5 8GB/512GB PCIE G4 SSD/16\" FHD 144Hz 300nits/Backlit Keyboard 1-Zone RGB/56WHrs///MECHA GRAY"
+      "Configuration (brochure)": "R7 170/RTX4050 6GB/DDR5 8GB/512GB PCIE G4 SSD/16\" FHD 144Hz 300nits/Backlit Keyboard 1-Zone RGB/56WHrs///MECHA GRAY",
+      "Processor": "AMD Ryzen 7 170",
+      "Memory": "8 GB DDR5",
+      "Storage": "512 GB PCIe 4.0 SSD",
+      "Graphics": "NVIDIA RTX 4050 6 GB",
+      "Display": "16-inch FHD+ (1920 × 1200), 144 Hz (manufacturer family; refresh rate per brochure)",
+      "Battery": "56 Wh (brochure)",
+      "Colour": "Mecha Grey (brochure)"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im2-asusa16-0.png",
+    "imageNote": "ASUS TUF A16 FA607NUQ family. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://in.store.asus.com/gaming-laptop-asus-tuf-gaming-a16-fa607nuq-rl208w.html",
-    "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Historical source price — current quotation required"
+    "verification": "Exact model reference; display resolution based on official model family, remaining configuration from brochure",
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://www.technopark.ru/noutbuki-asus-tuf-gaming-a16-fa607nuq-ws73/"
   },
   {
     "brand": "ASUS",
@@ -2627,20 +2663,23 @@ window.MANO_CATALOGUE = [
       "Processor": "Core 7-240H",
       "Memory": "24GB DDR5",
       "Storage": "1TB SSD",
-      "Display": "16\" Full HD IPS",
+      "Display": "16-inch IPS 1920 × 1200, 165 Hz (exact retailer)",
       "Graphics": "8GB RTX 5050",
       "Accessories": "Backlit; Mica; no bag",
       "Software": "Windows 11 Home; MS Office H&S 2024",
-      "Warranty": "1 year onsite"
+      "Warranty": "1 year onsite",
+      "Colour": "Shadow Black per retailer; Mica per supplied brochure — confirm finish"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im-omen-0.png",
+    "imageNote": "Exact model retailer photograph; finish may differ from brochure. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://h30434.www3.hp.com/t5/Gaming-Notebooks/my-new-hp-omen-16-am0277tx-touchpad-seems-to-be-loose/m-p/9520793/highlight/true",
-    "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "verification": "Exact model retailer corroborated major fields; colour conflict flagged",
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "imageSource": "https://www.croma.com/hp-omen-16-am0277tx-intel-core-7-gaming-laptop-24gb-1tb-ssd-windows-11-home-8gb-graphics-16-inch-165-hz-2k-ips-display-nvidia-geforce-rtx-5050-ms-office-home-2024-shadow-black-2-43-kg-/p/318671",
+    "specificationSource": "https://www.croma.com/searchB?q=16-am0277tx"
   },
   {
     "brand": "Epson",
@@ -2660,12 +2699,13 @@ window.MANO_CATALOGUE = [
       "Scanning": "Not available",
       "Copying": "Not available"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-click-epson-l130-0.png",
+    "imageNote": "Official Epson L130 product photograph. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Colour EcoTank",
     "priceVerification": "Historical source price — current quotation required",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "manufacturerUrl": "https://mediaserver.goepson.com/ImConvServlet/imconv/2a5aa5df97e934b4597f937d21e47845a344b9fb/original?assetDescr=L130#page=4"
+    "manufacturerUrl": "https://mediaserver.goepson.com/ImConvServlet/imconv/2a5aa5df97e934b4597f937d21e47845a344b9fb/original?assetDescr=L130#page=4",
+    "imageSource": "https://mediaserver.goepson.com/adaptivemedia/rendition?assetDescr=L130&clid=SAPDAM&id=d19c0fd181c869a4d17636e23c33d5bc5b222897&prclid=banner&prid=1200Wx1200H&vid=d19c0fd181c869a4d17636e23c33d5bc5b222897"
   },
   {
     "brand": "Epson",
@@ -2703,13 +2743,14 @@ window.MANO_CATALOGUE = [
       "Ink / toner yield": "Up to 7,500 colour pages",
       "Borderless": "Up to 4R"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-click-l3311-0.png",
+    "imageNote": "Official Epson product-page photograph; manufacturer uses shared series image. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "review": "Original listing grouped variant models; confirm price and specs per variant.",
     "subcategory": "Colour EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L3311-A4-All-in-One-Ink-Tank-Printer%28Amazon-Exclusive%29/p/C11CL61506",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://mediaserver.goepson.com/adaptivemedia/rendition?assetDescr=L3313&clid=SAPDAM&id=8f230ad02725f57646eedf802b462320012f3773&prclid=banner&prid=1200Wx1200H&vid=8f230ad02725f57646eedf802b462320012f3773"
   },
   {
     "brand": "Epson",
@@ -2721,22 +2762,23 @@ window.MANO_CATALOGUE = [
     "source": "epson.html",
     "specs": {
       "Configuration": "Print, scan, copy, Wi-Fi",
-      "Warranty": "30,000 pages or 1 year",
+      "Warranty": "1 year or 50,000 pages, whichever is earlier",
       "Printing technology": "Piezoelectric on-demand inkjet",
       "Print resolution": "5760 × 1440 dpi",
-      "Print speed": "ISO 11 ipm black / 6 ipm colour; draft 33 / 15 ppm",
+      "Print speed": "Epson detailed ISO spec: 11 black / 6 colour ipm; overview states 10 / 5 ipm — confirm exact rating",
       "Duplex": "No automatic duplex",
       "Scanning": "CIS flatbed, 1200 × 2400 dpi optical",
       "Ink / toner yield": "003 ink; 4,700 black / 7,500 composite colour pages (manufacturer estimate)",
       "Mobile printing": "Mopria, Apple AirPrint, Epson Smart Panel"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-click-epson-l3352-0.png",
+    "imageNote": "Official Epson product-page photograph; manufacturer uses shared series image. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "review": "Original listing grouped variant models; confirm price and specs per variant.",
     "subcategory": "Colour EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L3352-A4-Wi-Fi-All-in-One-Ink-Tank-Printer-%28Amazon-Exclusive%29/p/C11CL62509",
-    "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Historical source price — current quotation required"
+    "verification": "Manufacturer fields verified; Epson page itself contains conflicting speed figures, disclosed",
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://mediaserver.goepson.com/adaptivemedia/rendition?assetDescr=3313Front&clid=SAPDAM&id=d175fca2666538f56626f524a95c03247f17c500&prclid=banner&prid=1200Wx1200H&vid=d175fca2666538f56626f524a95c03247f17c500"
   },
   {
     "brand": "Epson",
@@ -3338,14 +3380,18 @@ window.MANO_CATALOGUE = [
     "source": "brother.html",
     "specs": {
       "Features": "Print, Scan, Copy",
-      "Warranty": "1 year / 30,000 pages",
-      "Model note": "Model text preserved as printed in supplied price list; please reconfirm complete SKU before ordering."
+      "Warranty": "1 year or 30,000 pages, whichever is earlier",
+      "Model note": "Supplier shorthand DCP 230; official model DCP-T230",
+      "Functions": "Print, scan, copy",
+      "Print speed": "Up to 16 black / 9 colour ipm"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-click-dcp-230-0.png",
+    "imageNote": "Official Brother DCP-T230 photograph; supplier shorthand DCP 230. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Ink Tank Printers",
     "priceVerification": "Historical source price — current quotation required",
-    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
+    "verification": "Manufacturer DCP-T230 specifications verified; catalogue uses shorthand model",
+    "imageSource": "https://www.brother.in/-/media/00194365a8f3462c87626222771c49d7.jpg?as=0&h=1052&hash=076F21CAD267392257861A81D24BFC20&rev=271a48146442435fb3d61f8b08f665fd&w=1052",
+    "manufacturerUrl": "https://www.brother.in/en/printers/all-printers/dcp-t230"
   },
   {
     "brand": "Brother",
@@ -4105,17 +4151,20 @@ window.MANO_CATALOGUE = [
       "Processor": "AMD Ryzen 7-7445HS",
       "Memory": "12GB DDR5",
       "Storage": "512GB SSD",
-      "Display": "15.6-inch Full HD IPS",
+      "Display": "15.6-inch FHD IPS 144 Hz",
       "Graphics": "NVIDIA RTX 3050 6GB",
       "Software": "Windows 11 Home; MS Office H&S 2024",
       "Other": "No bag",
-      "Warranty": "1-year onsite warranty"
+      "Warranty": "1-year onsite warranty",
+      "Colour": "Performance Blue (exact retailer)"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im-victusblue-0.png",
+    "imageNote": "HP Victus 15-fb3000 family, finish and configuration may vary. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Gaming Laptops",
     "priceVerification": "Historical source price — current quotation required",
-    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
+    "verification": "Exact retailer corroborates core specifications; manufacturer direct confirmation pending",
+    "imageSource": "https://www.regard.ru/product/773860/noutbuk-hp-victus-15-fb3120ax-bt6e1pa",
+    "specificationSource": "https://shop.clarioncomputers.in/product/victus-gaming-laptop-15-fb3359ax"
   },
   {
     "brand": "HP",
@@ -4129,19 +4178,22 @@ window.MANO_CATALOGUE = [
       "Processor": "Core 5-210H",
       "Memory": "24GB DDR5",
       "Storage": "512GB SSD",
-      "Display": "15.6\" Full HD IPS",
+      "Display": "15.6-inch FHD 144 Hz",
       "Graphics": "6GB RTX 3050",
       "Accessories": "Backlit; Mica; bag",
       "Software": "Windows 11 Home; MS Office H&S 2024",
-      "Warranty": "1 year onsite"
+      "Warranty": "1 year onsite",
+      "Colour": "Performance Blue per distributor; Mica per brochure — confirm finish"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-extra-victusmica-0.png",
+    "imageNote": "HP Victus 15-fa2000 family, finish and configuration may vary. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "subcategory": "Gaming laptops",
     "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
-    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
+    "verification": "Exact distributor corroborates core specifications; colour conflict flagged",
+    "imageSource": "https://www.newegg.com/hp-15-6-no/p/1TS-000D-1RG74",
+    "specificationSource": "https://www.redingtononline.com/hp-d46u3pa-acj-victus-15-fa2554tx-15-inch-core-5-210h-geforce-rtx-3050-24-gb-ram-512-gb-storage-windows-11-laptop-chnbn00023"
   },
   {
     "brand": "HP",
@@ -4159,15 +4211,18 @@ window.MANO_CATALOGUE = [
       "Graphics": "4GB RTX 3050",
       "Accessories": "Backlit; Mica; no bag",
       "Software": "Windows 11 Home; MS Office H&S 2024",
-      "Warranty": "1 year onsite"
+      "Warranty": "1 year onsite",
+      "Colour": "Performance Blue per retailer; Mica per brochure — confirm finish"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-extra-victusmica-0.png",
+    "imageNote": "HP Victus 15-fa2000 family, finish and configuration may vary. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "subcategory": "Gaming laptops",
     "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
-    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
+    "verification": "Exact retailer corroborates core specifications; colour conflict flagged",
+    "imageSource": "https://www.newegg.com/hp-15-6-no/p/1TS-000D-1RG74",
+    "specificationSource": "https://odrr.in/product/hp-victus-15-fa2190tx-gaming-laptop-13th-gen-intel-core-i5-13420h-16-gb-ram-512-gb-ssd-backlit-keyboard-nvidia-geforce-rtx-3050-4gb-graphics-156-inch-fhd-ips-screen-windows-11-home-ms-office-2024-paint-finish-performance-blue"
   },
   {
     "brand": "HP",
@@ -4187,14 +4242,15 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11 Home; MS Office H&S 2024+365",
       "Warranty": "1 year onsite"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im-victusblue-0.png",
+    "imageNote": "Exact model retailer photograph. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://support.hp.com/in-en/product/troubleshooting/x/model/2103029110?sku=BT6E1PA",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "imageSource": "https://www.regard.ru/product/773860/noutbuk-hp-victus-15-fb3120ax-bt6e1pa"
   },
   {
     "brand": "HP",
@@ -4214,14 +4270,15 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11 Home; MS Office H&S 2024",
       "Warranty": "1 year onsite"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-extra-victusmica-0.png",
+    "imageNote": "HP Victus 15-fa2000 family, finish and configuration may vary. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://support.hp.com/it-it/product/troubleshooting/victus-by-hp-15.6-inch-gaming-laptop-15-fa2000/model/2103600971?sku=D30JWPA",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "imageSource": "https://www.newegg.com/hp-15-6-no/p/1TS-000D-1RG74"
   },
   {
     "brand": "HP",
@@ -4241,14 +4298,15 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11 Home; MS Office H&S 2024+365",
       "Warranty": "1 year onsite"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im2-fb3118-0.jpg",
+    "imageNote": "Exact model retailer photograph. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://support.hp.com/in-en/product/troubleshooting/x/model/2103029111?sku=BT6D0PA",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "imageSource": "https://www.poorvika.com/hp-victus-gaming-amd-ryzen-7-7445hs-windows-11-home-laptop-15-fb3118ax-performance-blue-16gb-512gb/p"
   },
   {
     "brand": "HP",
@@ -4262,19 +4320,21 @@ window.MANO_CATALOGUE = [
       "Processor": "Intel Core i7-13650HX",
       "Memory": "24GB DDR5",
       "Storage": "512GB SSD",
-      "Display": "15.6\" Full HD IPS",
+      "Display": "15.6-inch FHD IPS 144 Hz, 300 nits (exact retailer)",
       "Graphics": "6GB RTX 4050",
       "Accessories": "Backlit; Mica; no bag",
       "Software": "Windows 11 Home; MS Office H&S 2024",
       "Warranty": "1 year onsite"
     },
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im2-fa2495-0.png",
+    "imageNote": "Exact model retailer photograph. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "subcategory": "Gaming laptops",
     "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
-    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
+    "verification": "Exact retailer corroborates core specifications; manufacturer direct confirmation pending",
+    "imageSource": "https://myitworld.com/p/hp-victus-gaming-laptop-15-fa2495tx",
+    "specificationSource": "https://vasanthandco.in/product/174200102430/hp-victus-gaming-15-fa2495tx-intel-core-i7-13650hx-24-gb-ram-512-gb-ssd-mica-silver-windows-11-home-laptop"
   },
   {
     "brand": "Lenovo",
@@ -4300,12 +4360,13 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-31",
     "offer": "UPI offer ₹5000 — terms apply",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im2-ideapad15irh10-1.png",
+    "imageNote": "IdeaPad Slim 3 15IRH10 (83K1) family. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Laptops",
     "manufacturerUrl": "https://psref.lenovo.com/Detail/2561?M=83K101MFIN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://gearvn.com/products/laptop-lenovo-ideapad-slim-3-15irh10-83k1000jvn?srsltid=AfmBOoob0rlxLvHjLMm7RVU0ZcZvxaO30pVfRRIo3CXqHDieSNZH-PP8"
   },
   {
     "brand": "Lenovo",
@@ -4357,7 +4418,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Laptops",
     "review": "Transcribed model/processor from brochure; verify part number against distributor.",
     "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
-    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
+    "verification": "Printed SKU unresolved; no matching exact chassis photograph found. Brochure specifications only."
   },
   {
     "brand": "Lenovo",
@@ -4377,11 +4438,12 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-31",
     "offer": "",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-extra-83qm-0.png",
+    "imageNote": "Yoga Slim 7 14IPH11 (83QM) family. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Laptops",
     "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
-    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending.",
+    "imageSource": "https://plasico.bg/lenovo-yoga-slim-7-14iph11-14-28k-wqxga-oled-120hz-intel-core-ultra-5-325-32gb-1tb-ssd-win-11-home-luna-grey-83qm001qbm-13166515.html"
   },
   {
     "brand": "Lenovo",
@@ -4458,12 +4520,14 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-31",
     "offer": "Card EMI offer ₹18000 as printed; conditions apply",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-loq15-1.png",
+    "imageNote": "Official LOQ 15AHP10 (83JG) family; exact printed SKU unresolved. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Gaming laptops",
     "review": "Transcribed model/processor from brochure; verify part number against distributor.",
     "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
-    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
+    "verification": "Printed SKU unresolved; manufacturer 83JG model-family exists, exact configuration not independently established",
+    "imageSource": "https://news.lenovo.com/press-kits/ces-2025/",
+    "specificationSource": "https://psref.lenovo.com/Detail/2573?M=83JG00K6IN"
   },
   {
     "brand": "Lenovo",
@@ -4503,7 +4567,7 @@ window.MANO_CATALOGUE = [
       "Processor": "Intel Ultra 7 356H",
       "Memory": "16GB",
       "Storage": "512GB",
-      "Display": "15.3\" OLED 165Hz",
+      "Display": "15.3-inch WQXGA (2560 × 1600) OLED 165 Hz",
       "Graphics": "8GB RTX 5060",
       "Software": "Windows 11; Office 2024",
       "Warranty": "1 year with ADP"
@@ -4511,12 +4575,13 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-31",
     "offer": "Card EMI offer ₹18000 as printed; conditions apply",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-finalimgs-2.jpg",
+    "imageNote": "Legion 5 15IPH11 (83RW) family. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/laptops/legion-laptops/legion-5-series/legion-5i-gen-11-15-inch-intel/83rw004jin",
-    "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "verification": "Exact manufacturer SKU and major fields corroborated; remaining details from catalogue",
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://www.your-perfect-laptop.co.uk/product/lenovo-legion-5-15iph11-83rwcto1wwgb1-1478"
   },
   {
     "brand": "Lenovo",
@@ -4661,20 +4726,21 @@ window.MANO_CATALOGUE = [
     "specs": {
       "Display": "23.8\" FHD IPS 165Hz",
       "Stand": "Tilt, grey",
-      "Connectivity": "HDMI, VGA, speakers",
+      "Connectivity": "1 × HDMI 2.1 TMDS, VGA, 3.5 mm audio out; speakers",
       "Accessories": "HDMI cable + power",
       "Warranty": "3 years",
-      "Printed part number": "68FAKAC6IN"
+      "Printed part number": "68FAKAC6IN (brochure; duplicate with L27-4r, exact part number unconfirmed)"
     },
     "expires": "2026-12-31",
     "review": "Repeated part number across five monitor models; verify exact SKU",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-click-l24-4r-0.png",
+    "imageNote": "Official Lenovo L24-4r rear/ports photograph. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Monitors",
     "manufacturerUrl": "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/Lenovo_L24_4r_Monitor/Lenovo_L24_4r_Monitor_Spec.html?ver=1bb29afb-7d59-48dd-8cbc-58ebffad8e0c",
-    "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "verification": "Manufacturer model specifications verified; exact printed part number needs confirmation",
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/Lenovo_L24_4r_Monitor/Lenovo_L24_4r_Monitor_OverViewPic.jpg"
   },
   {
     "brand": "Lenovo",
@@ -4686,20 +4752,21 @@ window.MANO_CATALOGUE = [
     "specs": {
       "Display": "27\" FHD IPS 165Hz",
       "Stand": "Tilt, grey",
-      "Connectivity": "HDMI, VGA, speakers",
+      "Connectivity": "2 × HDMI 2.1 TMDS, VGA, 3.5 mm audio out; speakers",
       "Accessories": "HDMI cable + power",
       "Warranty": "3 years",
-      "Printed part number": "68FAKAC6IN"
+      "Printed part number": "68FAKAC6IN (brochure; duplicate with L24-4r, exact part number unconfirmed)"
     },
     "expires": "2026-12-31",
     "review": "Repeated part number across five monitor models; verify exact SKU",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-click-l27-4r-0.png",
+    "imageNote": "Official Lenovo L27-4r rear/ports photograph. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Monitors",
-    "manufacturerUrl": "https://support.lenovo.com/gb/en/solutions/pd500899",
-    "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "manufacturerUrl": "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/Lenovo_L27_4r_Monitor/Lenovo_L27_4r_Monitor_Spec.html",
+    "verification": "Manufacturer model specifications verified; exact printed part number needs confirmation",
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/Lenovo_L27_4r_Monitor/Lenovo_L27_4r_Monitor_OverViewPic.jpg"
   },
   {
     "brand": "Lenovo",
@@ -4769,21 +4836,24 @@ window.MANO_CATALOGUE = [
       "Memory": "8GB",
       "Storage": "256GB",
       "Battery": "7040mAh",
-      "Display": "11.5\" 2.5K",
+      "Display": "11-inch 2560 × 1600 touchscreen",
       "Camera": "8MP + 5MP",
       "Software": "Android 15",
       "Network": "5G + Wi-Fi",
-      "Accessories": "Tab Pen + FIFA Folio",
-      "Warranty": "1 year"
+      "Accessories": "Tab Pen + folio case (exact retailer; FIFA branding per brochure)",
+      "Warranty": "1 year",
+      "Colour": "Luna Grey"
     },
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "priceNote": "Brochure price valid through 2026-12-15; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-finalimgs-1.png",
+    "imageNote": "Idea Tab 11-inch Luna Grey family, accessories not shown. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Tablets",
     "priceVerification": "Expired source — quotation required",
-    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
+    "verification": "Exact SKU retailer confirms key specifications; direct manufacturer confirmation pending",
+    "imageSource": "https://www.medion.com/de/shop/p/tablets-geraete-lenovo-idea-tab-11-5g-128-gb-luna-grey-tb336fu-30042718A1",
+    "specificationSource": "https://www.reliancedigital.in/product/lenovo-idea-tab-2794-cm-11-inch-wi-fi-5g-tablet-with-pen-folio-case-256-gb-8-gb-ram-luna-grey-zafm0782in-mtmrjq-10598714"
   },
   {
     "brand": "Lenovo",
@@ -5083,12 +5153,13 @@ window.MANO_CATALOGUE = [
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "priceNote": "Customer price list updated 30 Dec 2026; confirm at showroom",
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-im-victusmica-0.png",
+    "imageNote": "Exact model retailer photograph, rear view. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://www.hp.com/in-en/shop/products/laptops/victus-gaming-laptop-15-fa2303tx-c2jq3pa-acj",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "imageSource": "https://www.poorvika.com/hp-victus-gaming-intel-core-i5-14th-gen-windows-11-home-laptop-15-fa2303tx-mica-silver-24gb-512gb/p"
   },
   {
     "brand": "HP",
@@ -5099,9 +5170,9 @@ window.MANO_CATALOGUE = [
     "price": 126990,
     "specs": {
       "Processor": "Intel Core i5-14450HX",
-      "Memory": "24GB DDR5",
+      "Memory": "24 GB DDR5 per supplied price list; distributor reports 16 GB — confirm before sale",
       "Storage": "512GB SSD",
-      "Display": "15.6\" Full HD IPS",
+      "Display": "15.6-inch FHD IPS 144 Hz (distributor)",
       "Graphics": "6GB RTX 3050",
       "Accessories": "Backlit; Mica; no bag; no DVD",
       "Software": "Windows 11 Home; MS Office H&S 2024",
@@ -5110,10 +5181,12 @@ window.MANO_CATALOGUE = [
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "priceNote": "Customer price list updated 30 Dec 2026; confirm at showroom",
-    "image": "",
-    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
+    "image": "images/catalogue/verified-extra-victusmica-0.png",
+    "imageNote": "HP Victus 15-fa2000 family, finish and configuration may vary. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Gaming laptops",
     "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
-    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
+    "verification": "Exact distributor corroborates CPU, storage and model; RAM conflict flagged",
+    "imageSource": "https://www.newegg.com/hp-15-6-no/p/1TS-000D-1RG74",
+    "specificationSource": "https://www.redingtononline.com/hp-c2jq4pa-acj-victus-15-fa2315tx-15-6-inch-intel-core-i5-14450hx-512gb-ssd-mica-silver-gaming-laptop-chnbn00012"
   }
 ];
