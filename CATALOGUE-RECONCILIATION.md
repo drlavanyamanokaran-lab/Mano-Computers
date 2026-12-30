@@ -20,9 +20,9 @@ Existing central catalogue: 183 records, of which one grouped HP line was supers
 | ASUS | 55 | 0 |
 | HP | 17 | 0 |
 | Epson | 33 | 22 |
-| Brother | 34 | 23 |
+| Brother | 34 | 31 |
 
-45 model-specific photo references, 171 pending. Previously-used representative and unverified photos suppressed. Existing references are recorded from earlier source audits, not newly independently verified. The tablet poster provides family photos only, so they aren't used as exact variant photos. HP 15 and Lenovo sources contain ambiguities, and stock is presented as dated, not real-time. The tablet promotion expired 15 Dec 2026; Lenovo other offers end 31 Dec 2026. No MRP or unverified discount fabricated.
+53 model-specific photo references, 163 pending. Previously-used representative and unverified photos suppressed. Existing references are recorded from earlier source audits, not newly independently verified. The tablet poster provides family photos only, so they aren't used as exact variant photos. HP 15 and Lenovo sources contain ambiguities, and stock is presented as dated, not real-time. The tablet promotion expired 15 Dec 2026; Lenovo other offers end 31 Dec 2026. No MRP or unverified discount fabricated.
 
 ## Price discrepancies and data issues
 
@@ -73,3 +73,6 @@ Existing central catalogue: 183 records, of which one grouped HP line was supers
 | Lenovo | L27-4r | Repeated part number across five monitor models; verify exact SKU |  |  |
 
 Other checks: 83K101MFIN differs from existing 83K101LLIN; 83RR00RSIN differs from existing 83RR00R5IN; kept separate. Confirm exact part numbers rather than merging. Printer specs not supplied in these six new sources; legacy information retained. Brother's prior source notes flag HL T4000DW scan/copy and brochure model naming; verify against distributor. Existing CRM has no staff rows and no website environment configuration. No production CRM schema or records have been changed; secure integration requires configuration and verification before release.
+
+## Preview smoke tests
+Homepage and navigation rendered, exact SKU search (15-FD0883TU), Brother brand filter and price sorting, product details, compare state and enquiry-cart persistence were exercised in browser. Desktop 1440px and mobile 390px catalogue viewport sampled; no horizontal content overflow observed. Source image remote load not independently completed. Library input byte transfer failed; no PDF/tablet photo extraction was possible on this run. Full all-product link/image audit is still pending. Staff auth and CRM writes remain disabled until configuration and validation.
