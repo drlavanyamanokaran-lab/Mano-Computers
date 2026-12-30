@@ -15,14 +15,15 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11; Office 2024",
       "Warranty": "1 year with ADP"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-ideapad-slim-3-15amn8.png",
+    "imageNote": "Official manufacturer IdeaPad Slim 3 15AMN8 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "expires": "2026-12-31",
     "offer": "UPI offer ₹3000 — terms apply",
     "subcategory": "Laptops",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/laptops/ideapad/ideapad-s-series/ideapad-slim-3-gen-8-15-inch-amd/82xq01s3in",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Detail/IdeaPad_Slim_3_15AMN8?M=82XQ00RSUS"
   },
   {
     "brand": "Lenovo",
@@ -70,9 +71,11 @@ window.MANO_CATALOGUE = [
       "Software / other": "Windows 11 · Office 2024"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Everyday laptops",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "manufacturerUrl": "https://pcsupport.lenovo.com/in/en/products/laptops-and-netbooks/ideapad-s-series-netbooks/ideapad-slim-3-15irh10/83k1/83k101llin",
+    "verification": "Exact model manufacturer reference found"
   },
   {
     "brand": "Lenovo",
@@ -90,12 +93,14 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11; Office 2024",
       "Warranty": "1 year with ADP"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-ideapad-slim-3-15amn8.png",
+    "imageNote": "Official manufacturer IdeaPad Slim 3 15AMN8 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "expires": "2026-12-31",
     "offer": "UPI offer ₹3000 — terms apply",
     "subcategory": "Laptops",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Detail/IdeaPad_Slim_3_15AMN8?M=82XQ00RSUS",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -112,10 +117,12 @@ window.MANO_CATALOGUE = [
       "Display": "15.6-inch FHD",
       "Software / other": "Windows 11 · Office 2024 · CPU as printed in brochure"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-ideapad-slim-3-15amn8.png",
+    "imageNote": "Official manufacturer IdeaPad Slim 3 15AMN8 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Everyday laptops",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://psref.lenovo.com/Detail/IdeaPad_Slim_3_15AMN8?M=82XQ00RSUS",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -134,11 +141,12 @@ window.MANO_CATALOGUE = [
       "Warranty": "1 year with ADP"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "expires": "2026-12-31",
     "offer": "",
     "subcategory": "Laptops",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -155,10 +163,12 @@ window.MANO_CATALOGUE = [
       "Display": "15.3-inch IPS",
       "Software / other": "Windows 11 · Office 2024"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-ideapad-slim-3-15iwc11.png",
+    "imageNote": "Official manufacturer IdeaPad Slim 3 15IWC11 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Everyday laptops",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://psref.lenovo.com/Product/IdeaPad/IdeaPad_Slim_3_15IWC11",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -201,10 +211,12 @@ window.MANO_CATALOGUE = [
       "Display": "15.3-inch FHD IPS",
       "Software / other": "Windows 11 · Office 2024"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-ideapad-slim-3-15iwc11.png",
+    "imageNote": "Official manufacturer IdeaPad Slim 3 15IWC11 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Everyday laptops",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://psref.lenovo.com/Product/IdeaPad/IdeaPad_Slim_3_15IWC11",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -223,7 +235,7 @@ window.MANO_CATALOGUE = [
       "Warranty": "1 year with ADP"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "expires": "2026-12-31",
     "offer": "",
     "review": "Processor/display conflict with prior verified 83HX00DCIN specifications; confirm exact configuration.",
@@ -248,12 +260,13 @@ window.MANO_CATALOGUE = [
       "Display": "13.3-inch WUXGA IPS 1920×1200",
       "Software / other": "Windows 11 · Office 2024"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-ideapad-slim-5-13arp10.jpg",
+    "imageNote": "Official manufacturer IdeaPad Slim 5 13ARP10 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Everyday laptops",
     "manufacturerUrl": "https://psrefstuff.lenovo.com/Detail/IdeaPad_Slim_5_13ARP10?M=83J2006BIN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://psref.lenovo.com/Detail/IdeaPad_Slim_5_13ARP10?M=83J2003NIN"
   },
   {
     "brand": "Lenovo",
@@ -271,14 +284,15 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11; Office 2024",
       "Warranty": "1 year with ADP"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-ideapad-slim-5-14iph11.png",
+    "imageNote": "Official manufacturer IdeaPad Slim 5 14IPH11 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "expires": "2026-12-31",
     "offer": "",
     "subcategory": "Laptops",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/laptops/ideapad/ideapad-s-series/lenovo-ideapad-slim-5i-gen-11-14-inch-intel/83s5005lin?orgRef=https%253A%252F%252Fwww.google.com%252F",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Product/IdeaPad/IdeaPad_Slim_5_14IPH11"
   },
   {
     "brand": "Lenovo",
@@ -296,14 +310,15 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11; Office 2024",
       "Warranty": "1 year with ADP"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-ideapad-slim-5-14iph11.png",
+    "imageNote": "Official manufacturer IdeaPad Slim 5 14IPH11 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "expires": "2026-12-31",
     "offer": "",
     "subcategory": "Laptops",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/laptops/ideapad/ideapad-s-series/lenovo-ideapad-slim-5i-gen-11-14-inch-intel/83s5005kin?orgRef=https%253A%252F%252Fwww.google.com%252F",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Product/IdeaPad/IdeaPad_Slim_5_14IPH11"
   },
   {
     "brand": "Lenovo",
@@ -322,14 +337,15 @@ window.MANO_CATALOGUE = [
       "Warranty": "1 year with ADP",
       "Accessories": "Pen"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-ideapad-5-2-in-1-14akp10.jpg",
+    "imageNote": "Official manufacturer IdeaPad 5 2-in-1 14AKP10 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "expires": "2026-12-31",
     "offer": "",
     "subcategory": "Laptops",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/laptops/ideapad/ideapad-500-series/lenovo-ideapad-5-2-in-1-gen-10-14-inch-amd/83kt008ain",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Product/IdeaPad/IdeaPad_5_2_in_1_14AKP10"
   },
   {
     "brand": "Lenovo",
@@ -346,12 +362,13 @@ window.MANO_CATALOGUE = [
       "Display": "14-inch OLED",
       "Software / other": "Yoga Pen · Windows 11 · Office 2024"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-yoga-7-14agp11.jpg",
+    "imageNote": "Official manufacturer Yoga 7 14AGP11 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Premium & convertible",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/laptops/yoga/yoga-2-in-1-series/lenovo-yoga-7a-2-in-1-gen-11-14-inch-amd/83td007win",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://psref.lenovo.com/Product/Yoga/Yoga_7_2_in_1_14AGP11"
   },
   {
     "brand": "Lenovo",
@@ -370,12 +387,14 @@ window.MANO_CATALOGUE = [
       "Warranty": "1 year with ADP",
       "Accessories": "Pen"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-yoga-7-14iph11.jpg",
+    "imageNote": "Official manufacturer Yoga 7 14IPH11 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "expires": "2026-12-31",
     "offer": "",
     "subcategory": "Laptops",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Product/Yoga/Yoga_7_2_in_1_14IPH11",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -450,7 +469,7 @@ window.MANO_CATALOGUE = [
       "Software / other": "NVIDIA RTX 3050 6 GB · Windows 11 · Office 2024"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://psrefstuff.lenovo.com/Detail/LOQ_15ARP10E?M=83S000JCIN",
     "verification": "Exact model manufacturer reference found",
@@ -479,10 +498,15 @@ window.MANO_CATALOGUE = [
       "Colour": "Luna Grey",
       "Operating system": "Windows^{®} 11 Home Single Language, English",
       "Included software": "Office Home 2024",
-      "Software / other": "NVIDIA RTX 3050A 4 GB · Windows 11 · Office 2024"
+      "Software / other": "NVIDIA RTX 3050A 4 GB · Windows 11 · Office 2024",
+      "Ethernet": "Gigabit RJ-45",
+      "Security": "Firmware TPM 2.0; camera privacy shutter",
+      "Fingerprint reader": "Not supported",
+      "Manufacturer base warranty": "1 year courier/carry-in",
+      "Manufacturer warranty upgrade": "1 year ADP and onsite upgrade"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://psref.lenovo.com/Detail/?M=83S000FPIN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
@@ -504,9 +528,10 @@ window.MANO_CATALOGUE = [
       "Software / other": "NVIDIA RTX 4050 6 GB · Windows 11 · Office 2024"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Gaming laptops",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -525,14 +550,15 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11; Office 2024",
       "Warranty": "1 year with ADP"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/lenovo-83dv01k8in.png",
+    "imageNote": "Official manufacturer LOQ 15IRX9 model-family photograph. Cosmetic finish and included accessories may vary by SKU.",
     "expires": "2026-12-31",
     "offer": "Card EMI offer ₹10000 as printed; conditions apply",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/laptops/loq-laptops/lenovo-loq-15irx9/83dv01jyin",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://www.lenovo.com/za/en/p/laptops/loq-laptops/lenovo-loq-15irx9/len101q0005"
   },
   {
     "brand": "Lenovo",
@@ -576,10 +602,12 @@ window.MANO_CATALOGUE = [
       "Display": "15.6-inch IPS 144Hz",
       "Software / other": "NVIDIA RTX 5050 8 GB · Windows 11 · Office 2024"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-loq-15irx10.jpg",
+    "imageNote": "Official manufacturer LOQ 15IRX10 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Gaming laptops",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://www.lenovo.com/mx/es/p/laptops/loq-laptops/lenovo-loq-15irx10/83je00urlm",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -596,10 +624,12 @@ window.MANO_CATALOGUE = [
       "Display": "15.6-inch IPS 144Hz",
       "Software / other": "NVIDIA RTX 5050 8 GB · Windows 11 · Office 2024"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-loq-15irx10.jpg",
+    "imageNote": "Official manufacturer LOQ 15IRX10 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Gaming laptops",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://www.lenovo.com/mx/es/p/laptops/loq-laptops/lenovo-loq-15irx10/83je00urlm",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -616,12 +646,13 @@ window.MANO_CATALOGUE = [
       "Display": "15.6-inch IPS 144Hz",
       "Software / other": "NVIDIA RTX 5060 8 GB · Windows 11 · Office 2024"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-loq-15irx10.jpg",
+    "imageNote": "Official manufacturer LOQ 15IRX10 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/laptops/loq-laptops/lenovo-loq-15irx10/83je01n6in",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://www.lenovo.com/mx/es/p/laptops/loq-laptops/lenovo-loq-15irx10/83je00urlm"
   },
   {
     "brand": "Lenovo",
@@ -641,11 +672,12 @@ window.MANO_CATALOGUE = [
       "Warranty": "1 year with ADP"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "expires": "2026-12-31",
     "offer": "Card EMI offer ₹18000 as printed; conditions apply",
     "subcategory": "Gaming laptops",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -664,14 +696,15 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11; Office 2024",
       "Warranty": "1 year with ADP"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-legion-5-15ahp11.jpg",
+    "imageNote": "Official manufacturer Legion 5 15AHP11 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "expires": "2026-12-31",
     "offer": "Card EMI offer ₹18000 as printed; conditions apply",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/laptops/legion-laptops/legion-5-series/legion-5a-gen-11-15-inch-amd/83q7009kin",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Detail/Legion_5_15AHP11?M=83Q7000CMH"
   },
   {
     "brand": "Lenovo",
@@ -717,11 +750,13 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11; Office 2024",
       "Warranty": ""
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-ideacentre-aio-24arr9.png",
+    "imageNote": "Official manufacturer IdeaCentre AIO 24ARR9 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "expires": "2026-12-31",
     "subcategory": "Desktops",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Product/IdeaCentre/IdeaCentre_AIO_24ARR9?MT=F0HR",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -740,13 +775,14 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11; Office 2024",
       "Warranty": ""
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-ideacentre-aio-24irh9.png",
+    "imageNote": "Official manufacturer IdeaCentre AIO 24IRH9 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "expires": "2026-12-31",
     "subcategory": "Desktops",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/desktops/ideacentre/aio-500-series/ideacentre-aio-i-gen-9-%2824-inch-intel%29/f0hn0106in",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Product/IdeaCentre/IdeaCentre_AIO_24IRH9"
   },
   {
     "brand": "Lenovo",
@@ -757,10 +793,10 @@ window.MANO_CATALOGUE = [
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
     "source": "Lenovo Desktop & Monitor poster",
     "specs": {
-      "Operating system": "Windows^{®} 11 Home Single Language, English",
-      "Included software": "Microsoft^{®} 365 Basic + Office Home 2024",
+      "Operating system": "Windows 11 Home Single Language",
+      "Included software": "Microsoft 365 Basic + Office Home 2024",
       "Manufacturer accessories": "None",
-      "Manufacturer base warranty": "1-year limited onsite service",
+      "Manufacturer base warranty": "1 year limited onsite",
       "Manufacturer warranty upgrade": "None",
       "Processor": "Intel i3-14100",
       "Memory": "8GB",
@@ -768,15 +804,17 @@ window.MANO_CATALOGUE = [
       "Display": "21.5\" D22-39",
       "Accessories": "Wired keyboard & mouse",
       "Software": "Windows 11; Office 2024",
-      "Warranty": "3 years"
+      "Warranty": "3 years advertised in Mano brochure; confirm extended coverage",
+      "Security": "Firmware TPM 2.0"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "expires": "2026-12-31",
     "subcategory": "Desktops",
     "manufacturerUrl": "https://psref.lenovo.com/Detail/IdeaCentre/IdeaCentre_Tower_08IRR9?M=90XS007LIN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "review": "Catalogue advertises three years; manufacturer base warranty is one year. Extended coverage must be confirmed with Mano."
   },
   {
     "brand": "Lenovo",
@@ -796,10 +834,11 @@ window.MANO_CATALOGUE = [
       "Warranty": "3 years"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "expires": "2026-12-31",
     "subcategory": "Desktops",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -810,21 +849,29 @@ window.MANO_CATALOGUE = [
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
     "source": "Lenovo Desktop & Monitor poster",
     "specs": {
-      "Processor": "Intel Ultra 5",
-      "Memory": "16GB",
-      "Storage": "512GB",
+      "Processor": "Intel Core Ultra 5 225 (up to 4.9 GHz P-core)",
+      "Memory": "16 GB DDR5-5600 (2 × 8 GB)",
+      "Storage": "512 GB M.2 2280 PCIe Gen4 QLC SSD",
       "Display": "21.5\" L22-42",
       "Accessories": "Wired keyboard & mouse",
       "Software": "Windows 11; Office 2024",
-      "Warranty": "3 years"
+      "Warranty": "3 years advertised in Mano brochure; confirm extended coverage",
+      "Graphics": "Integrated Intel Graphics",
+      "Operating system": "Windows 11 Home Single Language 64-bit",
+      "Connectivity": "Wi-Fi 7; Bluetooth 5.4",
+      "Power supply": "260 W",
+      "Colour": "Cloud Grey",
+      "Manufacturer base warranty": "1 year onsite"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-ideacentre-tower-gen-10-intel.png",
+    "imageNote": "Official manufacturer product photograph, matched to model; local configuration or included accessories may vary.",
     "expires": "2026-12-31",
     "subcategory": "Desktops",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/desktops/ideacentre/500-series/lenovo-ideacentre-tower-gen-10-intel-desktop/91cf003jin",
-    "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "verification": "Manufacturer fields verified; remaining details from catalogue",
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://www.lenovo.com/in/en/p/desktops/ideacentre/500-series/lenovo-ideacentre-tower-gen-10-intel-desktop/91cf003jin",
+    "review": "Catalogue advertises three years; manufacturer base warranty is one year. Extended coverage must be confirmed with Mano."
   },
   {
     "brand": "Lenovo",
@@ -917,7 +964,7 @@ window.MANO_CATALOGUE = [
       "Software / other": ""
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Monitors",
     "manufacturerUrl": "https://psref.lenovo.com/Detail/Lenovo_Legion_24_10?M=68C4GAC4LA",
     "verification": "Exact model manufacturer reference found",
@@ -938,12 +985,13 @@ window.MANO_CATALOGUE = [
       "Display": "27-inch",
       "Software / other": ""
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-lenovo-l27-4e.png",
+    "imageNote": "Official manufacturer product photograph, matched to model; local configuration or included accessories may vary.",
     "subcategory": "Monitors",
     "manufacturerUrl": "https://support.lenovo.com/in/en/solutions/pd500810",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://www.lenovo.com/in/en/p/accessories-and-software/monitors/home/68cdkac1in"
   },
   {
     "brand": "Lenovo",
@@ -983,7 +1031,7 @@ window.MANO_CATALOGUE = [
       "Software / other": ""
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Monitors",
     "manufacturerUrl": "https://psref.lenovo.com/Product/Lenovo_Monitors/Legion_27_10_Monitor",
     "verification": "Exact model manufacturer reference found",
@@ -1005,7 +1053,7 @@ window.MANO_CATALOGUE = [
       "Software / other": ""
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Monitors",
     "manufacturerUrl": "https://psref.lenovo.com/Detail/Legion_R27qc_30_Monitor?M=67C6GAC2IN",
     "verification": "Exact model manufacturer reference found",
@@ -1076,25 +1124,31 @@ window.MANO_CATALOGUE = [
     "priceNote": "Brochure price valid through 2026-12-15; confirm current rate",
     "source": "Lenovo Tablet poster",
     "specs": {
-      "Memory": "4GB Soldered LPDDR4X",
-      "Processor": "Helio G85",
-      "Storage": "128GB",
+      "Memory": "4 GB LPDDR4X soldered",
+      "Processor": "MediaTek Helio G85, 8 cores",
+      "Storage": "128 GB eMMC 5.1",
       "Battery": "5100mAh",
       "Display": "10.1\"",
       "Camera": "8MP + 5MP",
       "Software": "Android 14",
       "Network": "Wi-Fi",
-      "Accessories": "Clearcase",
-      "Warranty": "1 year"
+      "Accessories": "Clear case with built-in kickstand",
+      "Warranty": "1 year",
+      "Graphics": "Arm Mali-G52 MC2",
+      "Card reader": "microSD",
+      "Speakers": "2 side speakers with Dolby Atmos",
+      "Manufacturer base warranty": "1 year carry-in",
+      "Ingress protection": "IP52"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/lenovo-zaeh0019in.png",
+    "imageNote": "Official manufacturer Lenovo Tab TB311FU model-family photograph. Cosmetic finish and included accessories may vary by SKU.",
     "expires": "2026-12-15",
     "offer": "Former cashback ₹3000",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://psreftest.lenovo.com/Detail/Lenovo_Tab?M=ZAEH0180IN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Expired source — quotation required"
+    "priceVerification": "Expired source — quotation required",
+    "imageSource": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab/zaeh0019in?srsltid=AfmBOorhqsHVzsURRuWW8H6wx3KpZff0eiWPiVPjLmUx2H89KP8-i49Y"
   },
   {
     "brand": "Lenovo",
@@ -1105,24 +1159,29 @@ window.MANO_CATALOGUE = [
     "priceNote": "Brochure price valid through 2026-12-15; confirm current rate",
     "source": "Lenovo Tablet poster",
     "specs": {
-      "Processor": "Dimensity 6300",
-      "Memory": "8GB",
-      "Storage": "256GB",
+      "Processor": "MediaTek Dimensity 6300 (2.40 GHz)",
+      "Memory": "8 GB LPDDR4X soldered",
+      "Storage": "256 GB UFS 2.2",
       "Battery": "7040mAh",
-      "Display": "11\" 2.5K",
+      "Display": "11-inch IPS 2560 × 1600 touch, 500 nits",
       "Camera": "8MP + 5MP",
       "Software": "Android 15",
       "Network": "Wi-Fi",
       "Accessories": "",
-      "Warranty": "1 year"
+      "Warranty": "1 year",
+      "Operating system": "Android 15 or later",
+      "Colour": "Luna Grey",
+      "Connectivity": "Wi-Fi 802.11 a/b/g/n/ac; Bluetooth 5.2",
+      "Power adapter": "20 W",
+      "Manufacturer base warranty": "1 year carry-in"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-idea-tab/zafr0900in?CID=in%3Aemail%3Aox1s7j&bc_pid=WkFGUjA5MDBJTg%3D%3D&bvstate=pg%3A6%2Fct%3Ar",
-    "verification": "Exact model manufacturer reference found",
+    "verification": "Manufacturer fields verified; remaining details from catalogue",
     "priceVerification": "Expired source — quotation required"
   },
   {
@@ -1146,7 +1205,7 @@ window.MANO_CATALOGUE = [
       "Warranty": "1 year"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "subcategory": "Tablets",
@@ -1165,25 +1224,29 @@ window.MANO_CATALOGUE = [
     "specs": {
       "Memory": "8GB Soldered LPDDR4X",
       "Battery": "7040mAh (Typical)",
-      "Display": "11\" 2.5K (2560x1600) IPS 500nits Anti-fingerprint, 72% NTSC, 90Hz, Touch",
+      "Display": "11-inch 2560 × 1600 IPS touch, 500 nits, 90 Hz",
       "Processor": "MediaTek Dimensity 6300 (8C, 2x A76 @2.4GHz + 6x A55@2.0GHz)",
-      "Graphics": "Integrated Arm Mali-G57 MC2 GPU",
+      "Graphics": "Arm Mali-G57 MC2",
       "Storage": "256GB UFS 2.2",
       "Camera": "Front 5.0MP / Rear 8.0MP",
-      "Power adapter": "10V / 2A (20W)",
+      "Power adapter": "20 W",
       "Software": "Android 15",
       "Network": "5G + Wi-Fi",
       "Accessories": "Tab Pen + Keyboard Folio case",
-      "Warranty": "1 year"
+      "Warranty": "1 year",
+      "Card reader": "Nano-SIM and microSD",
+      "Speakers": "4 speakers with Dolby Atmos",
+      "Voice calls": "Supported"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://psrefstuff.lenovo.com/Detail/Idea_Tab?M=ZAFM0746IN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Expired source — quotation required"
+    "priceVerification": "Expired source — quotation required",
+    "review": "Source poster says 11.5 inches; exact SKU PSREF states 11 inches. Manufacturer size displayed."
   },
   {
     "brand": "Lenovo",
@@ -1205,14 +1268,15 @@ window.MANO_CATALOGUE = [
       "Accessories": "Tab Pen",
       "Warranty": "1 year"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-lenovo-idea-tab-plus-tb361.jpg",
+    "imageNote": "Official manufacturer Lenovo Idea Tab Plus TB361 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://store.lenovo.com/in/en/zag70923in-849.html",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Expired source — quotation required"
+    "priceVerification": "Expired source — quotation required",
+    "imageSource": "https://www.lenovo.com/us/en/p/tablets/android-tablets/idea-tab-series/lenovo-idea-tab-plus/zag70922us"
   },
   {
     "brand": "Lenovo",
@@ -1234,14 +1298,15 @@ window.MANO_CATALOGUE = [
       "Accessories": "Clearcase",
       "Warranty": "1 year"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-lenovo-tab-plus-gen-2.jpg",
+    "imageNote": "Official manufacturer Lenovo Tab Plus Gen 2 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "expires": "2026-12-15",
     "offer": "",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab-plus-gen-2-12.1-inch-mediatek/zaht0118in",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Expired source — quotation required"
+    "priceVerification": "Expired source — quotation required",
+    "imageSource": "https://news.lenovo.com/pressroom/press-releases/tab-plus-gen-2-smarter-more-immersive-entertainment/36_lenovo_tab_plus_gen_2_4_stand_modes/"
   },
   {
     "brand": "Lenovo",
@@ -1263,14 +1328,15 @@ window.MANO_CATALOGUE = [
       "Accessories": "Clearcase",
       "Warranty": "1 year"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-lenovo-tab-plus-gen-2.jpg",
+    "imageNote": "Official manufacturer Lenovo Tab Plus Gen 2 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "expires": "2026-12-15",
     "offer": "",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab-plus-gen-2-12.1-inch-mediatek/zaht0000in?cid=in%3Aseo%3A9w15igl",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Expired source — quotation required"
+    "priceVerification": "Expired source — quotation required",
+    "imageSource": "https://news.lenovo.com/pressroom/press-releases/tab-plus-gen-2-smarter-more-immersive-entertainment/36_lenovo_tab_plus_gen_2_4_stand_modes/"
   },
   {
     "brand": "Lenovo",
@@ -1287,12 +1353,13 @@ window.MANO_CATALOGUE = [
       "Display": "12-inch 2.5K",
       "Software / other": "Wi-Fi + 5G · Android 15 · 10200 mAh · Pen included"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-lenovo-idea-tab-plus-tb361.jpg",
+    "imageNote": "Official manufacturer Lenovo Idea Tab Plus TB361 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://store.lenovo.com/in/en/tb361zu-acc-8g-256glg-in-ons-pen-miid-zagf0149in-964.html",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://www.lenovo.com/us/en/p/tablets/android-tablets/idea-tab-series/lenovo-idea-tab-plus/zag70922us"
   },
   {
     "brand": "Lenovo",
@@ -1314,14 +1381,15 @@ window.MANO_CATALOGUE = [
       "Accessories": "Tab Pen Plus",
       "Warranty": "1 year"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-lenovo-idea-tab-pro-gen-2.jpg",
+    "imageNote": "Official manufacturer Lenovo Idea Tab Pro Gen 2 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "expires": "2026-12-15",
     "offer": "Former cashback ₹6000",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-idea-tab-pro-gen-2/zahd0731in?orgRef=https%253A%252F%252Fwww.google.com%252F",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Expired source — quotation required"
+    "priceVerification": "Expired source — quotation required",
+    "imageSource": "https://www.lenovo.com/nl/nl/p/tablets/idea-tab-series/lenovo-idea-tab-pro-gen-2/eubndlidea0105"
   },
   {
     "brand": "Lenovo",
@@ -1343,14 +1411,15 @@ window.MANO_CATALOGUE = [
       "Accessories": "Tab Pen Plus",
       "Warranty": "1 year"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-lenovo-idea-tab-pro-gen-2.jpg",
+    "imageNote": "Official manufacturer Lenovo Idea Tab Pro Gen 2 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "expires": "2026-12-15",
     "offer": "Former cashback ₹6000",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-idea-tab-pro-gen-2/zahd0729in?bvstate=pg%3A2%2Fct%3Ar",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Expired source — quotation required"
+    "priceVerification": "Expired source — quotation required",
+    "imageSource": "https://www.lenovo.com/nl/nl/p/tablets/idea-tab-series/lenovo-idea-tab-pro-gen-2/eubndlidea0105"
   },
   {
     "brand": "Lenovo",
@@ -1367,12 +1436,13 @@ window.MANO_CATALOGUE = [
       "Display": "12.7-inch 3K IPS",
       "Software / other": "Wi-Fi only · Android 14 · 10200 mAh · Pen and keyboard included"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-lenovo-yoga-tab-plus.jpg",
+    "imageNote": "Official manufacturer Lenovo Yoga Tab Plus model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-yoga-tab-plus/zaeg0048in?CID=in%3Aemail%3A8goiw0&bc_pid=WkFFRzAwNDhJTg%3D%3D&bvstate=pg%3A2%2Fct%3Ar",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://psref.lenovo.com/Detail/Yoga_Tab_Plus?M=ZAEG0157CZ"
   },
   {
     "brand": "ASUS",
@@ -1491,10 +1561,12 @@ window.MANO_CATALOGUE = [
     "specs": {
       "Configuration (brochure)": "AMD Ryzen™ 5 40/ 8GB DDR5 / 512GB PCIe® 3.0 SSD / 15.6-inch / 15.6\" FHD ANTI-GLARE NON- TOUCH,250NITS,NTSC:45%,VIPS-NB(BQ)/ Cool Silver / / Win 11 Home / OFFICE HOME 24(IN)+M365 BASIC /"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-asus-e1504fa.png",
+    "imageNote": "Official manufacturer ASUS E1504FA model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Vivobook laptops",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://in.store.asus.com/student-laptop-asus-vivobook-go-15-e1504fa-nj549ws.html",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "ASUS",
@@ -1570,10 +1642,12 @@ window.MANO_CATALOGUE = [
     "specs": {
       "Configuration (brochure)": "INTEL CORE 3 100U / 8GB DDR5 / 512GB PCIe® 4.0 SSD / 15.6-inch / 15.6\" FHD ANTI-GLARE NON- TOUCH,250NITS,NTSC:45%,VIPS-NB(BQ)/ COOL SILVER / Backlit KB / Win 11 Home / MS Office 2024 + MSO 365 / 1Yr International Warranty"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-asus-x1504vap.png",
+    "imageNote": "Official manufacturer ASUS X1504VAP model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Vivobook laptops",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://in.store.asus.com/light-weight-laptop-asus-vivobook-15-x1504vap-nj2861ws.html",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "ASUS",
@@ -1646,10 +1720,12 @@ window.MANO_CATALOGUE = [
     "specs": {
       "Configuration (brochure)": "INTEL CORE 3 100U/ DDR5 8G+8G[ON BD.] / 512GB PCIe® 4.0 SSD / 15.6-inch / 15.6\" FHD ANTI-GLARE NON- TOUCH,250NITS,NTSC:45%,VIPS-NB(BQ)/ COOL SILVER/ Backlit KB / Win 11 Home / MS Office 2024 + MSO 365 /"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-asus-x1504vap.png",
+    "imageNote": "Official manufacturer ASUS X1504VAP model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Vivobook laptops",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://in.store.asus.com/light-weight-laptop-asus-vivobook-15-x1504vap-nj2861ws.html",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "ASUS",
@@ -1955,21 +2031,30 @@ window.MANO_CATALOGUE = [
   },
   {
     "brand": "ASUS",
-    "name": "Zenbook 14 OLED",
+    "name": "Zenbook A14 OLED",
     "model": "UX3407QA-QD259WS",
     "category": "Laptops",
     "price": 99990,
     "priceNote": "November 2026 reference SRP, not current showroom price",
     "source": "asus.html",
     "specs": {
-      "Configuration (brochure)": "SNAPDRAGON X X1 26100 / LPDDR5X 16G [ON BD.] / 512G PCIE G4 / 14.0-inch / 14\" OLED WUXGA BEND GLARE NON-TOUCH,400NITS(HDR),DCI-P3:100%-NB(QD)/ NEUTRAL GREY / Backlit KB / Win 11 Home / Office Home 2024 & M365 Basic 1 Year /"
+      "Configuration (brochure)": "SNAPDRAGON X X1 26100 / LPDDR5X 16G [ON BD.] / 512G PCIE G4 / 14.0-inch / 14\" OLED WUXGA BEND GLARE NON-TOUCH,400NITS(HDR),DCI-P3:100%-NB(QD)/ NEUTRAL GREY / Backlit KB / Win 11 Home / Office Home 2024 & M365 Basic 1 Year /",
+      "Processor": "Snapdragon X X1-26-100 (8 cores, up to 2.97 GHz)",
+      "NPU": "Qualcomm Hexagon, up to 45 TOPS",
+      "Operating system": "Windows 11 Home",
+      "Display": "14-inch WUXGA OLED, 1920 × 1200, 60 Hz, 400 nits, 600 nits HDR peak",
+      "Colour": "Iceland Gray (manufacturer listing)",
+      "Included software": "Microsoft 365 Basic (1 year) + Office Home 2024",
+      "Warranty": "1 year manufacturer limited warranty",
+      "Accessories": "65W USB-C adapter, sleeve, user guide"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Zenbook laptops",
-    "manufacturerUrl": "https://in.store.asus.com/rog/catalog/product/view/id/10350",
-    "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Historical source price — current quotation required"
+    "manufacturerUrl": "https://in.store.asus.com/ai-powered-light-weight-laptop-asus-zenbook-a14-ux3407qa-qd259ws.html",
+    "verification": "Manufacturer fields verified; remaining details from catalogue",
+    "priceVerification": "Historical source price — current quotation required",
+    "review": "Catalogue colour wording differs from the exact ASUS listing (Iceland Gray)."
   },
   {
     "brand": "ASUS",
@@ -2012,12 +2097,13 @@ window.MANO_CATALOGUE = [
       "Operating system": "Windows 11 Home - ASUS recommends Windows 11 Pro for business",
       "Configuration (brochure)": "INTEL CORE ULTRA 5 226V / EVO / 16GB LPDDR5X / 512GB PCIe® 4.0 SSD / 14.0-inch / 14.0\" 2880x1800 OLED(+Touch) Glare, Narrow Border, W/O BKT, 400nits, eDP1.4, DCIP3100%, 1ms, 1CR, 120Hz/ Zumaia Gray/ Backlit KB / Win 11 Home / OFFICE"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-asus-ux5406sa.png",
+    "imageNote": "Official manufacturer ASUS UX5406SA model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Zenbook laptops",
     "manufacturerUrl": "https://in.store.asus.com/asus-zenbook-s-14-ux5406sa-pz658ws-oled-touchscreen-copilot-pc.html",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://in.store.asus.com/intel-ai-powered-laptop-asus-zenbook-s-14-oled-ux5406sa.html"
   },
   {
     "brand": "ASUS",
@@ -2195,7 +2281,7 @@ window.MANO_CATALOGUE = [
       "Configuration (brochure)": "R7 170/RTX4050 6GB/DDR5 8GB/512GB PCIE G4 SSD/16\" FHD 144Hz 300nits/Backlit Keyboard 1-Zone RGB/56WHrs///MECHA GRAY"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://in.store.asus.com/gaming-laptop-asus-tuf-gaming-a16-fa607nuq-rl208w.html",
     "verification": "Exact model manufacturer reference found",
@@ -2522,10 +2608,12 @@ window.MANO_CATALOGUE = [
     "specs": {
       "Configuration (brochure)": "27\" / 5.0M HD Cam / Intel / 5 210H / UMA/ 16GB DDR5 / 512 PCIE G4 SSD / Win 11 Home / Office + M365/ McAfee AV 30D / HDMI in & HDMI out / Wi-Fi 7 / WL KB + Mouse / White / 1Y"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-asus-v470va.png",
+    "imageNote": "Official manufacturer ASUS V470VA model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "All-in-one PCs",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://www.asus.com/in/displays-desktops/all-in-one-pcs/asus-aio/asus-v400-aio-v470va/",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "HP",
@@ -2546,7 +2634,7 @@ window.MANO_CATALOGUE = [
       "Warranty": "1 year onsite"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "subcategory": "Gaming laptops",
@@ -2564,12 +2652,20 @@ window.MANO_CATALOGUE = [
     "source": "epson.html",
     "specs": {
       "Configuration": "Printer only",
-      "Warranty": "15,000 pages or 1 year"
+      "Warranty": "15,000 pages or 1 year",
+      "Printing technology": "Piezoelectric on-demand inkjet",
+      "Print resolution": "5760 × 1440 dpi",
+      "Print speed": "ISO 7.0 ipm black / 3.5 ipm colour; draft 27 / 15 ppm",
+      "Duplex": "Manual",
+      "Scanning": "Not available",
+      "Copying": "Not available"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Colour EcoTank",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "verification": "Manufacturer fields verified; remaining details from catalogue",
+    "manufacturerUrl": "https://mediaserver.goepson.com/ImConvServlet/imconv/2a5aa5df97e934b4597f937d21e47845a344b9fb/original?assetDescr=L130#page=4"
   },
   {
     "brand": "Epson",
@@ -2601,14 +2697,18 @@ window.MANO_CATALOGUE = [
     "source": "epson.html",
     "specs": {
       "Configuration": "Print, scan, copy",
-      "Warranty": "50,000 pages or 1 year"
+      "Warranty": "1 year or 50,000 pages, whichever comes first",
+      "Functions": "Print, scan, copy",
+      "Printing technology": "Heat-Free ink tank inkjet",
+      "Ink / toner yield": "Up to 7,500 colour pages",
+      "Borderless": "Up to 4R"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "review": "Original listing grouped variant models; confirm price and specs per variant.",
     "subcategory": "Colour EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L3311-A4-All-in-One-Ink-Tank-Printer%28Amazon-Exclusive%29/p/C11CL61506",
-    "verification": "Exact model manufacturer reference found",
+    "verification": "Manufacturer fields verified; remaining details from catalogue",
     "priceVerification": "Historical source price — current quotation required"
   },
   {
@@ -2621,14 +2721,21 @@ window.MANO_CATALOGUE = [
     "source": "epson.html",
     "specs": {
       "Configuration": "Print, scan, copy, Wi-Fi",
-      "Warranty": "30,000 pages or 1 year"
+      "Warranty": "30,000 pages or 1 year",
+      "Printing technology": "Piezoelectric on-demand inkjet",
+      "Print resolution": "5760 × 1440 dpi",
+      "Print speed": "ISO 11 ipm black / 6 ipm colour; draft 33 / 15 ppm",
+      "Duplex": "No automatic duplex",
+      "Scanning": "CIS flatbed, 1200 × 2400 dpi optical",
+      "Ink / toner yield": "003 ink; 4,700 black / 7,500 composite colour pages (manufacturer estimate)",
+      "Mobile printing": "Mopria, Apple AirPrint, Epson Smart Panel"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "review": "Original listing grouped variant models; confirm price and specs per variant.",
     "subcategory": "Colour EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L3352-A4-Wi-Fi-All-in-One-Ink-Tank-Printer-%28Amazon-Exclusive%29/p/C11CL62509",
-    "verification": "Exact model manufacturer reference found",
+    "verification": "Manufacturer fields verified; remaining details from catalogue",
     "priceVerification": "Historical source price — current quotation required"
   },
   {
@@ -2700,17 +2807,21 @@ window.MANO_CATALOGUE = [
     "priceNote": "November 2026 reference price — confirm today's price",
     "source": "epson.html",
     "specs": {
-      "Connectivity": "Wi-Fi, Wi-Fi Direct",
+      "Connectivity": "Wi-Fi, Wi-Fi Direct, Ethernet",
       "Configuration": "Print, scan, copy, Wi-Fi, ADF, fax, Ethernet",
-      "Warranty": "30,000 pages or 1 year"
+      "Warranty": "30,000 pages or 1 year",
+      "Functions": "Print, scan, copy, fax; ADF",
+      "Printing technology": "Ink tank inkjet",
+      "Borderless": "Up to 4R"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-epson-l5290.jpg",
+    "imageNote": "Official manufacturer product photograph, matched to model; local configuration or included accessories may vary.",
     "review": "Original listing grouped variant models; confirm price and specs per variant.",
     "subcategory": "Colour EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L5290-A4-Wi-Fi-All-in-One-Ink-Tank-Printer-with-ADF/p/C11CJ65506",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://www.epson.com.tr/yazicilar/ev/ecotank-l5290-c11cj65405"
   },
   {
     "brand": "Epson",
@@ -3127,17 +3238,21 @@ window.MANO_CATALOGUE = [
     "source": "epson.html",
     "specs": {
       "Print speed": "Print speed of up to 25.0 ipm (simplex)",
-      "Ink / toner yield": "Ultra-high page yield of 7,500 pages (black) and 6,000 pages (colour)",
+      "Ink / toner yield": "7,500 black / 6,000 colour pages (manufacturer estimate)",
       "Connectivity": "Wi-Fi, Wi-Fi Direct, Ethernet",
       "Configuration": "Print, scan, copy, ADF, duplex, Wi-Fi, network, fax, AirPrint; ISO black 25 ipm, colour 25 ipm",
-      "Warranty": "200,000 pages or 3 years"
+      "Warranty": "200,000 pages or 3 years",
+      "Printing technology": "Heat-Free inkjet, four-colour pigment ink",
+      "Paper size": "A3+ simplex; up to A3 automatic duplex",
+      "Duplex": "Automatic up to A3"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-epson-l15180.jpg",
+    "imageNote": "Official manufacturer product photograph, matched to model; local configuration or included accessories may vary.",
     "subcategory": "A3 Colour",
     "manufacturerUrl": "https://www.epson.co.in/EcoTank-Printers/Epson-EcoTank-L15180-A3-Wi-Fi-Duplex-Multi-Function-Ink-Tank-Printer/p/C11CH71507",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://www.epson.ae/printers/home/ecotank-pro-l15180-c11ch71407by"
   },
   {
     "brand": "Epson",
@@ -3154,7 +3269,8 @@ window.MANO_CATALOGUE = [
     "image": "https://mediaserver.goepson.com/adaptivemedia/rendition?assetDescr=FY22_SCN_V39II_02Photo&clid=SAPDAM&id=e381a1e16d14618eb2c208abe70e26c894553c9a&prclid=banner&prid=1200Wx1200H&vid=e381a1e16d14618eb2c208abe70e26c894553c9a",
     "imageNote": "Exact model matched on official Epson website",
     "subcategory": "Scanner",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Epson",
@@ -3190,7 +3306,8 @@ window.MANO_CATALOGUE = [
     "image": "https://mediaserver.goepson.com/adaptivemedia/rendition?assetDescr=DS-530-II_headon-paper_690x460&clid=SAPDAM&id=ec3be920b18a8d66dc7eee434bafcf3c5d255412&prclid=banner&prid=1200Wx1200H&vid=ec3be920b18a8d66dc7eee434bafcf3c5d255412",
     "imageNote": "Exact model matched on official Epson website",
     "subcategory": "Scanner",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Epson",
@@ -3225,9 +3342,10 @@ window.MANO_CATALOGUE = [
       "Model note": "Model text preserved as printed in supplied price list; please reconfirm complete SKU before ordering."
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Ink Tank Printers",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Brother",
@@ -3380,7 +3498,8 @@ window.MANO_CATALOGUE = [
     "image": "https://www.brother.tw/-/media/ap2/products/printer/mfc-t4500dw/mfc-t4500dw-r.jpg?rev=bdf21b9770d642eeb52836b47a88b118",
     "imageNote": "Manufacturer photo matched in prior project image audit, remote availability unverified",
     "subcategory": "Ink Tank Printers",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Brother",
@@ -3441,15 +3560,21 @@ window.MANO_CATALOGUE = [
       "Connectivity": "USB 2.0, LAN, AirPrint, Mopria, Mobile Connect",
       "Ink / toner yield": "Full capacity toner included. Yield up to 3000 pages (black)*",
       "Features": "Duplex printing, Network",
-      "Warranty": "1 Year"
+      "Warranty": "1 year onsite",
+      "Printing technology": "Monochrome laser",
+      "Functions": "Print only",
+      "Duplex": "Automatic two-sided",
+      "Memory": "128 MB",
+      "Paper tray": "250 sheets"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-brother-hl-l2460dn.png",
+    "imageNote": "Official manufacturer product photograph, matched to model; local configuration or included accessories may vary.",
     "subcategory": "Mono Laser · Single Function",
     "manufacturerUrl": "https://www.brother.in/en/printers/all-printers/hl-l2460dn",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
     "manufacturerMRP": 18990,
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://www.brother.ae/en/printers/all-printers/hl-l2460dn"
   },
   {
     "brand": "Brother",
@@ -3533,15 +3658,21 @@ window.MANO_CATALOGUE = [
       "Connectivity": "WiFi (Dual Band), AirPrint, Mopria, WiFi Direct, LAN, USB 2.0",
       "Ink / toner yield": "Full capacity toner included. Yield up to 11,000 pages (black)*",
       "Features": "Duplex printing, Wi-Fi, 48 ppm, 11,000-page yield (brochure)",
-      "Warranty": "1 Year"
+      "Warranty": "1 year onsite",
+      "Printing technology": "Monochrome laser",
+      "Functions": "Print only",
+      "Duplex": "Automatic two-sided",
+      "Memory": "1 GB",
+      "Paper tray": "250 sheets"
     },
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-brother-hl-l5210dw.jpg",
+    "imageNote": "Official manufacturer product photograph, matched to model; local configuration or included accessories may vary.",
     "subcategory": "Mono Laser · Single Function",
     "manufacturerUrl": "https://www.brother.in/en/printers/all-printers/hl-l5210dw",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
     "manufacturerMRP": 48990,
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "imageSource": "https://www.brother.ca/en/p/HLL5210DW"
   },
   {
     "brand": "Brother",
@@ -3981,9 +4112,10 @@ window.MANO_CATALOGUE = [
       "Warranty": "1-year onsite warranty"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Gaming Laptops",
-    "priceVerification": "Historical source price — current quotation required"
+    "priceVerification": "Historical source price — current quotation required",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "HP",
@@ -4004,11 +4136,12 @@ window.MANO_CATALOGUE = [
       "Warranty": "1 year onsite"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "subcategory": "Gaming laptops",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "HP",
@@ -4029,11 +4162,12 @@ window.MANO_CATALOGUE = [
       "Warranty": "1 year onsite"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "subcategory": "Gaming laptops",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "HP",
@@ -4054,7 +4188,7 @@ window.MANO_CATALOGUE = [
       "Warranty": "1 year onsite"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "subcategory": "Gaming laptops",
@@ -4081,7 +4215,7 @@ window.MANO_CATALOGUE = [
       "Warranty": "1 year onsite"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "subcategory": "Gaming laptops",
@@ -4108,7 +4242,7 @@ window.MANO_CATALOGUE = [
       "Warranty": "1 year onsite"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "subcategory": "Gaming laptops",
@@ -4135,11 +4269,12 @@ window.MANO_CATALOGUE = [
       "Warranty": "1 year onsite"
     },
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "stockAsOf": "2026-12-30",
     "priceDate": "2026-12-30",
     "subcategory": "Gaming laptops",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -4166,7 +4301,7 @@ window.MANO_CATALOGUE = [
     "offer": "UPI offer ₹5000 — terms apply",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Laptops",
     "manufacturerUrl": "https://psref.lenovo.com/Detail/2561?M=83K101MFIN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
@@ -4190,11 +4325,13 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-31",
     "offer": "",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-ideapad-slim-3-15iwc11.png",
+    "imageNote": "Official manufacturer IdeaPad Slim 3 15IWC11 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Laptops",
     "review": "Transcribed model/processor from brochure; verify part number against distributor.",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Product/IdeaPad/IdeaPad_Slim_3_15IWC11",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -4216,10 +4353,11 @@ window.MANO_CATALOGUE = [
     "offer": "",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Laptops",
     "review": "Transcribed model/processor from brochure; verify part number against distributor.",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -4240,9 +4378,10 @@ window.MANO_CATALOGUE = [
     "offer": "",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Laptops",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -4264,13 +4403,14 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-31",
     "offer": "Card EMI offer ₹10000 as printed; conditions apply",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-loq-15ahp9.jpg",
+    "imageNote": "Official manufacturer LOQ 15AHP9 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Gaming laptops",
     "review": "Transcribed model/processor from brochure; verify part number against distributor.",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/laptops/loq-laptops/lenovo-loq-15ahp9/83dx00hpin",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Product/LOQ/LOQ_15AHP9"
   },
   {
     "brand": "Lenovo",
@@ -4291,12 +4431,13 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-31",
     "offer": "Card EMI offer ₹10000 as printed; conditions apply",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-loq-15ahp11.jpg",
+    "imageNote": "Official manufacturer LOQ 15AHP11 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/laptops/loq-laptops/lenovo-loq-15-ahp-11-laptop/83tn00dxin",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://www.lenovo.com/th/en/p/laptops/loq-laptops/lenovo-loq-15-ahp-11-laptop/len101q0016"
   },
   {
     "brand": "Lenovo",
@@ -4318,10 +4459,11 @@ window.MANO_CATALOGUE = [
     "offer": "Card EMI offer ₹18000 as printed; conditions apply",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Gaming laptops",
     "review": "Transcribed model/processor from brochure; verify part number against distributor.",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -4342,12 +4484,13 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-31",
     "offer": "Card EMI offer ₹18000 as printed; conditions apply",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-loq-15irx10.jpg",
+    "imageNote": "Official manufacturer LOQ 15IRX10 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://psref.lenovo.com/detail/LOQ_15IRX10?M=83JE01FTIN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://www.lenovo.com/mx/es/p/laptops/loq-laptops/lenovo-loq-15irx10/83je00urlm"
   },
   {
     "brand": "Lenovo",
@@ -4369,7 +4512,7 @@ window.MANO_CATALOGUE = [
     "offer": "Card EMI offer ₹18000 as printed; conditions apply",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/laptops/legion-laptops/legion-5-series/legion-5i-gen-11-15-inch-intel/83rw004jin",
     "verification": "Exact model manufacturer reference found",
@@ -4394,10 +4537,12 @@ window.MANO_CATALOGUE = [
     },
     "expires": "2026-12-31",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-loq-tower-17iax10.jpg",
+    "imageNote": "Official manufacturer LOQ Tower 17IAX10 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Desktops",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://www.lenovo.com/vn/vi/p/desktops/loq-desktops/lenovo-loq-tower-17iax10/len102q0003",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -4418,10 +4563,12 @@ window.MANO_CATALOGUE = [
     },
     "expires": "2026-12-31",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-loq-tower-17iax10.jpg",
+    "imageNote": "Official manufacturer LOQ Tower 17IAX10 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Desktops",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://www.lenovo.com/vn/vi/p/desktops/loq-desktops/lenovo-loq-tower-17iax10/len102q0003",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -4442,10 +4589,12 @@ window.MANO_CATALOGUE = [
     },
     "expires": "2026-12-31",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-legion-t5-30ias10.png",
+    "imageNote": "Official manufacturer Legion T5 30IAS10 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Desktops",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Product/Legion/Legion_T5_30IAS10",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -4455,8 +4604,8 @@ window.MANO_CATALOGUE = [
     "model": "90Y600D0IN",
     "price": 439999,
     "specs": {
-      "Operating system": "Windows^{®} 11 Home Single Language, English",
-      "Included software": "Microsoft^{®} 365 Basic + Office Home 2024 + Lenovo^{®} AI Now",
+      "Operating system": "Windows 11 Home Single Language",
+      "Included software": "Microsoft 365 Basic + Office Home 2024 + Lenovo AI Now",
       "Processor": "Intel Ultra 7 270K",
       "Memory": "32GB",
       "Storage": "1TB NVMe",
@@ -4468,12 +4617,13 @@ window.MANO_CATALOGUE = [
     },
     "expires": "2026-12-31",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-legion-t7-34ias10.png",
+    "imageNote": "Official manufacturer Legion T7 34IAS10 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Desktops",
     "manufacturerUrl": "https://psref.lenovo.com/Detail/Legion_T7_34IAS10?M=90Y600D0IN",
     "verification": "Manufacturer fields verified; remaining details from catalogue",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://psref.lenovo.com/Detail/Legion_T7_34IAS10?M=90Y6003KUS"
   },
   {
     "brand": "Lenovo",
@@ -4520,7 +4670,7 @@ window.MANO_CATALOGUE = [
     "review": "Repeated part number across five monitor models; verify exact SKU",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Monitors",
     "manufacturerUrl": "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/Lenovo_L24_4r_Monitor/Lenovo_L24_4r_Monitor_Spec.html?ver=1bb29afb-7d59-48dd-8cbc-58ebffad8e0c",
     "verification": "Exact model manufacturer reference found",
@@ -4545,7 +4695,7 @@ window.MANO_CATALOGUE = [
     "review": "Repeated part number across five monitor models; verify exact SKU",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Monitors",
     "manufacturerUrl": "https://support.lenovo.com/gb/en/solutions/pd500899",
     "verification": "Exact model manufacturer reference found",
@@ -4569,12 +4719,13 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-31",
     "review": "",
     "priceNote": "Brochure price valid through 2026-12-31; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-lenovo-legion-27q-10.png",
+    "imageNote": "Official manufacturer product photograph, matched to model; local configuration or included accessories may vary.",
     "subcategory": "Monitors",
     "manufacturerUrl": "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/Legion_27Q_10_Monitor/Legion_27Q_10_Monitor_Spec.pdf#page=2",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Dated customer brochure price, valid through 2026-12-31"
+    "priceVerification": "Dated customer brochure price, valid through 2026-12-31",
+    "imageSource": "https://www.lenovo.com/it/it/p/accessories-and-software/monitors/gaming/68c6gac4eu?srsltid=AfmBOorYLXgS7ObsAOoYhA6akZPLG2bdw06idgOuXbkGBKxEhNh-Qpzl"
   },
   {
     "brand": "Lenovo",
@@ -4598,12 +4749,13 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-15",
     "offer": "Former cashback ₹3000",
     "priceNote": "Brochure price valid through 2026-12-15; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/lenovo-zaej0054in.png",
+    "imageNote": "Official exact-SKU manufacturer photograph (rear view).",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://store.lenovo.com/in/en/tb311xu-acc-4g-64gbe-in-ons-tpu-miid-zaej0054in-468.html",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Expired source — quotation required"
+    "priceVerification": "Expired source — quotation required",
+    "imageSource": "https://store.lenovo.com/in/en/tb311xu-acc-4g-64gbe-in-ons-tpu-miid-zaej0054in-2191.html"
   },
   {
     "brand": "Lenovo",
@@ -4628,9 +4780,10 @@ window.MANO_CATALOGUE = [
     "offer": "Former cashback ₹4000",
     "priceNote": "Brochure price valid through 2026-12-15; confirm current rate",
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Tablets",
-    "priceVerification": "Expired source — quotation required"
+    "priceVerification": "Expired source — quotation required",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -4654,12 +4807,13 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "priceNote": "Brochure price valid through 2026-12-15; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-lenovo-idea-tab-plus-tb361.jpg",
+    "imageNote": "Official manufacturer Lenovo Idea Tab Plus TB361 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://store.lenovo.com/in/en/tb361zu-acc-12g-256glg-in-ons-pen-miid-zagf0150in-964.html",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Expired source — quotation required"
+    "priceVerification": "Expired source — quotation required",
+    "imageSource": "https://www.lenovo.com/us/en/p/tablets/android-tablets/idea-tab-series/lenovo-idea-tab-plus/zag70922us"
   },
   {
     "brand": "Lenovo",
@@ -4683,10 +4837,12 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "priceNote": "Brochure price valid through 2026-12-15; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-lenovo-idea-tab-plus-tb361.jpg",
+    "imageNote": "Official manufacturer Lenovo Idea Tab Plus TB361 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Tablets",
-    "priceVerification": "Expired source — quotation required"
+    "priceVerification": "Expired source — quotation required",
+    "imageSource": "https://www.lenovo.com/us/en/p/tablets/android-tablets/idea-tab-series/lenovo-idea-tab-plus/zag70922us",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "Lenovo",
@@ -4710,12 +4866,13 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "priceNote": "Brochure price valid through 2026-12-15; confirm current rate",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-lenovo-idea-tab-plus-tb361.jpg",
+    "imageNote": "Official manufacturer Lenovo Idea Tab Plus TB361 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-idea-tab-plus/zagf0168in",
     "verification": "Exact model manufacturer reference found",
-    "priceVerification": "Expired source — quotation required"
+    "priceVerification": "Expired source — quotation required",
+    "imageSource": "https://www.lenovo.com/us/en/p/tablets/android-tablets/idea-tab-series/lenovo-idea-tab-plus/zag70922us"
   },
   {
     "brand": "HP",
@@ -4737,10 +4894,12 @@ window.MANO_CATALOGUE = [
     "priceDate": "2026-12-30",
     "offer": "Festival offer: 3 years ADP + 3 years warranty ₹3,499; terms apply",
     "priceNote": "Customer price list updated 30 Dec 2026; confirm at showroom",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-hp-15-fd0000.jpg",
+    "imageNote": "Official manufacturer HP 15-fd0000 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Laptops",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "imageSource": "https://support.hp.com/lamerica_nsc_cnt_amer-es/product/details/hp-15.6-inch-laptop-pc-15-fd0000/model/2102764694",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "HP",
@@ -4762,10 +4921,12 @@ window.MANO_CATALOGUE = [
     "priceDate": "2026-12-30",
     "offer": "Festival offer: 3 years ADP + 3 years warranty ₹3,499; terms apply",
     "priceNote": "Customer price list updated 30 Dec 2026; confirm at showroom",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-hp-15-fc0000.jpg",
+    "imageNote": "Official manufacturer HP 15-fc0000 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Laptops",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "imageSource": "https://support.hp.com/es-es/document/ish_7412015-7429500-16",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "HP",
@@ -4787,10 +4948,12 @@ window.MANO_CATALOGUE = [
     "priceDate": "2026-12-30",
     "offer": "Festival offer: 3 years ADP + 3 years warranty ₹3,499; terms apply",
     "priceNote": "Customer price list updated 30 Dec 2026; confirm at showroom",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-hp-15-fc0000.jpg",
+    "imageNote": "Official manufacturer HP 15-fc0000 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Laptops",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "imageSource": "https://support.hp.com/es-es/document/ish_7412015-7429500-16",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "HP",
@@ -4812,10 +4975,12 @@ window.MANO_CATALOGUE = [
     "priceDate": "2026-12-30",
     "offer": "Festival offer: 3 years ADP + 3 years warranty ₹3,499; terms apply",
     "priceNote": "Customer price list updated 30 Dec 2026; confirm at showroom",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-hp-15-fc0000.jpg",
+    "imageNote": "Official manufacturer HP 15-fc0000 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Laptops",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "imageSource": "https://support.hp.com/es-es/document/ish_7412015-7429500-16",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "HP",
@@ -4837,10 +5002,12 @@ window.MANO_CATALOGUE = [
     "priceDate": "2026-12-30",
     "offer": "Festival offer: 3 years ADP + 3 years warranty ₹3,499; terms apply",
     "priceNote": "Customer price list updated 30 Dec 2026; confirm at showroom",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-hp-15-fd0000.jpg",
+    "imageNote": "Official manufacturer HP 15-fd0000 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Laptops",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "imageSource": "https://support.hp.com/lamerica_nsc_cnt_amer-es/product/details/hp-15.6-inch-laptop-pc-15-fd0000/model/2102764694",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "HP",
@@ -4862,10 +5029,12 @@ window.MANO_CATALOGUE = [
     "priceDate": "2026-12-30",
     "offer": "Festival offer: 3 years ADP + 3 years warranty ₹3,499; terms apply",
     "priceNote": "Customer price list updated 30 Dec 2026; confirm at showroom",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-hp-15-fd0000.jpg",
+    "imageNote": "Official manufacturer HP 15-fd0000 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Laptops",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "imageSource": "https://support.hp.com/lamerica_nsc_cnt_amer-es/product/details/hp-15.6-inch-laptop-pc-15-fd0000/model/2102764694",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "HP",
@@ -4887,10 +5056,12 @@ window.MANO_CATALOGUE = [
     "priceDate": "2026-12-30",
     "offer": "Festival offer: 3 years ADP + 3 years warranty ₹3,499; terms apply",
     "priceNote": "Customer price list updated 30 Dec 2026; confirm at showroom",
-    "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "image": "images/catalogue/family-hp-15-fd2000.jpg",
+    "imageNote": "Official manufacturer HP 15-fd2000 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
     "subcategory": "Laptops",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "imageSource": "https://support.hp.com/us-en/product/details/model/2102843478",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   },
   {
     "brand": "HP",
@@ -4913,7 +5084,7 @@ window.MANO_CATALOGUE = [
     "priceDate": "2026-12-30",
     "priceNote": "Customer price list updated 30 Dec 2026; confirm at showroom",
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Gaming laptops",
     "manufacturerUrl": "https://www.hp.com/in-en/shop/products/laptops/victus-gaming-laptop-15-fa2303tx-c2jq3pa-acj",
     "verification": "Exact model manufacturer reference found",
@@ -4940,8 +5111,9 @@ window.MANO_CATALOGUE = [
     "priceDate": "2026-12-30",
     "priceNote": "Customer price list updated 30 Dec 2026; confirm at showroom",
     "image": "",
-    "imageNote": "Exact model photo pending verification",
+    "imageNote": "Exact model photograph not yet verified; no substitute shown.",
     "subcategory": "Gaming laptops",
-    "priceVerification": "Latest supplied customer price list, dated 2026-12-30"
+    "priceVerification": "Latest supplied customer price list, dated 2026-12-30",
+    "verification": "Catalogue specifications only; manufacturer exact-model confirmation pending."
   }
 ];
