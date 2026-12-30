@@ -1,6 +1,6 @@
 # Mano Computers catalogue audit — 30 December 2026
 
-All 216 records retained. 38 of 39 outstanding image entries have a sourced exact-model or explicitly labelled family photo, stored locally. 215/216 now have an image; one unconfirmed SKU (83UG00HIN) remains without a photograph. No generated product imagery. Two monitor photos are rear/port views. Some photos depict the shared chassis rather than SKU accessories or finish.
+All 216 records retained. All 39 outstanding image entries now have a sourced exact-model or explicitly labelled family photo, stored locally. 216/216 have an image. Two printed SKUs were corrected from 83UG00HIN to 83UG000HIN and 83JG00H11N to 83JG00H1IN based on exact manufacturer/retailer and distributor evidence; old product links remain supported. No generated product imagery. Two monitor photos are rear/port views. Some photos depict the shared chassis rather than SKU accessories or finish.
 
 ## Price verification
 
@@ -28,8 +28,8 @@ The new review checks all 39 unresolved photo records individually against manuf
 | 15-FA2554TX | Sourced photo | Exact distributor corroborates core specifications; colour conflict flagged |
 | 15-FA2190TX | Sourced photo | Exact retailer corroborates core specifications; colour conflict flagged |
 | 15-FA2495TX | Sourced photo | Exact retailer corroborates core specifications; manufacturer direct confirmation pending |
-| 83UG00HIN | Pending | Printed SKU unresolved; no matching exact chassis photograph found. Brochure specifications only. |
-| 83JG00H11N | Sourced photo | Printed SKU unresolved; manufacturer 83JG model-family exists, exact configuration not independently established |
+| 83UG000HIN | Sourced exact-model photo | Corrected SKU, manufacturer and exact retailer references |
+| 83JG00H1IN | Sourced photo | Corrected SKU corroborated by exact distributor |
 | 83RW004JIN | Sourced photo | Exact manufacturer SKU and major fields corroborated; remaining details from catalogue |
 | L24-4R | Sourced photo | Manufacturer model specifications verified; exact printed part number needs confirmation |
 | L27-4r | Sourced photo | Manufacturer model specifications verified; exact printed part number needs confirmation |
