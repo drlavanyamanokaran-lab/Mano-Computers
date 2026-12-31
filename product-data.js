@@ -1191,8 +1191,8 @@ window.MANO_CATALOGUE = [
         "alt": "Representative HP 19.5-inch monitor"
       },
       "accessories": {
-        "image": "https://www.hp.com/fr-fr/shop/Html/Merch/Images/c08056797_1750x1285.jpg",
-        "source": "https://www.hp.com/fr-fr/shop/product.aspx?id=240j7aa&opt=abf&sel=acc",
+        "image": "https://br-media.hptiendaenlinea.com/catalog/product/h/p/hp150-01.png",
+        "source": "https://www.hp.com/br-pt/shop/kit-de-mouse-e-teclado-hp-150-240j7aa.html",
         "alt": "Representative HP wired keyboard and mouse"
       },
       "note": "Representative accessories shown; confirm included monitor, keyboard and mouse models with showroom."
@@ -1286,8 +1286,8 @@ window.MANO_CATALOGUE = [
         "alt": "Representative HP 19.5-inch monitor"
       },
       "accessories": {
-        "image": "https://www.hp.com/fr-fr/shop/Html/Merch/Images/c08056797_1750x1285.jpg",
-        "source": "https://www.hp.com/fr-fr/shop/product.aspx?id=240j7aa&opt=abf&sel=acc",
+        "image": "https://br-media.hptiendaenlinea.com/catalog/product/h/p/hp150-01.png",
+        "source": "https://www.hp.com/br-pt/shop/kit-de-mouse-e-teclado-hp-150-240j7aa.html",
         "alt": "Representative HP wired keyboard and mouse"
       },
       "note": "Representative accessories shown; confirm included monitor, keyboard and mouse models with showroom."
