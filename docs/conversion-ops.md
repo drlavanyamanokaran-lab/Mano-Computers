@@ -1,0 +1,14 @@
+# Mano Computers sales conversion — preview
+## Campaign
+Edit campaign.json: startsOn and endsOn are inclusive India dates. Existing prices remain in product-data.js; expired offer prices are suppressed in the public UI. The draft proposed end date is 31 January 2027 and must be confirmed before production release. Set featured to ordered existing brand|SKU values. Record stock only when checked; status available/order/soldout and checkedOn date. The staff editor exports a JSON draft, and changes require manager commit. Private stock quantities/ageing belong in mano_inventory_priorities, not public JSON.
+## Verification
+Acer: Mano price 61990, manufacturer A325-53 UN.34YSI.01W lists 500 GB (Mano list 512 GB). Exact stock SKU/capacity and Office edition remain unconfirmed. HP: Mano price 62990, part D0NZ5PA, Core 3 100U, 8/512, 15.6 FHD, published exact-model listing; stock and offer terms not independently verified. Dell: Mano price 74990, EC24250 matching family, Core 3 100U, 8/512, 23.8 display, exact order code, colour and accessories not established. Do not change list prices from external sources. 30 Dec stock entries are dated list entries, not live inventory.
+## Staff workflow
+Supabase project's existing CRM is not wired to the catalogue. Use privately maintained tables mano_inventory_priorities and mano_sales_outcomes; only authorized dashboard users can edit. In WhatsApp copy the MC UUID enquiry reference and campaign source. Enter one row per actual received enquiry; fill showroom_visit_on after actual visit and sale_on/sale_value after invoice. Do not enter contact details. Preview clicks are separately tagged preview. Production analytics count incoming events as directional, not fraud-proof; visit represents browser session (no lifetime identity). Event ingestion doesn't read data and accepts no customer identifiers. WhatsApp click is NOT a received enquiry.
+Owner report: use SQL Editor (not a public page).
+```sql
+select source,event_type,count(*) from public.mano_web_events where channel='production' group by source,event_type order by source,event_type;
+select source,count(*) as received_enquiries,count(showroom_visit_on) as showroom_visits,count(sale_on) as sales,sum(sale_value) filter (where sale_on is not null) as sales_value from public.mano_sales_outcomes group by source order by source;
+```
+## Photography
+Four Dell/HP tower bundles display separate genuine model-family tower photos with example 19.5-inch same-brand monitor plus wired keyboard/mouse photos; accessory models representative as agreed. Internal source notes are in catalogue. Where a clean manufacturer-CDN file was not available, clean product packshots from matching model-family retailers replace inaccurate brochure or rear-only visuals. Manufacturer verification and showroom configuration are distinct.
