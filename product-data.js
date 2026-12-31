@@ -995,7 +995,7 @@ window.MANO_CATALOGUE = [
     "bundlePhoto": {
       "monitor": {
         "image": "https://i.dell.com/is/image/DellContent/content/dam/images/products/electronics-and-accessories/dell/monitors/e-series/e2020h/e2020h-cfp-00000ff000-bk.psd?hei=1280&layer=1&perspective=700%2C1062%2C4299%2C1062%2C4299%2C3067%2C699%2C3066&pos=-563%2C-923&src=is%7BDellContent%2Fcontent%2Fdam%2Fimages%2Fscreenfills%2Fdell-brand%2Fproductivity%2Fdell-brand-screenfill-presentation-dashboard-dark.psd%3Fsize%3D4000%2C4000%7D&wid=1280",
-        "source": "Dell official E2020H 19.5-inch monitor photograph",
+        "source": "https://www.dell.com/en-uk/dfh/lp/outlet-deals",
         "alt": "Representative Dell 19.5-inch monitor"
       },
       "accessories": {
@@ -1091,7 +1091,7 @@ window.MANO_CATALOGUE = [
     "bundlePhoto": {
       "monitor": {
         "image": "https://i.dell.com/is/image/DellContent/content/dam/images/products/electronics-and-accessories/dell/monitors/e-series/e2020h/e2020h-cfp-00000ff000-bk.psd?hei=1280&layer=1&perspective=700%2C1062%2C4299%2C1062%2C4299%2C3067%2C699%2C3066&pos=-563%2C-923&src=is%7BDellContent%2Fcontent%2Fdam%2Fimages%2Fscreenfills%2Fdell-brand%2Fproductivity%2Fdell-brand-screenfill-presentation-dashboard-dark.psd%3Fsize%3D4000%2C4000%7D&wid=1280",
-        "source": "Dell official E2020H 19.5-inch monitor photograph",
+        "source": "https://www.dell.com/en-uk/dfh/lp/outlet-deals",
         "alt": "Representative Dell 19.5-inch monitor"
       },
       "accessories": {
@@ -6662,15 +6662,15 @@ window.MANO_CATALOGUE = [
       "Touchscreen": "10-point Multi-touch",
       "Software": "Android 15"
     },
-    "image": "images/catalogue/family-lenovo-idea-tab-plus-tb361.jpg",
-    "imageNote": "Official manufacturer Lenovo Idea Tab Plus TB361 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
+    "image": "https://lcdn.altex.ro/media/catalog/product/l/e/lenovo_idea_tab_plus_grey_05_5a91d21e.jpg",
+    "imageNote": "Clean Cloud Grey Idea Tab Plus 12.1 front model-family product photograph. Exact regional accessory configuration may vary.",
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://store.lenovo.com/in/en/zag70923in-849.html",
     "verification": "13 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
     "priceVerification": "Expired source — quotation required",
-    "imageSource": "https://www.lenovo.com/us/en/p/tablets/android-tablets/idea-tab-series/lenovo-idea-tab-plus/zag70922us",
+    "imageSource": "https://altex.ro/tableta-lenovo-idea-tab-plus-12-1-256gb-12gb-ram-wi-fi-cloud-gray-lenovo-tab-pen/cpd/ZAG70016GR/",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Processor": {
