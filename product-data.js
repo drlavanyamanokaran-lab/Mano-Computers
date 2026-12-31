@@ -991,7 +991,20 @@ window.MANO_CATALOGUE = [
     "unconfirmedCatalogueDetails": {},
     "image": "https://os-jo.com/image/cache/catalog/products/desktop/Dell-Vostro-3030/DELL-VOSTRO-3030-1200x1200.jpg",
     "imageSource": "https://os-jo.com/dell-vostro-3030-micro-tower-business-desktop-14th-gen-intel-core-i3-14100-8gb-ddr5-memory-512gb-m-2-pcie-nvme-ssd-wi-fi-and-bluetooth-black",
-    "imageNote": "Model-family reference photograph; exact finish, peripherals and configuration may vary."
+    "imageNote": "Model-family reference photograph; exact finish, peripherals and configuration may vary.",
+    "bundlePhoto": {
+      "monitor": {
+        "image": "https://i.dell.com/is/image/DellContent/content/dam/images/products/electronics-and-accessories/dell/monitors/e-series/e2020h/e2020h-cfp-00000ff000-bk.psd?hei=1280&layer=1&perspective=700%2C1062%2C4299%2C1062%2C4299%2C3067%2C699%2C3066&pos=-563%2C-923&src=is%7BDellContent%2Fcontent%2Fdam%2Fimages%2Fscreenfills%2Fdell-brand%2Fproductivity%2Fdell-brand-screenfill-presentation-dashboard-dark.psd%3Fsize%3D4000%2C4000%7D&wid=1280",
+        "source": "Dell official E2020H 19.5-inch monitor photograph",
+        "alt": "Representative Dell 19.5-inch monitor"
+      },
+      "accessories": {
+        "image": "https://www.tpstech.in/cdn/shop/files/KB216_MS116.png?v=1730623569",
+        "source": "https://www.tpstech.in/products/dell-kb216-ms116-usb-wired-keyboard-and-optical-mouse-combo",
+        "alt": "Representative Dell wired keyboard and mouse"
+      },
+      "note": "Representative accessories shown; confirm included monitor, keyboard and mouse models with showroom."
+    }
   },
   {
     "brand": "Dell",
@@ -1074,7 +1087,20 @@ window.MANO_CATALOGUE = [
     "image": "https://www.tnc.com.vn/uploads/product/sp2025/ext/may-bo-dell-slim-ecs1250-42slim14400-01-156640.jpg",
     "imageSource": "https://www.tnc.com.vn/may-bo-dell-slim-ecs1250-42slim14400-01.html",
     "imageNote": "Model-family reference photograph; exact finish, peripherals and configuration may vary.",
-    "manufacturerUrl": "https://www.dell.com/en-us/shop/Desktop/spd/DellSlimECS1250/ecs1250_so_21"
+    "manufacturerUrl": "https://www.dell.com/en-us/shop/Desktop/spd/DellSlimECS1250/ecs1250_so_21",
+    "bundlePhoto": {
+      "monitor": {
+        "image": "https://i.dell.com/is/image/DellContent/content/dam/images/products/electronics-and-accessories/dell/monitors/e-series/e2020h/e2020h-cfp-00000ff000-bk.psd?hei=1280&layer=1&perspective=700%2C1062%2C4299%2C1062%2C4299%2C3067%2C699%2C3066&pos=-563%2C-923&src=is%7BDellContent%2Fcontent%2Fdam%2Fimages%2Fscreenfills%2Fdell-brand%2Fproductivity%2Fdell-brand-screenfill-presentation-dashboard-dark.psd%3Fsize%3D4000%2C4000%7D&wid=1280",
+        "source": "Dell official E2020H 19.5-inch monitor photograph",
+        "alt": "Representative Dell 19.5-inch monitor"
+      },
+      "accessories": {
+        "image": "https://www.tpstech.in/cdn/shop/files/KB216_MS116.png?v=1730623569",
+        "source": "https://www.tpstech.in/products/dell-kb216-ms116-usb-wired-keyboard-and-optical-mouse-combo",
+        "alt": "Representative Dell wired keyboard and mouse"
+      },
+      "note": "Representative accessories shown; confirm included monitor, keyboard and mouse models with showroom."
+    }
   },
   {
     "brand": "HP",
@@ -1157,7 +1183,20 @@ window.MANO_CATALOGUE = [
         "source": "https://www.stephanis.com.cy/en/products/408847",
         "note": "Model-family reference photograph; exact finish, peripherals and configuration may vary."
       }
-    ]
+    ],
+    "bundlePhoto": {
+      "monitor": {
+        "image": "https://hp.widen.net/content/uzozyvfwpa/png/uzozyvfwpa.png?color=ffffff00&dpi=72&h=400&w=400",
+        "source": "https://support.hp.com/us-en/product/details/hp-p204-19.5-inch-monitor/26609838",
+        "alt": "Representative HP 19.5-inch monitor"
+      },
+      "accessories": {
+        "image": "https://www.hp.com/fr-fr/shop/Html/Merch/Images/c08056797_1750x1285.jpg",
+        "source": "https://www.hp.com/fr-fr/shop/product.aspx?id=240j7aa&opt=abf&sel=acc",
+        "alt": "Representative HP wired keyboard and mouse"
+      },
+      "note": "Representative accessories shown; confirm included monitor, keyboard and mouse models with showroom."
+    }
   },
   {
     "brand": "HP",
@@ -1239,7 +1278,20 @@ window.MANO_CATALOGUE = [
         "source": "https://odrr.in/product/hp-omnidesk-slim-s03-0022in-desktop-14th-gen-intel-core-i3-14100-16-gb-ram-512-gb-ssd-windows-11-home-ms-office-2024-wired-keyboard-and-mouse-black?f_content=4&f_id=desktops&f_source=collection&size=OS",
         "note": "Exact model reference photo from retailer; bundled monitor not pictured"
       }
-    ]
+    ],
+    "bundlePhoto": {
+      "monitor": {
+        "image": "https://hp.widen.net/content/uzozyvfwpa/png/uzozyvfwpa.png?color=ffffff00&dpi=72&h=400&w=400",
+        "source": "https://support.hp.com/us-en/product/details/hp-p204-19.5-inch-monitor/26609838",
+        "alt": "Representative HP 19.5-inch monitor"
+      },
+      "accessories": {
+        "image": "https://www.hp.com/fr-fr/shop/Html/Merch/Images/c08056797_1750x1285.jpg",
+        "source": "https://www.hp.com/fr-fr/shop/product.aspx?id=240j7aa&opt=abf&sel=acc",
+        "alt": "Representative HP wired keyboard and mouse"
+      },
+      "note": "Representative accessories shown; confirm included monitor, keyboard and mouse models with showroom."
+    }
   },
   {
     "brand": "Acer",
@@ -6117,14 +6169,14 @@ window.MANO_CATALOGUE = [
       "Accessories": "Clearcase",
       "Warranty": "1 year"
     },
-    "image": "images/catalogue/lenovo-zaeh0019in.png",
-    "imageNote": "Official manufacturer model image, stored in project",
+    "image": "https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Tablets%20And%20iPads%20/Images/317548_0_rdalQTmtN4.png?updatedAt=1754656769481",
+    "imageNote": "Clean front-facing Polar Blue Lenovo Tab 10.1 model-family product photograph, sourced from exact ZAEH0180IN listing. Capacity and connectivity vary by SKU.",
     "expires": "2026-12-15",
     "offer": "Former cashback ₹3000",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://store.lenovo.com/in/en/tb311fu-acc-4g-64gbe-in-ons-tpu-miid-zaeh0019in-2191.html",
     "verification": "9 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "imageSource": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab/zaeh0019in?srsltid=AfmBOorhqsHVzsURRuWW8H6wx3KpZff0eiWPiVPjLmUx2H89KP8-i49Y",
+    "imageSource": "https://www.croma.com/lenevo-tab-wi-fi-android-tablet-10-1-inch-4gb-ram-128gb-rom-polar-blue-/p/317548",
     "priceVerification": "Expired source — quotation required",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
@@ -6202,15 +6254,15 @@ window.MANO_CATALOGUE = [
       "Accessories": "Clear case with built-in kickstand",
       "Warranty": "1 year"
     },
-    "image": "images/catalogue/lenovo-zaeh0019in.png",
-    "imageNote": "Official manufacturer Lenovo Tab TB311FU model-family photograph. Cosmetic finish and included accessories may vary by SKU.",
+    "image": "https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Tablets%20And%20iPads%20/Images/317548_0_rdalQTmtN4.png?updatedAt=1754656769481",
+    "imageNote": "Clean front-facing Polar Blue Lenovo Tab 10.1 model-family product photograph, sourced from exact ZAEH0180IN listing. Capacity and connectivity vary by SKU.",
     "expires": "2026-12-15",
     "offer": "Former cashback ₹3000",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://psreftest.lenovo.com/Detail/Lenovo_Tab?M=ZAEH0180IN",
     "verification": "10 specification fields supported by exact-model listings; remaining catalogue claims labelled separately.",
     "priceVerification": "Expired source — quotation required",
-    "imageSource": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab/zaeh0019in?srsltid=AfmBOorhqsHVzsURRuWW8H6wx3KpZff0eiWPiVPjLmUx2H89KP8-i49Y",
+    "imageSource": "https://www.croma.com/lenevo-tab-wi-fi-android-tablet-10-1-inch-4gb-ram-128gb-rom-polar-blue-/p/317548",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Processor": {
@@ -6713,15 +6765,15 @@ window.MANO_CATALOGUE = [
       "Software": "Android 16",
       "Warranty": "1 year"
     },
-    "image": "images/catalogue/family-lenovo-tab-plus-gen-2.jpg",
-    "imageNote": "Official manufacturer Lenovo Tab Plus Gen 2 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
+    "image": "https://p1-ofp.static.pub/ShareResource/optimized/pdp/lenovo/lenovo-tab-series/LEN103L0038/gallery-2-tab-front.png",
+    "imageNote": "Official Lenovo front photograph of the 12.1-inch Tab Plus Gen 2 family.",
     "expires": "2026-12-15",
     "offer": "",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab-plus-gen-2-12.1-inch-mediatek/zaht0118in",
     "verification": "16 specification fields supported by exact-model listings; remaining catalogue claims labelled separately.",
     "priceVerification": "Expired source — quotation required",
-    "imageSource": "https://news.lenovo.com/pressroom/press-releases/tab-plus-gen-2-smarter-more-immersive-entertainment/36_lenovo_tab_plus_gen_2_4_stand_modes/",
+    "imageSource": "https://www.lenovo.com/us/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab-plus-gen-2-12.1-inch-mediatek/zaht0078us",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Processor": {
@@ -6827,15 +6879,15 @@ window.MANO_CATALOGUE = [
       "Software": "Android 16",
       "Accessories": "Clear case"
     },
-    "image": "images/catalogue/family-lenovo-tab-plus-gen-2.jpg",
-    "imageNote": "Official manufacturer Lenovo Tab Plus Gen 2 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
+    "image": "https://p1-ofp.static.pub/ShareResource/optimized/pdp/lenovo/lenovo-tab-series/LEN103L0038/gallery-2-tab-front.png",
+    "imageNote": "Official Lenovo front photograph of the 12.1-inch Tab Plus Gen 2 family.",
     "expires": "2026-12-15",
     "offer": "",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab-plus-gen-2-12.1-inch-mediatek/zaht0000in?cid=in%3Aseo%3A9w15igl",
     "verification": "12 specification fields supported by exact-model listings; remaining catalogue claims labelled separately.",
     "priceVerification": "Expired source — quotation required",
-    "imageSource": "https://news.lenovo.com/pressroom/press-releases/tab-plus-gen-2-smarter-more-immersive-entertainment/36_lenovo_tab_plus_gen_2_4_stand_modes/",
+    "imageSource": "https://www.lenovo.com/us/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab-plus-gen-2-12.1-inch-mediatek/zaht0078us",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Processor": {
@@ -6919,13 +6971,13 @@ window.MANO_CATALOGUE = [
       "Weight": "0.54kgs / 1.19lbs",
       "Touchscreen": "10-point Multi-touch"
     },
-    "image": "images/catalogue/family-lenovo-idea-tab-plus-tb361.jpg",
-    "imageNote": "Official manufacturer Lenovo Idea Tab Plus TB361 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
+    "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19398/19398974.jpg",
+    "imageNote": "Clean Luna Grey Idea Tab Plus 12.1 model-family product photograph. Storage, accessories and connectivity vary by SKU.",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://store.lenovo.com/in/en/tb361zu-acc-8g-256glg-in-ons-pen-miid-zagf0149in-964.html",
     "verification": "11 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
     "priceVerification": "Historical source price — current quotation required",
-    "imageSource": "https://www.lenovo.com/us/en/p/tablets/android-tablets/idea-tab-series/lenovo-idea-tab-plus/zag70922us",
+    "imageSource": "https://www.bestbuy.ca/en-ca/product/lenovo-idea-tab-plus-12-1-128gb-android-15-tablet-with-mediatek-dimensity-6400-8-core-processor-exclusive-retail-partner/19398974",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Processor": {
@@ -7202,13 +7254,13 @@ window.MANO_CATALOGUE = [
       "Part number": "ZAEG0048IN",
       "Weight": "0.64kgs / 1.41lbs"
     },
-    "image": "images/catalogue/family-lenovo-yoga-tab-plus.jpg",
-    "imageNote": "Official manufacturer Lenovo Yoga Tab Plus model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
+    "image": "https://www.bluelynxonline.com/35581/lenovo-yoga-tab-plus-127-inch-3k-anti-reflection.jpg",
+    "imageNote": "Tidal Teal Yoga Tab Plus 12.7 model-family front and rear packshot. Storage and accessories vary by SKU.",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-yoga-tab-plus/zaeg0048in?CID=in%3Aemail%3A8goiw0&bc_pid=WkFFRzAwNDhJTg%3D%3D&bvstate=pg%3A2%2Fct%3Ar",
     "verification": "12 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
     "priceVerification": "Historical source price — current quotation required",
-    "imageSource": "https://psref.lenovo.com/Detail/Yoga_Tab_Plus?M=ZAEG0157CZ",
+    "imageSource": "https://www.bluelynxonline.com/tablets/8998-lenovo-yoga-tab-plus-127-inch-3k-anti-reflection.html",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Processor": {
@@ -7293,8 +7345,8 @@ window.MANO_CATALOGUE = [
       "Ports": "1x USB 3.0 Type-C with support for DisplayPort 1.4 / PD 3.0)",
       "Bluetooth": "Bluetooth 5.3 Wireless Card (*Bluetooth version may change with OS version different.)"
     },
-    "image": "https://in.store.asus.com/media/catalog/product/a/s/asus-pad_ksp_.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=800&width=800&canvas=800:800",
-    "imageNote": "Exact SKU image from official ASUS Store product gallery",
+    "image": "https://dlcdnwebimgs.asus.com/gain/bbb98a6b-f5af-4524-bda9-1d5b8655d194/w800",
+    "imageNote": "Official ASUS Pad T3201 front product photograph; storage configuration varies.",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://in.store.asus.com/asus-t3201m5a-tl004dw-ultra-slim-oled-pad.html",
     "verification": "13 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
@@ -7361,7 +7413,8 @@ window.MANO_CATALOGUE = [
     "unconfirmedCatalogueDetails": {
       "Configuration (brochure)": "MediaTek D8300/ 8GB/ 128GB SSD/ 12.2\" OLED 2.8K 144Hz/ 13MP+5MP/ 9000mAh/ 523Gm / 6.5mm thin/ 45W type-C Charger/ \"/ 4 Speackers With Dolby Atmos/ Wifi 6E/ White/ Android 16/ 1YR"
     },
-    "specificationSource": "https://in.store.asus.com/asus-t3201m5a-tl004dw-ultra-slim-oled-pad.html"
+    "specificationSource": "https://in.store.asus.com/asus-t3201m5a-tl004dw-ultra-slim-oled-pad.html",
+    "imageSource": "https://www.asus.com/mobile-handhelds/tablets/all-series/asus-pad-t3201/"
   },
   {
     "brand": "ASUS",
@@ -7389,8 +7442,8 @@ window.MANO_CATALOGUE = [
       "Dimensions": "27.1 × 18.2 × 0.65 cm",
       "Accessories": "1 Unit ASUS Pad / 1 Unit Adaptor / 1 Unit USB Type-C Cable / 1 Unit Protective Cover / 1 Unit Eject Pin"
     },
-    "image": "https://in.store.asus.com/media/catalog/product/a/s/asus-pad_ksp__1.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=800&width=800&canvas=800:800",
-    "imageNote": "Exact SKU image from official ASUS Store product gallery",
+    "image": "https://dlcdnwebimgs.asus.com/gain/bbb98a6b-f5af-4524-bda9-1d5b8655d194/w800",
+    "imageNote": "Official ASUS Pad T3201 front product photograph; storage configuration varies.",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://in.store.asus.com/asus-t3201m5a-tl005dw-ultra-slim-oled-pad.html",
     "verification": "16 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
@@ -7472,7 +7525,8 @@ window.MANO_CATALOGUE = [
       "Connectivity": "Wi-Fi 6E(802.11ax) (Dual band) 2*2",
       "Configuration (brochure)": "MediaTek D8300/ 8GB/ 256GB SSD/ 12.2\" OLED 2.8K 144Hz/ 13MP+5MP/ 9000mAh/ 523Gm / 6.5mm thin/ 45W type-C Charger/ \"/ 4 Speackers With Dolby Atmos/ Wifi 6E/ White/ Android 16/ 1Y"
     },
-    "specificationSource": "https://in.store.asus.com/asus-t3201m5a-tl005dw-ultra-slim-oled-pad.html"
+    "specificationSource": "https://in.store.asus.com/asus-t3201m5a-tl005dw-ultra-slim-oled-pad.html",
+    "imageSource": "https://www.asus.com/mobile-handhelds/tablets/all-series/asus-pad-t3201/"
   },
   {
     "brand": "ASUS",
@@ -21931,13 +21985,13 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-15",
     "offer": "Former cashback ₹3000",
     "priceNote": "Brochure price valid through 2026-12-15; confirm current rate",
-    "image": "images/catalogue/lenovo-zaej0054in.png",
-    "imageNote": "Official exact-SKU manufacturer photograph (rear view).",
+    "image": "https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Tablets%20And%20iPads%20/Images/317548_0_rdalQTmtN4.png?updatedAt=1754656769481",
+    "imageNote": "Clean front-facing Polar Blue Lenovo Tab 10.1 model-family product photograph, sourced from exact ZAEH0180IN listing. Capacity and connectivity vary by SKU.",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://store.lenovo.com/in/en/tb311xu-acc-4g-64gbe-in-ons-tpu-miid-zaej0054in-468.html",
     "verification": "19 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
     "priceVerification": "Expired source — quotation required",
-    "imageSource": "https://store.lenovo.com/in/en/tb311xu-acc-4g-64gbe-in-ons-tpu-miid-zaej0054in-2191.html",
+    "imageSource": "https://www.croma.com/lenevo-tab-wi-fi-android-tablet-10-1-inch-4gb-ram-128gb-rom-polar-blue-/p/317548",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Processor": {
@@ -22152,13 +22206,13 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "priceNote": "Brochure price valid through 2026-12-15; confirm current rate",
-    "image": "images/catalogue/family-lenovo-idea-tab-plus-tb361.jpg",
-    "imageNote": "Official manufacturer Lenovo Idea Tab Plus TB361 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
+    "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19398/19398974.jpg",
+    "imageNote": "Clean Luna Grey Idea Tab Plus 12.1 model-family product photograph. Storage, accessories and connectivity vary by SKU.",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://store.lenovo.com/in/en/tb361zu-acc-12g-256glg-in-ons-pen-miid-zagf0150in-964.html",
     "verification": "13 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
     "priceVerification": "Expired source — quotation required",
-    "imageSource": "https://www.lenovo.com/us/en/p/tablets/android-tablets/idea-tab-series/lenovo-idea-tab-plus/zag70922us",
+    "imageSource": "https://www.bestbuy.ca/en-ca/product/lenovo-idea-tab-plus-12-1-128gb-android-15-tablet-with-mediatek-dimensity-6400-8-core-processor-exclusive-retail-partner/19398974",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Processor": {
@@ -22249,11 +22303,11 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "priceNote": "Brochure price valid through 2026-12-15; confirm current rate",
-    "image": "images/catalogue/family-lenovo-idea-tab-plus-tb361.jpg",
-    "imageNote": "Official manufacturer Lenovo Idea Tab Plus TB361 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
+    "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19398/19398974.jpg",
+    "imageNote": "Clean Luna Grey Idea Tab Plus 12.1 model-family product photograph. Storage, accessories and connectivity vary by SKU.",
     "subcategory": "Tablets",
     "priceVerification": "Expired source — quotation required",
-    "imageSource": "https://www.lenovo.com/us/en/p/tablets/android-tablets/idea-tab-series/lenovo-idea-tab-plus/zag70922us",
+    "imageSource": "https://www.bestbuy.ca/en-ca/product/lenovo-idea-tab-plus-12-1-128gb-android-15-tablet-with-mediatek-dimensity-6400-8-core-processor-exclusive-retail-partner/19398974",
     "verification": "11 specification fields supported by exact-model listings; remaining catalogue claims labelled separately.",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
@@ -22339,13 +22393,13 @@ window.MANO_CATALOGUE = [
     "expires": "2026-12-15",
     "offer": "Former cashback ₹4000",
     "priceNote": "Brochure price valid through 2026-12-15; confirm current rate",
-    "image": "images/catalogue/family-lenovo-idea-tab-plus-tb361.jpg",
-    "imageNote": "Official manufacturer Lenovo Idea Tab Plus TB361 model-family photograph. Cosmetic finish, configurations and accessories may vary by SKU.",
+    "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19398/19398974.jpg",
+    "imageNote": "Clean Luna Grey Idea Tab Plus 12.1 model-family product photograph. Storage, accessories and connectivity vary by SKU.",
     "subcategory": "Tablets",
     "manufacturerUrl": "https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-idea-tab-plus/zagf0168in",
     "verification": "10 specification fields supported by exact-model listings; remaining catalogue claims labelled separately.",
     "priceVerification": "Expired source — quotation required",
-    "imageSource": "https://www.lenovo.com/us/en/p/tablets/android-tablets/idea-tab-series/lenovo-idea-tab-plus/zag70922us",
+    "imageSource": "https://www.bestbuy.ca/en-ca/product/lenovo-idea-tab-plus-12-1-128gb-android-15-tablet-with-mediatek-dimensity-6400-8-core-processor-exclusive-retail-partner/19398974",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Processor": {
