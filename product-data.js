@@ -13266,6 +13266,15 @@ window.MANO_CATALOGUE = [
       "Accessories": "Backlit; Mica; no bag",
       "Software": "Windows 11 Home; MS Office H&S 2024",
       "Warranty": "1 year onsite"
+    },
+    "marketComparison": {
+      "brand": "HP",
+      "model": "16-AM0277TX",
+      "price": 181990,
+      "url": "https://www.flipkart.com/hp-omen-intel-core-7-240h-24-gb-1-tb-ssd-windows-11-home-8-gb-graphics-nvidia-geforce-rtx-5050-16-am0277tx-gaming-laptop/p/itm8240637ba90b5",
+      "retailer": "flipkart.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
     }
   },
   {
@@ -13274,23 +13283,23 @@ window.MANO_CATALOGUE = [
     "model": "Epson L130",
     "category": "Printers",
     "price": 10290,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print only",
+      "Functions": "Printer Only",
       "Print speed": "Up to 8.5 ipm black / 4.5 ipm colour",
       "Connectivity": "USB 2.0 Hi-Speed",
       "Duplex": "Manual",
       "Print resolution": "5760 x 1440 dpi",
       "Ink / toner yield": "4,000 Pages - Black",
-      "Warranty": "1 year or 15,000 prints, whichever comes first",
+      "Warranty": "15,000 Pages (Or) 1 Year",
       "Dimensions": "487 x 228 x 135 mm",
       "Paper size": "A4|A5|A6|B5|C6|DL"
     },
     "image": "images/catalogue/verified-click-epson-l130-0.png",
     "imageNote": "Official Epson L130 product photograph. Image is illustrative of the identified model or model family; specifications and included accessories follow the catalogue evidence.",
     "subcategory": "Colour EcoTank",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "verification": "9 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
     "manufacturerUrl": "https://mediaserver.goepson.com/ImConvServlet/imconv/2a5aa5df97e934b4597f937d21e47845a344b9fb/original?assetDescr=L130#page=4",
     "imageSource": "https://mediaserver.goepson.com/adaptivemedia/rendition?assetDescr=L130&clid=SAPDAM&id=d19c0fd181c869a4d17636e23c33d5bc5b222897&prclid=banner&prid=1200Wx1200H&vid=d19c0fd181c869a4d17636e23c33d5bc5b222897",
@@ -13345,7 +13354,18 @@ window.MANO_CATALOGUE = [
       "Scanning": "Not available",
       "Copying": "Not available"
     },
-    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/EcoTank-L130-Single-Function-InkTank-Printer/p/C11CE58501"
+    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/EcoTank-L130-Single-Function-InkTank-Printer/p/C11CE58501",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "L130",
+      "price": 9290,
+      "url": "https://asterprinters.com/product/epson-ecotank-l130-single-function-inktank-printer",
+      "retailer": "asterprinters.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
@@ -13353,17 +13373,17 @@ window.MANO_CATALOGUE = [
     "model": "Epson L3310",
     "category": "Printers",
     "price": 12690,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, scan, copy",
+      "Functions": "Printer,Scan,Copy",
       "Printing technology": "Inkjet",
       "Print speed": "ISO detail: 11 ipm black / 6 ipm colour; overview: 10 / 5 ipm (conflicting published figures)",
       "Connectivity": "Hi-Speed USB",
       "Duplex": "Simplex",
       "Print resolution": "5760 x 1440 dpi",
       "Ink / toner yield": "003 ink; 4,500 black / 7,500 composite colour pages",
-      "Warranty": "1 year or 50,000 prints, whichever comes first",
+      "Warranty": "50,000 Pages (Or) 1 Year",
       "Dimensions": "361 x 317 x 162 mm (Width x Depth x Height)",
       "Optical resolution": "1200 x 2400 dpi",
       "Scanner type": "Flatbed colour image scanner",
@@ -13376,7 +13396,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Colour EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L3310-A4-All-in-One-Ink-Tank-Printer/p/C11CL61505",
     "verification": "13 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -13444,7 +13464,18 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, scan, copy",
       "Warranty": "50,000 pages or 1 year"
     },
-    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L3310-A4-All-in-One-Ink-Tank-Printer/p/C11CL61505"
+    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L3310-A4-All-in-One-Ink-Tank-Printer/p/C11CL61505",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "L3310",
+      "price": 12499,
+      "url": "https://officeessentials.in/product/Epson-EcoTank-L3310-A4-All-in-One-Ink-Tank-Printer",
+      "retailer": "officeessentials.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
@@ -13625,17 +13656,17 @@ window.MANO_CATALOGUE = [
     "model": "L3350",
     "category": "Printers",
     "price": 14990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, scan, copy",
+      "Functions": "Print,Scan,Copy,Wifi",
       "Printing technology": "On-demand inkjet (Piezoelectric)",
       "Print speed": "Up to 11.0 ipm (Black) and 6.0 ipm (Colour) ISO 24734",
       "Connectivity": "Wi-Fi and Wi-Fi Direct Connectivity",
       "Duplex": "Simplex",
       "Print resolution": "5,760 x 1,440 dpi",
       "Ink / toner yield": "4,700 Pages - Black",
-      "Warranty": "Warranty | 1 Year or 50000 Pages whichever is earlier",
+      "Warranty": "50,000 Pages (Or) 1 Year",
       "Weight": "5.0 kg",
       "Dimensions": "361 x 317 x 162 mm (Width x Depth x Height)",
       "Optical resolution": "1200 x 2400 dpi",
@@ -13650,7 +13681,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Colour EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L3350-A4-Wi-Fi-All-in-One-Ink-Tank-Printer/p/C11CL62507",
     "verification": "15 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -13725,7 +13756,18 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, scan, copy, Wi-Fi",
       "Warranty": "30,000 pages or 1 year"
     },
-    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L3350-A4-Wi-Fi-All-in-One-Ink-Tank-Printer/p/C11CL62507"
+    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L3350-A4-Wi-Fi-All-in-One-Ink-Tank-Printer/p/C11CL62507",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "L3350",
+      "price": 15299,
+      "url": "https://officeessentials.in/product/epson-ecotank-l3350-wifi-ink-tank-printer",
+      "retailer": "officeessentials.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
@@ -13733,16 +13775,16 @@ window.MANO_CATALOGUE = [
     "model": "Epson L3560",
     "category": "Printers",
     "price": 17990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, scan, copy",
+      "Functions": "Print,Scan,Copy,Wifi,LCD Display,Support 300GSM",
       "Print speed": "Overview: up to 10.8 black / 5.5 colour ipm; up to 15 ppm in faster mode",
       "Connectivity": "Wi-Fi and Wi-Fi Direct Connectivity",
       "Duplex": "Manual",
       "Print resolution": "Detailed table: 5760 × 1440 dpi; overview: 4800 × 1200 dpi (confirm rating)",
       "Ink / toner yield": "4,300 pages/7,500 (Black / Colour)",
-      "Warranty": "Warranty | 2 Years or 50,000 Pages which ever is early",
+      "Warranty": "50,000 Pages (Or) 2 Years",
       "Dimensions": "375 x 347 x 179 mm (Width x Depth x Height)",
       "Optical resolution": "1200 x 2400 dpi",
       "Scanner type": "Flatbed colour image scanner",
@@ -13753,7 +13795,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Colour EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L3560-A4-Wi-Fi-All-in-One-Ink-Tank-Printer/p/C11CK58501",
     "verification": "11 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -13812,7 +13854,18 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, scan, copy, Wi-Fi, LCD display, supports 300 GSM",
       "Warranty": "50,000 pages or 2 years"
     },
-    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L3560-A4-Wi-Fi-All-in-One-Ink-Tank-Printer/p/C11CK58501"
+    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L3560-A4-Wi-Fi-All-in-One-Ink-Tank-Printer/p/C11CK58501",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "L3560",
+      "price": 16500,
+      "url": "https://asterprinters.com/product/epson-ecotank-l3560-a4-wi-fi-all-in-one-ink-tank-printer",
+      "retailer": "asterprinters.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
@@ -13820,15 +13873,15 @@ window.MANO_CATALOGUE = [
     "model": "Epson L4360",
     "category": "Printers",
     "price": 21990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, Scan, Copy",
+      "Functions": "Print,Scan,Copy,Wifi,Duplex",
       "Print speed": "First Page Out Time from Ready Mode (Black / Colour): Approx. 10 sec / 16 secISO Print Speed: ISO 24734, A4 Simplex (Black / Colour): Up to 10.5 ipm / 5.0 ipm",
       "Connectivity": "Wi-Fi & Wi-Fi Direct",
       "Duplex": "Automatic Duplex Printing",
       "Print resolution": "4,800 x 1,200 dpi",
-      "Warranty": "Warranty | 1 year or 50,000 pages",
+      "Warranty": "50,000 Pages (Or) 1 Year",
       "Dimensions": "375 x 347 x 187 mm (W x D X H)",
       "Optical resolution": "1200 x 2400 dpi",
       "Scanner type": "Flatbed colour image scanner",
@@ -13840,7 +13893,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Colour EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L4360-A4-Wi-Fi-Duplex-All-in-One-Ink-Tank-Printer/p/C11CL41506",
     "verification": "11 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -13897,7 +13950,18 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, scan, copy, Wi-Fi, duplex",
       "Warranty": "50,000 pages or 1 year"
     },
-    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L4360-A4-Wi-Fi-Duplex-All-in-One-Ink-Tank-Printer/p/C11CL41506"
+    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L4360-A4-Wi-Fi-Duplex-All-in-One-Ink-Tank-Printer/p/C11CL41506",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "L4360",
+      "price": 22499,
+      "url": "https://www.thechennaicomputers.com/product?id=1266",
+      "retailer": "thechennaicomputers.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
@@ -13905,15 +13969,15 @@ window.MANO_CATALOGUE = [
     "model": "Epson L5290",
     "category": "Printers",
     "price": 22490,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, Scan, Copy, Fax with ADF",
+      "Functions": "Print,Scan,Copy,Wifi,ADF,Fax,Ethernet",
       "Print speed": "Up to 10 black / 5 colour ipm",
       "Connectivity": "Wi-Fi and Wi-Fi Direct Connectivity",
       "ADF": "30 sheets",
       "Ink / toner yield": "4,500 black / 7,500 composite colour pages",
-      "Warranty": "1 year",
+      "Warranty": "30,000 Pages (Or) 1 Year",
       "Display": "1.44\" colour LCD",
       "Optical resolution": "1200 x 2400 dpi",
       "Scanner type": "Flatbed colour image scanner"
@@ -13924,7 +13988,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Colour EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L5290-A4-Wi-Fi-All-in-One-Ink-Tank-Printer-with-ADF/p/C11CJ65506",
     "verification": "9 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "imageSource": "https://www.epson.com.tr/yazicilar/ev/ecotank-l5290-c11cj65405",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
@@ -13976,7 +14040,18 @@ window.MANO_CATALOGUE = [
       "Printing technology": "Ink tank inkjet",
       "Borderless": "Up to 4R"
     },
-    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L5290-A4-Wi-Fi-All-in-One-Ink-Tank-Printer-with-ADF/p/C11CJ65506"
+    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L5290-A4-Wi-Fi-All-in-One-Ink-Tank-Printer-with-ADF/p/C11CJ65506",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "L5290",
+      "price": 20200,
+      "url": "https://asterprinters.com/product/epson-l5290-wi-fi-all-in-one-print-scan-copy-fax-with-adf-ink-tank-printer/",
+      "retailer": "asterprinters.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
@@ -13984,15 +14059,15 @@ window.MANO_CATALOGUE = [
     "model": "L5390",
     "category": "Printers",
     "price": 22490,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, Scan, Copy, Fax with ADF",
+      "Functions": "Print,Scan,Copy,Wifi,ADF,Fax,Ethernet",
       "Print speed": "Up to 10 black / 5 colour ipm",
       "Connectivity": "Wi-Fi and Wi-Fi Direct Connectivity",
       "ADF": "30 sheets",
       "Ink / toner yield": "4,700 black / 7,500 composite colour pages",
-      "Warranty": "1 Year Warranty",
+      "Warranty": "30,000 Pages (Or) 1 Year",
       "Optical resolution": "1200 x 2400 dpi",
       "Scanner type": "Flatbed colour image scanner"
     },
@@ -14003,7 +14078,7 @@ window.MANO_CATALOGUE = [
     "manufacturerUrl": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L5390-A4-Wi-Fi-All-in-One-Ink-Tank-Printer-with-ADF/p/C11CL59506",
     "verification": "8 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
     "imageSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L5390-A4-Wi-Fi-All-in-One-Ink-Tank-Printer-with-ADF/p/C11CL59506",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -14048,7 +14123,18 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, scan, copy, Wi-Fi, ADF, fax, Ethernet",
       "Warranty": "30,000 pages or 1 year"
     },
-    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L5390-A4-Wi-Fi-All-in-One-Ink-Tank-Printer-with-ADF/p/C11CL59506"
+    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L5390-A4-Wi-Fi-All-in-One-Ink-Tank-Printer-with-ADF/p/C11CL59506",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "L5390",
+      "price": 24350,
+      "url": "https://www.deltapage.com/shop/epson-l5390-color-multi-function-printer-18223",
+      "retailer": "deltapage.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
@@ -14056,15 +14142,15 @@ window.MANO_CATALOGUE = [
     "model": "Epson L6370",
     "category": "Printers",
     "price": 26990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, Scan, Copy with ADF",
+      "Functions": "Print,Scan,Copy,Wifi,Ethernet,Duplex,ADF",
       "Duplex": "Yes, Up to 7.0 ipm / 5.0 ipm (Black / Colour)",
       "ADF": "Simplex (Monochrome/Colour): Up to 5.0 ipm; Duplex (Monochrome/Colour): Up to 3.5 ipm",
       "Print resolution": "4,800 x 1,200 dpi",
       "Ink / toner yield": "8,500 pages/6,500 (Black / Colour)",
-      "Warranty": "Warranty | 1Year or 1,00,000 Pages which ever is early",
+      "Warranty": "1 Lakh Pages (Or) 1 Year",
       "Dimensions": "375 x 347 x 240 mm; Weight: 9.55 kg",
       "Optical resolution": "1200 x 2400 dpi",
       "Scanner type": "Flatbed colour image scanner",
@@ -14076,7 +14162,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Colour EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L6370-A4-Wi-Fi-Duplex-All-in-One-Ink-Tank-Printer/p/C11CL43502",
     "verification": "11 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -14133,24 +14219,35 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, scan, copy, Wi-Fi, ADF, Ethernet, duplex",
       "Warranty": "100,000 pages or 1 year"
     },
-    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L6370-A4-Wi-Fi-Duplex-All-in-One-Ink-Tank-Printer/p/C11CL43502"
+    "specificationSource": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L6370-A4-Wi-Fi-Duplex-All-in-One-Ink-Tank-Printer/p/C11CL43502",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "L6370",
+      "price": 28499,
+      "url": "https://www.printermall.in/product/epson-l6370-a4-wi-fi-duplex-print-scan-copy-lan",
+      "retailer": "printermall.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
     "name": "Epson L8050",
     "model": "Epson L8050",
     "category": "Printers",
-    "price": 24990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "price": 25490,
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print",
+      "Functions": "Print,Photo,Wifi,ID Tray (6 Color)",
       "Printing technology": "MicroPiezoPrinthead",
       "Print speed": "Enjoy superior quality photos made possible with 6-colour ink dyes, coupled with high print speed of up to 8.0 ipm (A4)",
       "Connectivity": "USB 2.0",
       "Duplex": "Automatic Duplex Printing | No",
       "Ink / toner yield": "4R photo yield up to 2,100 composite colour photos",
-      "Warranty": "1 year or 50,000 prints, whichever first",
+      "Warranty": "50,000 Pages (Or) 1 Year",
       "Weight": "6.0 kg",
       "Dimensions": "403 × 369 × 150 mm",
       "Paper tray": "Up to 100A4plain paper 80g/m² sheets; 20premium glossy photo sheets",
@@ -14161,7 +14258,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Photo Printer",
     "manufacturerUrl": "https://www.epson.co.in/For-Work/Printers/Photo-Printers/Epson-EcoTank-L8050-Ink-Tank-Photo-Printer/p/C11CK37504",
     "verification": "11 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -14219,24 +14316,35 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, photo, Wi-Fi, ID tray, 6 colours",
       "Warranty": "50,000 pages or 1 year"
     },
-    "specificationSource": "https://www.deltapage.com/shop/epson-l8050-color-ink-tank-photo-printer"
+    "specificationSource": "https://www.deltapage.com/shop/epson-l8050-color-ink-tank-photo-printer",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "L8050",
+      "price": 26950,
+      "url": "https://www.deltapage.com/shop/epson-l8050-color-ink-tank-photo-printer",
+      "retailer": "deltapage.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
     "name": "Epson L8180",
     "model": "Epson L8180",
     "category": "Printers",
-    "price": 47490,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "price": 48990,
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, Scan, Copy, Duplex",
+      "Functions": "A3 Print,Legal Scan,Legal Copy,A4 Duplex Print (6 Color)",
       "Print speed": "32 ppm (For Black & White and Colour Both)",
       "Connectivity": "Apple AirPrint, Ethernet, Wi-Fi Direct, Wi-Fi",
       "Duplex": "Yes (A4, plain paper)",
       "Print resolution": "5,760 x 1,440 DPI",
       "Ink / toner yield": "2,300 photos",
-      "Warranty": "Warranty | 1 year or 50,000 pages",
+      "Warranty": "30,000 Pages (Or) 1 Year",
       "Dimensions": "523 x 379 x 169 mm (Width x Depth x Height)",
       "Optical resolution": "1200 X 2400 dpi",
       "Scanner type": "Flatbed colour image scanner",
@@ -14248,7 +14356,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Photo Printer",
     "manufacturerUrl": "https://www.epson.co.in/For-Work/Printers/Photo-Printers/EcoTank-L8180-Multifunction-A3%2B-InkTank-Photo-Printer/p/C11CJ21502",
     "verification": "12 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -14309,29 +14417,31 @@ window.MANO_CATALOGUE = [
       "Configuration": "A3 print, legal scan, legal copy, A4 duplex print, 6 colours",
       "Warranty": "30,000 pages or 1 year"
     },
-    "specificationSource": "https://epsonshop.co.in/ecotank-l8180-multifunction-a3-inktank-photo-printer.html"
+    "specificationSource": "https://epsonshop.co.in/ecotank-l8180-multifunction-a3-inktank-photo-printer.html",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
   },
   {
     "brand": "Epson",
     "name": "Epson PM520",
     "model": "Epson PM520",
     "category": "Printers",
-    "price": 15990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "price": 16490,
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Single Function",
+      "Functions": "Photo Print Only",
       "Print speed": "up to 36 secs",
       "Connectivity": "Wi-Fi, Wi-Fi Direct, Epson Connect",
       "Paper size": "A5",
-      "Warranty": "1 year"
+      "Warranty": "1 Year"
     },
     "image": "https://mediaserver.goepson.com/adaptivemedia/rendition?assetDescr=PM-520-01&clid=SAPDAM&id=893e797ce76f5d0f8806df9c09be5743b572d5fd&prclid=banner&prid=1200Wx1200H&vid=893e797ce76f5d0f8806df9c09be5743b572d5fd",
     "imageNote": "Exact-model photograph from Epson India",
     "subcategory": "Photo Printer",
     "manufacturerUrl": "https://www.epson.co.in/c/Epson-PictureMate-PM520/s/SPT_C11CF36502",
     "verification": "4 specification fields supported by exact-model listings; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -14362,7 +14472,9 @@ window.MANO_CATALOGUE = [
       "Configuration": "Photo print only",
       "Warranty": "1 year"
     },
-    "specificationSource": "https://www.indiamart.com/proddetail/epson-picturemate-pm-520-photo-printer-2857778433862.html?smp_widget=1"
+    "specificationSource": "https://www.indiamart.com/proddetail/epson-picturemate-pm-520-photo-printer-2857778433862.html?smp_widget=1",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
   },
   {
     "brand": "Epson",
@@ -14370,15 +14482,15 @@ window.MANO_CATALOGUE = [
     "model": "Epson M1100",
     "category": "Printers",
     "price": 11790,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print",
+      "Functions": "Print only",
       "Print speed": "32 ppm draft / 15 ipm standard",
       "Connectivity": "USB 2.0",
       "Print resolution": "1140 x 720 dpi",
       "Ink / toner yield": "Up to 6,000 pages per bottle",
-      "Warranty": "3 years or 100,000 prints, whichever first",
+      "Warranty": "1 Lakh Pages (Or) 3Years",
       "Weight": "3.5 kg (same body as M1120)",
       "Dimensions": "375 mm x 267 mm x 161 mm",
       "Paper size": "A4|Envelopes: #10 (4.125 x 9.5\")|Letter"
@@ -14388,7 +14500,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Mono EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/EcoTank-M1100-Monochrome-InkTank-Printer/p/C11CG95504",
     "verification": "9 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -14438,7 +14550,9 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print only; list references M1120 Wi-Fi model + ₹700, but separate M1120 price is ₹12,790",
       "Warranty": "100,000 pages or 3 years"
     },
-    "specificationSource": "https://epsonshop.co.in/eco-tank-monochrome-m1100.html"
+    "specificationSource": "https://epsonshop.co.in/eco-tank-monochrome-m1100.html",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
   },
   {
     "brand": "Epson",
@@ -14446,15 +14560,15 @@ window.MANO_CATALOGUE = [
     "model": "Epson M1120",
     "category": "Printers",
     "price": 12790,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print",
+      "Functions": "Print Only,With Wifi",
       "Print speed": "Up to 32 ppm draft / 15 ipm ISO (A4)",
       "Connectivity": "Wi-Fi and Wi-Fi Direct Connectivity",
       "Print resolution": "1140 x 720 dpi",
       "Ink / toner yield": "6000 pages",
-      "Warranty": "3 years or 100,000 prints whichever comes first",
+      "Warranty": "1 Lakh Pages (Or) 3Years",
       "Weight": "3.5 kg",
       "Dimensions": "375 mm x 267 mm x 161 mm",
       "Paper size": "A4|Envelopes: #10 (4.125 x 9.5\")|Letter"
@@ -14464,7 +14578,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Mono EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/EcoTank-Monochrome-M1120-Wi-Fi-InkTank-Printer/p/C11CG96504",
     "verification": "9 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -14514,7 +14628,9 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print only; Wi-Fi",
       "Warranty": "100,000 pages or 3 years"
     },
-    "specificationSource": "https://epsonshop.co.in/ecotank-monochrome-m1120.html"
+    "specificationSource": "https://epsonshop.co.in/ecotank-monochrome-m1120.html",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
   },
   {
     "brand": "Epson",
@@ -14522,14 +14638,14 @@ window.MANO_CATALOGUE = [
     "model": "Epson M1050",
     "category": "Printers",
     "price": 12490,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Monochrome print",
+      "Functions": "Print,Wifi,Network",
       "Print speed": "18 ipm",
       "Connectivity": "Wi-Fi and Ethernet",
       "Ink / toner yield": "Up to 6,000 pages",
-      "Warranty": "1 year or 50,000 pages, whichever first",
+      "Warranty": "50,000 Pages (Or) 1 Year",
       "Weight": "3.4 kg",
       "Dimensions": "375mm x 347mm x 179mm",
       "Paper tray": "100 A4 sheets",
@@ -14540,7 +14656,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Mono EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/Epson-EcoTank-M1050-InkTank-Printer/p/C11CL01502",
     "verification": "9 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -14588,7 +14704,18 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, Wi-Fi, network",
       "Warranty": "50,000 pages or 1 year"
     },
-    "specificationSource": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/Epson-EcoTank-M1050-InkTank-Printer/p/C11CL01502"
+    "specificationSource": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/Epson-EcoTank-M1050-InkTank-Printer/p/C11CL01502",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "M1050",
+      "price": 13499,
+      "url": "https://www.thechennaicomputers.com/product?id=796",
+      "retailer": "thechennaicomputers.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
@@ -14596,14 +14723,14 @@ window.MANO_CATALOGUE = [
     "model": "Epson M2050",
     "category": "Printers",
     "price": 16990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Monochrome multifunction with ADF",
+      "Functions": "Print,Scan,Copy,Wifi,ADF,Network",
       "Print speed": "18 ipm",
       "Connectivity": "Wi-Fi, Wi-Fi Direct, Ethernet",
       "Ink / toner yield": "Up to 6,000 pages",
-      "Warranty": "1 year or 50,000 pages, whichever first",
+      "Warranty": "50,000 Pages (Or) 1 Year",
       "Weight": "5.0 kg",
       "Dimensions": "375mm x 347mm x 237mm",
       "Optical resolution": "1200 dpi",
@@ -14616,7 +14743,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Mono EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/Epson-EcoTank-M2050-InkTank-Multifunction-Printer/p/C11CL00502",
     "verification": "11 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -14672,7 +14799,18 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, scan, copy, Wi-Fi, ADF, network",
       "Warranty": "50,000 pages or 1 year"
     },
-    "specificationSource": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/Epson-EcoTank-M2050-InkTank-Multifunction-Printer/p/C11CL00502"
+    "specificationSource": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/Epson-EcoTank-M2050-InkTank-Multifunction-Printer/p/C11CL00502",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "M2050",
+      "price": 17999,
+      "url": "https://www.thechennaicomputers.com/product?id=795",
+      "retailer": "thechennaicomputers.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
@@ -14680,17 +14818,17 @@ window.MANO_CATALOGUE = [
     "model": "Epson M2110",
     "category": "Printers",
     "price": 16990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, scan, copy",
+      "Functions": "Print, scan, copy, Ethernet",
       "Printing technology": "Ink Tank",
       "Print speed": "Print speed up to 32pm (15ipm)",
       "Connectivity": "Network(Ethernet) enabled",
       "Duplex": "no",
       "Print resolution": "1440 x 720 dpi (with Variable-Sized Droplet Technology)",
       "Ink / toner yield": "6,000 pages",
-      "Warranty": "3 years warranty",
+      "Warranty": "1 Lakh Pages (Or) 3Years",
       "Display": "3.7 cm (1.44 inch) LCD",
       "Dimensions": "length: 37.5 cm, breadth: 26.7 cm, height: 16.1 cm",
       "Optical resolution": "1200 x 2400 dp",
@@ -14702,7 +14840,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Mono EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/EcoTank-Monochrome-M2110-All-in-One-InkTank-Printer-/p/C11CJ19502",
     "verification": "13 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -14770,7 +14908,9 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, scan, copy, LAN only (Ethernet); PDF also mentions M2120 Wi-Fi model",
       "Warranty": "100,000 pages or 3 years"
     },
-    "specificationSource": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/EcoTank-Monochrome-M2110-All-in-One-InkTank-Printer-/p/C11CJ19502"
+    "specificationSource": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/EcoTank-Monochrome-M2110-All-in-One-InkTank-Printer-/p/C11CJ19502",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
   },
   {
     "brand": "Epson",
@@ -14778,15 +14918,15 @@ window.MANO_CATALOGUE = [
     "model": "Epson M2140",
     "category": "Printers",
     "price": 18490,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, scan, copy",
+      "Functions": "Print,Scan,Copy,Duplex",
       "Printing technology": "Multi Function",
       "Print speed": "39 ppm draft / 20 ipm standard simplex",
       "Duplex": "Auto duplex printing",
       "Ink / toner yield": "Up to 6,000 pages per bottle",
-      "Warranty": "3 years or 1,00,000 pages (whichever is first)",
+      "Warranty": "1 Lakh Pages (Or) 3Years",
       "Dimensions": "375 mm x 347 mm x 302 mm",
       "Paper size": "8.5\" x 13\"|100 mm x 148 mm|195 mm x 270 mm|A4|A5|A6|B5|B6|C6|DL|Envelopes: #10 (4.125 x 9.5\")|Legal (8.5 x 14\")|Legal Size|Letter",
       "Optical resolution": "1200 × 2400 dpi"
@@ -14797,7 +14937,7 @@ window.MANO_CATALOGUE = [
     "manufacturerUrl": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/EcoTank-Monochrome-M2140-All-in-One-Duplex-InkTank-Printer-/p/C11CG27504",
     "verification": "9 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
     "imageSource": "https://epsonshop.co.in/ecotank-monochrome-m2140.html",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -14847,7 +14987,9 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, scan, copy, duplex",
       "Warranty": "100,000 pages or 3 years"
     },
-    "specificationSource": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/EcoTank-Monochrome-M2140-All-in-One-Duplex-InkTank-Printer-/p/C11CG27504"
+    "specificationSource": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/EcoTank-Monochrome-M2140-All-in-One-Duplex-InkTank-Printer-/p/C11CG27504",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
   },
   {
     "brand": "Epson",
@@ -14855,16 +14997,16 @@ window.MANO_CATALOGUE = [
     "model": "Epson M2170",
     "category": "Printers",
     "price": 20990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, scan, copy",
+      "Functions": "Print,Scan,Copy,Duplex,WiFi,Network",
       "Print speed": "Print speed up to 39ppm (20ipm)",
       "Connectivity": "WiFi, WiFi Direct, Ethernet",
       "Duplex": "Auto duplex printing",
       "Print resolution": "1200 x 2400 dpi (with Variable-Sized Droplet Technology)",
       "Ink / toner yield": "6,000 pages",
-      "Warranty": "3 years warranty",
+      "Warranty": "1 Lakh Pages (Or) 3Years",
       "Dimensions": "375 x 347 x 302 mm (Width x Depth x Height)",
       "Paper size": "8.5\" x 13\"|16K (195 x 270 mm)|A4|A5|A6|B5|B6|C6|DL|Envelopes: #10 (4.125 x 9.5\")|Hagaki (100 x 148 mm)|Indian-Legal (215 x 345 mm)|Legal Size|Letter",
       "Duplex / ADF": "Auto duplex printing"
@@ -14874,7 +15016,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Mono EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/EcoTank-Monochrome-M2170-All-in-One-Wi-Fi-Duplex-InkTank-Printer-/p/C11CH43502",
     "verification": "10 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -14927,7 +15069,18 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, scan, copy, duplex, Wi-Fi, network",
       "Warranty": "100,000 pages or 3 years"
     },
-    "specificationSource": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/EcoTank-Monochrome-M2170-All-in-One-Wi-Fi-Duplex-InkTank-Printer-/p/C11CH43502"
+    "specificationSource": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/EcoTank-Monochrome-M2170-All-in-One-Wi-Fi-Duplex-InkTank-Printer-/p/C11CH43502",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "M2170",
+      "price": 21599,
+      "url": "https://thechennaicomputers.com/product?id=1270",
+      "retailer": "thechennaicomputers.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
@@ -14935,10 +15088,10 @@ window.MANO_CATALOGUE = [
     "model": "Epson M3170",
     "category": "Printers",
     "price": 24990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, scan, copy, fax with ADF (Auto duplex printing)",
+      "Functions": "Print,Scan,Copy,ADF,Wifi,Duplex,Fax,Network",
       "Printing technology": "Print, Scan, Copy, Fax with ADF",
       "Print speed": "up to 39ppm (20ipm)",
       "Connectivity": "Wi-Fi and Wi-Fi Direct Connectivity",
@@ -14946,7 +15099,7 @@ window.MANO_CATALOGUE = [
       "ADF": "64 to 95 g/mPaper Capacity: 35 sheets of A4 paper",
       "Print resolution": "1200 x 2400 dpi (with Variable-Sized Droplet Technology)",
       "Ink / toner yield": "6000",
-      "Warranty": "3 years warranty",
+      "Warranty": "1 Lakh Pages (Or) 3Years",
       "Memory": "512 MB",
       "Weight": "7.3 kg",
       "Dimensions": "375 × 347 × 346 mm",
@@ -14961,7 +15114,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "Mono EcoTank",
     "manufacturerUrl": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/EcoTank-Monochrome-M3170-All-in-One-Duplex-Wi-Fi-InkTank-Printer-/p/C11CG92504",
     "verification": "17 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -15043,25 +15196,27 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, scan, copy, ADF, Wi-Fi, duplex, fax, network",
       "Warranty": "100,000 pages or 3 years"
     },
-    "specificationSource": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/EcoTank-Monochrome-M3170-All-in-One-Duplex-Wi-Fi-InkTank-Printer-/p/C11CG92504"
+    "specificationSource": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/EcoTank-Monochrome-M3170-All-in-One-Duplex-Wi-Fi-InkTank-Printer-/p/C11CG92504",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
   },
   {
     "brand": "Epson",
     "name": "Epson M15140",
     "model": "Epson M15140",
     "category": "Printers",
-    "price": 54990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "price": 55990,
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, Scan & Copy",
+      "Functions": "Black Only,Print,Scan,Copy,ADF,Wifi,Network,Duplex",
       "Printing technology": "Print, Scan & Copy with ADF",
       "Print speed": "Fast print speed of up to 25.0 ipm(A4,Simplex)",
       "Connectivity": "Wi-Fi, Wi-Fi Direct, Ethernet",
       "Duplex": "Automatic duplex printing",
       "Print resolution": "4800x1200 dpi",
       "Ink / toner yield": "Ultra-high page yield of 7000 pages (black)**",
-      "Warranty": "1 year from Epson",
+      "Warranty": "3,50,000 Pages (Or) 1 Year",
       "Weight": "22.95 kg",
       "Ports": "High Speed USB",
       "Optical resolution": "1200 x 2400 dpi",
@@ -15075,7 +15230,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "A3 Mono",
     "manufacturerUrl": "https://www.epson.co.in/EcoTank-Printers/Epson-EcoTank-M15140-A3-Wi-Fi-Duplex-All-in-One-Ink-Tank-Printer/p/C11CJ41502",
     "verification": "15 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -15149,18 +15304,29 @@ window.MANO_CATALOGUE = [
       "Configuration": "Black only; print, scan, copy, ADF, Wi-Fi, network, duplex",
       "Warranty": "350,000 pages or 1 year"
     },
-    "specificationSource": "https://www.moglix.com/epson-ecotank-m15140-a3-wi-fi-duplex-all-in-one-ink-tank-printer/mp/msnl5gl82vryk4"
+    "specificationSource": "https://www.moglix.com/epson-ecotank-m15140-a3-wi-fi-duplex-all-in-one-ink-tank-printer/mp/msnl5gl82vryk4",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "M15140",
+      "price": 54550,
+      "url": "https://www.gracecomputers.co.in/product-page/epson-ecotank-m15140-a3-wi-fi-duplex-all-in-one-ink-tank-printer",
+      "retailer": "gracecomputers.co.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
     "name": "Epson M15180",
     "model": "Epson M15180",
     "category": "Printers",
-    "price": 69990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "price": 70990,
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, Scan, Copy, Fax",
+      "Functions": "Black only, print, scan, copy, ADF, Wi-Fi, network, duplex, fax",
       "Printing technology": "PrecisionCore Inkjet",
       "Print speed": "Up to 25 ipm simplex; manufacturer overview says 21 ipm duplex and detailed description 16 ipm duplex (confirm rating)",
       "Connectivity": "Wi-Fi, Wi-Fi Direct, Ethernet",
@@ -15168,7 +15334,7 @@ window.MANO_CATALOGUE = [
       "ADF": "50 sheets at 80 gsm",
       "Print resolution": "4800 x 2400 dpi",
       "Ink / toner yield": "Up to 7,500 black pages",
-      "Warranty": "3 years or 350,000 pages",
+      "Warranty": "3,50,000 Pages (Or) 3 Year",
       "Optical resolution": "1200 x 2400 dpi",
       "Scanner type": "Flatbed colour image scanner"
     },
@@ -15178,7 +15344,7 @@ window.MANO_CATALOGUE = [
     "manufacturerUrl": "https://www.epson.co.in/EcoTank-Printers/Epson-EcoTank-Monochrome-M15180-A3-Wi-Fi-Duplex-Multi-Function-Ink-Tank-Printer/p/C11CJ41507",
     "verification": "11 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
     "imageSource": "https://download-center.epson.com/softwares/?device_id=M15180+Series&os=MAC106-108&region=GB",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -15238,31 +15404,43 @@ window.MANO_CATALOGUE = [
       "Configuration": "Black only; print, scan, copy, ADF, Wi-Fi, network, duplex, fax",
       "Warranty": "350,000 pages or 3 years"
     },
-    "specificationSource": "https://www.cmplstore.com/epson-ecotank-monochrome-m15180-a3-wi-fi-duplex-multi-function-ink-tank-printer/B0-B15L-SSN3.html"
+    "specificationSource": "https://www.cmplstore.com/epson-ecotank-monochrome-m15180-a3-wi-fi-duplex-multi-function-ink-tank-printer/B0-B15L-SSN3.html",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "M15180",
+      "price": 67400,
+      "url": "https://ltonlinestore.com/epson-m15180-a3-wi-fi-duplex-multi-function-ink-tank-printer",
+      "retailer": "ltonlinestore.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
     "name": "Epson L11050",
     "model": "Epson L11050",
     "category": "Printers",
-    "price": 32490,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "price": 32990,
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
       "Print speed": "Up to 15 ipm A4; up to 3 ipm A3 colour",
       "Ink / toner yield": "Up to 7,000 colour pages",
-      "Warranty": "1 year or 50,000 pages, whichever first",
+      "Warranty": "50,000 Pages (Or) 1 Year",
       "Weight": "6.4kg",
       "Dimensions": "498mm x 358mm x 165mm",
       "Paper tray": "* *",
-      "Paper size": "Up to A3+"
+      "Paper size": "Up to A3+",
+      "Functions": "4 Color Print Only"
     },
     "image": "https://mediaserver.goepson.com/adaptivemedia/rendition?assetDescr=STD_front_02&clid=SAPDAM&id=1f75d28424cb6832a485c2065000a7c59ddf0300&prclid=banner&prid=1200Wx1200H&vid=1f75d28424cb6832a485c2065000a7c59ddf0300",
     "imageNote": "Exact model matched on official Epson website",
     "subcategory": "A3 Colour",
     "manufacturerUrl": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/Epson-EcoTank-L11050-InkTank-A3%2B-Printer/p/C11CK39503",
     "verification": "7 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Print speed": {
@@ -15302,23 +15480,34 @@ window.MANO_CATALOGUE = [
       "Configuration": "4-colour print only",
       "Warranty": "50,000 pages or 1 year"
     },
-    "specificationSource": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/Epson-EcoTank-L11050-InkTank-A3%2B-Printer/p/C11CK39503"
+    "specificationSource": "https://www.epson.co.in/Ink-Tank/Ink-Tank-System-Printers/Epson-EcoTank-L11050-InkTank-A3%2B-Printer/p/C11CK39503",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "L11050",
+      "price": 32999,
+      "url": "https://varietyinfotech.com/product/epson-ecotank-l11050-inktank-a3-printer/",
+      "retailer": "varietyinfotech.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
     "name": "Epson L18050",
     "model": "Epson L18050",
     "category": "Printers",
-    "price": 47490,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "price": 47990,
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print",
+      "Functions": "6 Color Print Only",
       "Print speed": "8.0 ipm",
       "Connectivity": "Connectivity | USB 2.0 Hi-Speed, Email Print, Epson iPrint",
       "Print resolution": "5760 x 1440 dpi",
       "Ink / toner yield": "Ultra-high page yield of 2,100 pages (colour)",
-      "Warranty": "Warranty | One Year or 50,000 pages whichever is earlier",
+      "Warranty": "50,000 Pages (Or) 1 Year",
       "Dimensions": "523 x 369 x 150 mm",
       "Paper size": "A3+,A3, US B, 11x14in, Legal, A4, Letter, 8x10in, 5x7in, 4x6in, 16:9 Wide, 3.5x5in, User Defined (89x127 to 329x2000mm) , Plain Paper : 64-90g/m2[g/m2] & PGPP :102-300g/m2[g/m2]"
     },
@@ -15327,7 +15516,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "A3 Colour",
     "manufacturerUrl": "https://www.epson.co.in/For-Work/Printers/Photo-Printers/Epson-EcoTank-L18050-A3-Ink-Tank-Photo-Printer/p/C11CK38503",
     "verification": "8 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -15372,25 +15561,36 @@ window.MANO_CATALOGUE = [
       "Configuration": "6-colour print only",
       "Warranty": "50,000 pages or 1 year"
     },
-    "specificationSource": "https://epsonshop.co.in/ecotank-l18050.html"
+    "specificationSource": "https://epsonshop.co.in/ecotank-l18050.html",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "L18050",
+      "price": 53600,
+      "url": "https://www.deltapage.com/shop/epson-l18050-color-ink-tank-photo-printer",
+      "retailer": "deltapage.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
     "name": "Epson L14150",
     "model": "Epson L14150",
     "category": "Printers",
-    "price": 39990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "price": 40990,
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, Scan, Copy, Fax with ADF",
+      "Functions": "Print up to A3, flatbed legal scan, copy, ADF, duplex, Wi-Fi, network, fax",
       "Print speed": "of up to 17.0 ipm",
       "Connectivity": "Wi-Fi, Wi-Fi Direct",
       "Duplex": "Automatic duplex printing",
       "ADF": "35 sheets",
       "Print resolution": "4800 x 1200 dpi",
       "Ink / toner yield": "Ultra-high page yield of 7,500 pages (black) and 6,000 pages (colour)",
-      "Warranty": "Warranty | 1 year or 100,000 Pages whichever is earlier",
+      "Warranty": "1 Lakh (Or) 1 Year",
       "Dimensions": "length:49.8 cm, breadth: 35.8 cm, height: 24.5 cm",
       "Optical resolution": "1200 x 2400 dpi",
       "Scanner type": "Flatbed colour image scanner",
@@ -15402,7 +15602,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "A3 Colour",
     "manufacturerUrl": "https://www.epson.co.in/For-Home/Printers/EcoTank-Printers/Epson-EcoTank-L14150-A3%2B-Wi-Fi-Duplex-Wide-Format-All-in-One-Ink-Tank-Printer/p/C11CH96503",
     "verification": "13 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -15467,18 +15667,29 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print up to A3; legal flatbed scan, copy, ADF, duplex, Wi-Fi, network, fax",
       "Warranty": "100,000 pages or 1 year"
     },
-    "specificationSource": "https://epsonshop.co.in/ecotank-l14150-all-in-one-inktank-printer.html"
+    "specificationSource": "https://epsonshop.co.in/ecotank-l14150-all-in-one-inktank-printer.html",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "L14150",
+      "price": 40990,
+      "url": "https://asterprinters.com/product/epson-ecotank-l14150-a3-wi-fi-duplex-all-in-one-inktank-printer-wide-format-multifunction-printer",
+      "retailer": "asterprinters.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
     "name": "Epson L15150",
     "model": "Epson L15150",
     "category": "Printers",
-    "price": 76490,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "price": 78990,
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, Scan, Copy, Fax with ADF",
+      "Functions": "Print, scan, copy, ADF, duplex, Wi-Fi, network, fax; 25 ppm black, 12 ppm colour",
       "Printing technology": "A3+ Colour Ink Tank Multifunction Printer",
       "Print speed": "Print speed of up to 25.0 ipm(Black) / 12.0 ipm(Colour)",
       "Connectivity": "Wi-Fi, Wi-Fi Direct, Ethernet",
@@ -15486,7 +15697,7 @@ window.MANO_CATALOGUE = [
       "ADF": "50 sheets",
       "Print resolution": "4800 x 2400 dpi",
       "Ink / toner yield": "Ultra-high page yield of 7,500 pages (black) and 6,000 pages (colour)",
-      "Warranty": "Warranty | 1 year or 200,000 Pages whichever is earlier",
+      "Warranty": "2 Lakh (Or) 1 Year",
       "Weight": "28.00kg",
       "Dimensions": "length: 51.5 cm, breadth: 50 cm, height: 35 cm",
       "Optical resolution": "1200 x 2400 dpi",
@@ -15500,7 +15711,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "A3 Colour",
     "manufacturerUrl": "https://www.epson.co.in/EcoTank-Printers/Epson-EcoTank-L15150-A3-Wi-Fi-Duplex-All-in-One-Ink-Tank-Printer/p/C11CH72503",
     "verification": "16 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -15579,25 +15790,27 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, scan, copy, ADF, duplex, Wi-Fi, network, fax; ISO black 25 ipm, colour 12 ipm",
       "Warranty": "200,000 pages or 1 year"
     },
-    "specificationSource": "https://epsonshop.co.in/ecotank-l15150-all-in-one-inktank-printer.html"
+    "specificationSource": "https://epsonshop.co.in/ecotank-l15150-all-in-one-inktank-printer.html",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
   },
   {
     "brand": "Epson",
     "name": "Epson L15160",
     "model": "Epson L15160",
     "category": "Printers",
-    "price": 84990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "price": 87490,
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
-      "Functions": "Print, Scan, Copy, Fax with ADF",
+      "Functions": "Print, scan, copy, ADF, duplex, Wi-Fi, network, fax; 25 ppm black and colour",
       "Print speed": "Fast colour print speed of up to 25.0 ipm(Simplex)",
       "Connectivity": "Wi-Fi, Wi-Fi Direct, Ethernet",
       "Duplex": "Automatic duplex printing",
       "ADF": "50 sheets",
       "Print resolution": "4800 x 2400 dpi",
       "Ink / toner yield": "Ultra-high page yield of 7,500 pages (black) and 6,000 pages (colour)",
-      "Warranty": "Warranty | 1 year or 200,000 Pages whichever is earlier",
+      "Warranty": "2 Lakh (Or) 1 Year",
       "Memory": "Total RAM size: 1024 MB",
       "Dimensions": "length: 51.5 cm, breadth: 50 cm, height: 35 cm",
       "Optical resolution": "1200 x 2400 dpi",
@@ -15610,7 +15823,7 @@ window.MANO_CATALOGUE = [
     "subcategory": "A3 Colour",
     "manufacturerUrl": "https://www.epson.co.in/EcoTank-Printers/Epson-EcoTank-L15160-A3-Wi-Fi-Duplex-All-in-One-Ink-Tank-Printer/p/C11CH71502",
     "verification": "14 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Functions": {
@@ -15679,7 +15892,9 @@ window.MANO_CATALOGUE = [
       "Configuration": "Print, scan, copy, ADF, duplex, Wi-Fi, network, fax; ISO black 25 ipm, colour 25 ipm",
       "Warranty": "200,000 pages or 1 year"
     },
-    "specificationSource": "https://epsonshop.co.in/ecotank-l15160-all-in-one-inktank-printer.html"
+    "specificationSource": "https://epsonshop.co.in/ecotank-l15160-all-in-one-inktank-printer.html",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
   },
   {
     "brand": "Epson",
@@ -15687,25 +15902,26 @@ window.MANO_CATALOGUE = [
     "model": "Epson L15180",
     "category": "Printers",
     "price": 102990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
       "Print speed": "Print speed of up to 25.0 ipm (simplex)",
       "Connectivity": "Wi-Fi, Wi-Fi Direct, Ethernet",
       "Duplex": "Automatic duplex printing up to A3 size",
       "ADF": "50 sheets",
       "Ink / toner yield": "Ultra-high page yield of 7,500 pages (black) and 6,000 pages (colour)",
-      "Warranty": "1 Year Warranty",
+      "Warranty": "2 Lakh (Or) 3 Year",
       "Optical resolution": "1200 x 2400 dpi",
       "Scanner type": "Flatbed colour image scanner",
-      "Paper tray": "50"
+      "Paper tray": "50",
+      "Functions": "Print, scan, copy, ADF, duplex, Wi-Fi, network, fax, AirPrint; 25 ppm black and colour"
     },
     "image": "images/catalogue/family-epson-l15180.jpg",
     "imageNote": "Official manufacturer product photograph, matched to model; local configuration or included accessories may vary.",
     "subcategory": "A3 Colour",
     "manufacturerUrl": "https://www.epson.co.in/EcoTank-Printers/Epson-EcoTank-L15180-A3-Wi-Fi-Duplex-Multi-Function-Ink-Tank-Printer/p/C11CH71507",
     "verification": "9 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "imageSource": "https://www.epson.ae/printers/home/ecotank-pro-l15180-c11ch71407by",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
@@ -15758,7 +15974,18 @@ window.MANO_CATALOGUE = [
       "Printing technology": "Heat-Free inkjet, four-colour pigment ink",
       "Paper size": "A3+ simplex; up to A3 automatic duplex"
     },
-    "specificationSource": "https://www.epson.co.in/EcoTank-Printers/Epson-EcoTank-L15180-A3-Wi-Fi-Duplex-Multi-Function-Ink-Tank-Printer/p/C11CH71507"
+    "specificationSource": "https://www.epson.co.in/EcoTank-Printers/Epson-EcoTank-L15180-A3-Wi-Fi-Duplex-Multi-Function-Ink-Tank-Printer/p/C11CH71507",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "L15180",
+      "price": 95996,
+      "url": "https://www.rj-quantum.com/products/epson-ecotank-l15180-ink-tank-printer",
+      "retailer": "rj-quantum.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
@@ -15766,8 +15993,8 @@ window.MANO_CATALOGUE = [
     "model": "Epson V39 II",
     "category": "Scanners",
     "price": 5700,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
       "Scanner type": "Flatbed colour image scanner",
       "Optical resolution": "4,800 dpi x 4,800 dpi",
@@ -15775,12 +16002,13 @@ window.MANO_CATALOGUE = [
       "Weight": "3069 g",
       "Dimensions": "36.4 × 24.9 × 3.9 cm",
       "Accessories": "Scanner | USB Cable | Setup Guide",
-      "Warranty": "1 year"
+      "Warranty": "1 Year",
+      "Functions": "Epson V39 II Scanner A4 Basic"
     },
     "image": "https://mediaserver.goepson.com/adaptivemedia/rendition?assetDescr=FY22_SCN_V39II_02Photo&clid=SAPDAM&id=e381a1e16d14618eb2c208abe70e26c894553c9a&prclid=banner&prid=1200Wx1200H&vid=e381a1e16d14618eb2c208abe70e26c894553c9a",
     "imageNote": "Exact model matched on official Epson website",
     "subcategory": "Scanner",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "verification": "6 specification fields supported by exact-model listings; remaining catalogue claims labelled separately.",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
@@ -15821,7 +16049,18 @@ window.MANO_CATALOGUE = [
       "Configuration": "A4 basic scanner (listed as V39 Basic / V39 II)",
       "Warranty": "1 year"
     },
-    "specificationSource": "https://www.itcareonline.com/product/epson-scanner-perfection-color-v-39-ii/"
+    "specificationSource": "https://www.itcareonline.com/product/epson-scanner-perfection-color-v-39-ii/",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "V39 II",
+      "price": 5280,
+      "url": "https://ltonlinestore.com/epson-perfection-v39-ll-flatbed-color-scanner",
+      "retailer": "ltonlinestore.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
@@ -15829,24 +16068,25 @@ window.MANO_CATALOGUE = [
     "model": "Epson DS-1730",
     "category": "Scanners",
     "price": 24490,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
       "Scanner type": "A4 flatbed + duplex ADF",
       "Scan speed": "30 PPM / 60 IPM",
       "Optical resolution": "ADF 600 dpi; flatbed 1200 dpi",
       "ADF": "60 sheets",
       "Connectivity": "USB 2.0",
-      "Warranty": "1 Year",
+      "Warranty": "1 Year Warranty",
       "Weight": "4.8 kg",
-      "Dimensions": "425 × 351 × 135 mm"
+      "Dimensions": "425 × 351 × 135 mm",
+      "Functions": "Document Scanner-Spec Visit Epson Site"
     },
     "image": "https://mediaserver.goepson.com/ImConvServlet/imconv/4c16a303969698d651fbe4f154cbc33ea184a5e7/1200Wx1200H?assetDescr=DS-1730_left-autofeed_690x460%402x&hybrisId=B2C&use=banner",
     "imageNote": "Exact-model photograph from Epson",
     "subcategory": "Scanner",
     "manufacturerUrl": "https://www.epson.co.in/Scanners/Document-Scanners/Epson-DS-1730-Flatbed-Color-Duplex-Document-Scanner-with-Auto-Document-Feeder/p/B11B273502",
     "verification": "8 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Scanner type": {
@@ -15890,7 +16130,9 @@ window.MANO_CATALOGUE = [
     "unconfirmedCatalogueDetails": {
       "Configuration": "Document scanner; detailed specifications not provided in the price list"
     },
-    "specificationSource": "https://www.epson.co.in/Scanners/Document-Scanners/Epson-DS-1730-Flatbed-Color-Duplex-Document-Scanner-with-Auto-Document-Feeder/p/B11B273502"
+    "specificationSource": "https://www.epson.co.in/Scanners/Document-Scanners/Epson-DS-1730-Flatbed-Color-Duplex-Document-Scanner-with-Auto-Document-Feeder/p/B11B273502",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
   },
   {
     "brand": "Epson",
@@ -15898,8 +16140,8 @@ window.MANO_CATALOGUE = [
     "model": "Epson DS-530 II",
     "category": "Scanners",
     "price": 32490,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
       "Scanner type": "Sheet-fed",
       "Scan speed": "35 ppm / 70 ipm",
@@ -15907,15 +16149,16 @@ window.MANO_CATALOGUE = [
       "Duplex": "Automatic duplex scanning",
       "ADF": "Up to 50 sheets",
       "Connectivity": "USB: SuperSpeed USB 3.2 gen 1",
-      "Warranty": "1 Year Epson India Warranty",
+      "Warranty": "1 Year Warranty",
       "Ports": "USB: SuperSpeed USB 3.2 gen 1",
       "Accessories": "DS-530 II Color Document Scanner, Start Here poster, SuperSpeed USB cable, AC adapter and power cable",
-      "Paper size": "Letter"
+      "Paper size": "Letter",
+      "Functions": "Document Scanner-Spec Visit Epson Site"
     },
     "image": "https://mediaserver.goepson.com/adaptivemedia/rendition?assetDescr=DS-530-II_headon-paper_690x460&clid=SAPDAM&id=ec3be920b18a8d66dc7eee434bafcf3c5d255412&prclid=banner&prid=1200Wx1200H&vid=ec3be920b18a8d66dc7eee434bafcf3c5d255412",
     "imageNote": "Exact model matched on official Epson website",
     "subcategory": "Scanner",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "verification": "10 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
@@ -15972,7 +16215,18 @@ window.MANO_CATALOGUE = [
       "Configuration": "Document scanner; detailed specifications not provided in the price list",
       "Warranty": "1 year"
     },
-    "specificationSource": "https://aadinathperipherals.com/product/epson-ds-530-ii-document-scanner/"
+    "specificationSource": "https://aadinathperipherals.com/product/epson-ds-530-ii-document-scanner/",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "DS-530 II",
+      "price": 32900,
+      "url": "https://ltonlinestore.com/epson-ds-530-ii-color-duplex-document-scanner",
+      "retailer": "ltonlinestore.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Epson",
@@ -15980,21 +16234,22 @@ window.MANO_CATALOGUE = [
     "model": "Epson DS-7500",
     "category": "Scanners",
     "price": 72990,
-    "priceNote": "November 2026 reference price — confirm today's price",
-    "source": "epson.html",
+    "priceNote": "Mano January 2027 customer price list",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
     "specs": {
       "Scanner type": "Flatbed with duplex ADF",
       "Optical resolution": "Flatbed 1200 × 1200 dpi; ADF 600 × 600 dpi",
       "ADF": "100 sheets",
       "Connectivity": "USB 2.0",
-      "Warranty": "1 Year Limited Warranty From Epson Company"
+      "Warranty": "1 Year Warranty",
+      "Functions": "Document Scanner-Spec Visit Epson Site"
     },
     "image": "https://mediaserver.goepson.com/ImConvServlet/imconv/aefc808330ae0d01e54c23c0a10754c8c843dd8b/1200Wx1200H?assetDescr=DS_7500_LT_ANG_CLSD_SAMP&hybrisId=B2C&use=banner",
     "imageNote": "Exact model photograph from Epson India",
     "subcategory": "Scanner",
     "manufacturerUrl": "https://www.epson.co.in/Scanners/Document-Scanners/Epson-WorkForce-DS-7500-Flatbed-Document-Scanner-with-Duplex-ADF/p/B11B205502",
     "verification": "5 specification fields supported by manufacturer and/or exact-model references; remaining catalogue claims labelled separately.",
-    "priceVerification": "Historical source price — current quotation required",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
     "specificationCheckedOn": "2026-12-30",
     "specFieldSources": {
       "Scanner type": {
@@ -16028,7 +16283,18 @@ window.MANO_CATALOGUE = [
       "Configuration": "Document scanner; detailed specifications not provided in the price list",
       "Warranty": "1 year"
     },
-    "specificationSource": "https://www.epson.co.in/Scanners/Document-Scanners/Epson-WorkForce-DS-7500-Flatbed-Document-Scanner-with-Duplex-ADF/p/B11B205502"
+    "specificationSource": "https://www.epson.co.in/Scanners/Document-Scanners/Epson-WorkForce-DS-7500-Flatbed-Document-Scanner-with-Duplex-ADF/p/B11B205502",
+    "priceDate": "2027-01-01",
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "DS-7500",
+      "price": 70200,
+      "url": "https://ltonlinestore.com/epson-workforce-ds-7500-flatbed-document-scanner-duplex-adf",
+      "retailer": "ltonlinestore.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Brother",
@@ -19563,6 +19829,15 @@ window.MANO_CATALOGUE = [
       "Accessories": "Backlit; Mica; bag",
       "Software": "Windows 11 Home; MS Office H&S 2024",
       "Warranty": "1 year onsite"
+    },
+    "marketComparison": {
+      "brand": "HP",
+      "model": "15-FA2554TX",
+      "price": 117599,
+      "url": "https://shop.vijaydigital.in/p/2412/hp-victus-15-fa2554tx-intel-core-5-210h-rtx-3050-gaming-laptop-24-gb-ram-512-gb-ssd-windows-11-home-15-6-inch-fhd-144hz-ips-performance-blue-15-fa2554tx",
+      "retailer": "shop.vijaydigital.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
     }
   },
   {
@@ -19817,7 +20092,16 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11 Home; MS Office H&S 2024+365",
       "Warranty": "1 year onsite"
     },
-    "specificationSource": "https://www.hpshowroominchennai.in/Hp-Victus-15-fb3120AX-AMD-Ryzen-7-16GB-RAM-Laptop.html"
+    "specificationSource": "https://www.hpshowroominchennai.in/Hp-Victus-15-fb3120AX-AMD-Ryzen-7-16GB-RAM-Laptop.html",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "15-FB3120AX",
+      "price": 90575,
+      "url": "https://sysmantech.com/product/hp-victus-15-fb3120ax-gaming-laptop-smt-455215151454080a",
+      "retailer": "sysmantech.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "HP",
@@ -20115,7 +20399,16 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11 Home; MS Office H&S 2024+365",
       "Warranty": "1 year onsite"
     },
-    "specificationSource": "https://www.showroominchennai.com/HP-Victus-15-fb3118AX-AMD-R7-Processor-Gaming-Laptop.html"
+    "specificationSource": "https://www.showroominchennai.com/HP-Victus-15-fb3118AX-AMD-R7-Processor-Gaming-Laptop.html",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "15-FB3118AX",
+      "price": 134200,
+      "url": "https://www.sysmantech.com/product/hp-victus-15-fb3118ax-laptop",
+      "retailer": "sysmantech.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "HP",
@@ -20255,6 +20548,15 @@ window.MANO_CATALOGUE = [
       "Accessories": "Backlit; Mica; no bag",
       "Software": "Windows 11 Home; MS Office H&S 2024",
       "Warranty": "1 year onsite"
+    },
+    "marketComparison": {
+      "brand": "HP",
+      "model": "15-FA2495TX",
+      "price": 122990,
+      "url": "https://www.myg.in/laptop-desktops/hp/hp-victus-gaming-laptop-intel-core-i7-13650hx-24-gb-512-gb-silver-15-fa2495tx/",
+      "retailer": "myg.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
     }
   },
   {
@@ -21235,7 +21537,16 @@ window.MANO_CATALOGUE = [
     "unconfirmedCatalogueDetails": {},
     "specificationSource": "https://consumerarena.in/specifications/lenovo-loq-tower-17iax10-core-7-245hx-rtx-3050-91ay007tin-specifications/",
     "priceDate": "2026-12-30",
-    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Lenovo",
+      "model": "91AY007TIN",
+      "price": 151990,
+      "url": "https://www.karthikcomputers.com/products/lenovo-loq-tower-17iax10-91ay007tin-gaming-desktop",
+      "retailer": "karthikcomputers.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Lenovo",
@@ -21311,7 +21622,16 @@ window.MANO_CATALOGUE = [
     "unconfirmedCatalogueDetails": {},
     "specificationSource": "https://navkaragencies.in/products/lenovo-gaming-desktop-loq-tower-17l-core-ultra-7-251hx-16gb-512gb-rtx-5060-91ay0",
     "priceDate": "2026-12-30",
-    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Lenovo",
+      "model": "91AY0079IN",
+      "price": 194990,
+      "url": "https://www.placewellretail.com/lenovo-loq-tower-17iax10-91ay0079in-siliguri-gangtok",
+      "retailer": "placewellretail.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "Lenovo",
@@ -22623,7 +22943,16 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11 Home; MS Office H&S 2024",
       "Accessories": "Silver; backpack"
     },
-    "specificationSource": "https://uniquec.com/product/hp-15-fd0883tu-d0nz5pa/"
+    "specificationSource": "https://uniquec.com/product/hp-15-fd0883tu-d0nz5pa/",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "15-FD0883TU",
+      "price": 61990,
+      "url": "https://sysmantech.com/product/hp-15-fd0883tu-laptop",
+      "retailer": "sysmantech.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "HP",
@@ -22769,7 +23098,16 @@ window.MANO_CATALOGUE = [
       "Accessories": "Backlit keyboard; silver; backpack",
       "Warranty": "1 year onsite"
     },
-    "specificationSource": "https://1.www.flipkart.com/hp-15-amd-ryzen-5-quad-core-7520u-8-gb-512-gb-ssd-windows-11-home-15-fc0805au-thin-light-laptop/p/itm044828973e180?ov_redirect=true&spotlightTagId=default_TrendingId_6bo%2Fb5g"
+    "specificationSource": "https://1.www.flipkart.com/hp-15-amd-ryzen-5-quad-core-7520u-8-gb-512-gb-ssd-windows-11-home-15-fc0805au-thin-light-laptop/p/itm044828973e180?ov_redirect=true&spotlightTagId=default_TrendingId_6bo%2Fb5g",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "15-FC0805AU",
+      "price": 65990,
+      "url": "https://jpcomputersindia.in/collections/all/hp",
+      "retailer": "jpcomputersindia.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "HP",
@@ -22925,7 +23263,16 @@ window.MANO_CATALOGUE = [
       "Accessories": "Backlit keyboard; silver; backpack",
       "Warranty": "1 year onsite"
     },
-    "specificationSource": "https://www.flipkart.com/hp-15s-amd-ryzen-5-quad-core-7520u-16-gb-512-gb-ssd-windows-11-home-15-fc0030au-15-fc0690au-thin-light-laptop/p/itm6ce58d3e95838"
+    "specificationSource": "https://www.flipkart.com/hp-15s-amd-ryzen-5-quad-core-7520u-16-gb-512-gb-ssd-windows-11-home-15-fc0030au-15-fc0690au-thin-light-laptop/p/itm6ce58d3e95838",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "15-FC0690AU",
+      "price": 74599,
+      "url": "https://shop.vijaydigital.in/p/2414/hp-15-fc0690au-amd-ryzen-5-7520u-laptop-16-gb-ram-512-gb-ssd-windows-11-home-15-6-inch-fhd-natural-silver-15-fc0690au",
+      "retailer": "shop.vijaydigital.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "HP",
@@ -23074,7 +23421,16 @@ window.MANO_CATALOGUE = [
       "Accessories": "Backlit; silver; bag",
       "Warranty": "1 year onsite"
     },
-    "specificationSource": "https://www.flipkart.com/hp-15-amd-ryzen-7-octa-core-7730u-16-gb-512-gb-ssd-windows-11-home-15-fc0761au-thin-light-laptop/p/itm61f1a7157aecd?affid=trezuvo_in"
+    "specificationSource": "https://www.flipkart.com/hp-15-amd-ryzen-7-octa-core-7730u-16-gb-512-gb-ssd-windows-11-home-15-fc0761au-thin-light-laptop/p/itm61f1a7157aecd?affid=trezuvo_in",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "15-FC0761AU",
+      "price": 88490,
+      "url": "https://jpcomputersindia.in/collections/all/hp",
+      "retailer": "jpcomputersindia.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "HP",
@@ -23357,7 +23713,16 @@ window.MANO_CATALOGUE = [
       "Accessories": "Backlit keyboard; silver; backpack",
       "Warranty": "1 year onsite"
     },
-    "specificationSource": "https://1.www.flipkart.com/hp-15-i5-14th-gen-intel-core-5-120u-24-gb-512-gb-ssd-windows-11-home-15-fd0262tu-thin-light-laptop/p/itm027a3317f4ff9?ov_redirect=true&q=premium+laptops"
+    "specificationSource": "https://1.www.flipkart.com/hp-15-i5-14th-gen-intel-core-5-120u-24-gb-512-gb-ssd-windows-11-home-15-fd0262tu-thin-light-laptop/p/itm027a3317f4ff9?ov_redirect=true&q=premium+laptops",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "15-FD0262TU",
+      "price": 85990,
+      "url": "https://jpcomputersindia.in/products/hp-15-15-fd0262tu-core-5-120u-24gb-ram-512gb-ssd-3",
+      "retailer": "jpcomputersindia.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "HP",
@@ -23499,7 +23864,16 @@ window.MANO_CATALOGUE = [
       "Accessories": "Backlit keyboard; silver; backpack",
       "Warranty": "1 year onsite"
     },
-    "specificationSource": "https://gbssystems.in/products/hp-ai-15-fd2345tu-intel-core-ultra-5-225u-24gb-ram-512gb-ssd-windows-11-ms-office-2024-15-6-fhd-ips-300nits-display-silver-d36cdpa-1-year-warranty-laptop"
+    "specificationSource": "https://gbssystems.in/products/hp-ai-15-fd2345tu-intel-core-ultra-5-225u-24gb-ram-512gb-ssd-windows-11-ms-office-2024-15-6-fhd-ips-300nits-display-silver-d36cdpa-1-year-warranty-laptop",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "15-FD2345TU",
+      "price": 91990,
+      "url": "https://poorvika.com/hp-15-intel-core-ultra-5-225u-windows-11-home-laptop-15-fd2345tu-natural-silver-24gb-512gb/p",
+      "retailer": "poorvika.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "HP",
@@ -23651,7 +24025,16 @@ window.MANO_CATALOGUE = [
       "Software": "Windows 11 Home; MS Office H&S 2024",
       "Warranty": "1 year onsite"
     },
-    "specificationSource": "https://www.hp.com/in-en/shop/products/laptops/victus-gaming-laptop-15-fa2303tx-c2jq3pa-acj"
+    "specificationSource": "https://www.hp.com/in-en/shop/products/laptops/victus-gaming-laptop-15-fa2303tx-c2jq3pa-acj",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "15-FA2303TX",
+      "price": 99999,
+      "url": "https://ecom.myitworld.com/hp-victus-gaming-laptop-15-fa2303tx",
+      "retailer": "ecom.myitworld.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
   },
   {
     "brand": "HP",
@@ -23797,6 +24180,1206 @@ window.MANO_CATALOGUE = [
       "Accessories": "Backlit; Mica; no bag; no DVD",
       "Software": "Windows 11 Home; MS Office H&S 2024",
       "Warranty": "1 year onsite"
+    },
+    "marketComparison": {
+      "brand": "HP",
+      "model": "15-FA2315TX",
+      "price": 113490,
+      "url": "https://jpcomputersindia.in/products/hp-victus-15-fa2315tx-i5-14450hx-24gb-ram-512gb-ssd-6gb-rtx-3050",
+      "retailer": "jpcomputersindia.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "G1010",
+    "name": "Canon G1010 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 9190,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print Only",
+      "Warranty": "15,000 pages / 1 Year"
+    },
+    "mrp": 10795,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "G1010",
+      "price": 9095,
+      "url": "https://aadinathperipheral.com/product/canon-pixma-g1010-ink-tank-printer/",
+      "retailer": "aadinathperipheral.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "G2012",
+    "name": "Canon G2012 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 12290,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy (Additional 2 Blk Ink)",
+      "Warranty": "15,000 pages / 1 Year"
+    },
+    "mrp": 14095,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "G2012",
+      "price": 12499,
+      "url": "https://officeessentials.in/product/canon-pixma-g2012-colour-ink-tank-printer",
+      "retailer": "officeessentials.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "G3012",
+    "name": "Canon G3012 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 14690,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Wifi (Additional 2 Blk Ink)",
+      "Warranty": "15,000 pages / 1 Year"
+    },
+    "mrp": 17595,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "G3012",
+      "price": 14499,
+      "url": "https://officeessentials.in/product/canon-pixma-g3012-colour-wifi-ink-tank-printer",
+      "retailer": "officeessentials.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "G2770",
+    "name": "Canon G2770 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 13190,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy, with LCD Display",
+      "Warranty": "30,000 pages / 2 Years"
+    },
+    "mrp": 15840,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "G2770",
+      "price": 14168,
+      "url": "https://www.emergingsolutions.in/product/canon-g2770-all-in-one-ink-tank-printer-for-home-and-small-office-es-187",
+      "retailer": "emergingsolutions.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "G3770",
+    "name": "Canon G3770 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 16490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Wifi with LCD Display",
+      "Warranty": "30,000 pages / 2 Years"
+    },
+    "mrp": 20270,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "G3770",
+      "price": 15199,
+      "url": "https://www.reliancedigital.in/product/canon-pixma-ink-tank-all-in-one-printer-g3770-black-with-print-scan-copy-wi-fi-with-windows-mac-support-mo9zmi-10043046",
+      "retailer": "reliancedigital.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "G3780",
+    "name": "Canon G3780 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 18790,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Wifi,Duplex",
+      "Warranty": "30,000 pages / 2 Years"
+    },
+    "mrp": 23095,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "Canon",
+    "model": "G4780",
+    "name": "Canon G4780 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 20990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Wifi,Duplex,ADF",
+      "Warranty": "30,000 pages / 2 Years"
+    },
+    "mrp": 29495,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "Canon",
+    "model": "G6070",
+    "name": "Canon G6070 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 21990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Wifi,Duplex,Network",
+      "Warranty": "30,000 pages / 1 Year"
+    },
+    "mrp": 29495,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "Canon",
+    "model": "GX1070",
+    "name": "Canon GX1070 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 21490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print, scan, copy, Wi-Fi, duplex, network, 6.8 cm touch display",
+      "Warranty": "50,000 pages /1Year"
+    },
+    "mrp": 29340,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "Canon",
+    "model": "GX4070",
+    "name": "Canon GX4070 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 25490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print, scan, copy, Wi-Fi, duplex, ADF, network, fax, 6.7 cm touch display",
+      "Warranty": "1 Lakh / 2Years"
+    },
+    "mrp": 54800,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "Canon",
+    "model": "GX6170",
+    "name": "Canon GX6170 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 28990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,ADF,Network,Wifi,Duplex",
+      "Warranty": "1 Lakh / 3Years"
+    },
+    "mrp": 44376,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "GX6170",
+      "price": 27999,
+      "url": "https://www.thechennaicomputers.com/product?id=1261",
+      "retailer": "thechennaicomputers.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "GX7170",
+    "name": "Canon GX7170 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 41990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,DADF,Network,Wifi,Duplex",
+      "Warranty": "1 Lakh / 3Years"
+    },
+    "mrp": 63975,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "GX7170",
+      "price": 41999,
+      "url": "https://www.thechennaicomputers.com/product?id=1262",
+      "retailer": "thechennaicomputers.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "G570",
+    "name": "Canon G570 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 17990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print Only,Direct Wifi,Direct Camera (6 Color)",
+      "Warranty": "15,000 pages/1 Yr"
+    },
+    "mrp": 21795,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "G570",
+      "price": 18350,
+      "url": "https://aadinathperipheral.com/product/canon-pixma-g570-photo-ink-tank-printer/",
+      "retailer": "aadinathperipheral.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "G670",
+    "name": "Canon G670 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 20990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Wifi,Direct Camera (6 Color)",
+      "Warranty": "15,000 pages/1 Yr"
+    },
+    "mrp": 27195,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "Canon",
+    "model": "GM2070",
+    "name": "Canon GM2070 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 13790,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Duplex,Wifi,Network (Color -741)",
+      "Warranty": "30,000 pages /1Year"
+    },
+    "mrp": 15785,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "Canon",
+    "model": "GM4070",
+    "name": "Canon GM4070 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 16790,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Wifi,Duplex,ADF,Network (Color -741)",
+      "Warranty": "30,000 pages /1 Year"
+    },
+    "mrp": 20995,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "Canon",
+    "model": "LBP6030B",
+    "name": "Canon LBP6030B Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 11990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print Only (Toner 925)",
+      "Warranty": "1 Year"
+    },
+    "mrp": 12995,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "LBP6030B",
+      "price": 12100,
+      "url": "https://shop.in.canon/imageclass-lbp6030b.html",
+      "retailer": "shop.in.canon",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "LBP6030W",
+    "name": "Canon LBP6030W Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 13990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print Only & Wifi Support Need Router (Toner 925)",
+      "Warranty": "1 Year"
+    },
+    "mrp": 13995,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "LBP6030W",
+      "price": 13499,
+      "url": "https://officeessentials.in/product/canon-imageclass-lbp6030w-wireless-laser-printer",
+      "retailer": "officeessentials.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "LBP171DN",
+    "name": "Canon LBP171DN Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 19990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Duplex,Network (Toner 072)-New",
+      "Warranty": "2 Year"
+    },
+    "mrp": 24955,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "LBP171DN",
+      "price": 19920,
+      "url": "https://aadinathperipheral.com/product/canon-lbp171dn-laser-printer/",
+      "retailer": "aadinathperipheral.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "LBP172DW",
+    "name": "Canon LBP172DW Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 21490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Wifi,Duplex (Toner 072)-New",
+      "Warranty": "2 Year"
+    },
+    "mrp": 26695,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "LBP172DW",
+      "price": 19800,
+      "url": "https://www.suninfotechindia.com/product-page/canon-imageclasslbp172dw",
+      "retailer": "suninfotechindia.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "MF3010",
+    "name": "Canon MF3010 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 17990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy(Toner925)",
+      "Warranty": "1 Year"
+    },
+    "mrp": 20695,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "Canon",
+    "model": "MF271DN",
+    "name": "Canon MF271DN Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 19990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Duplex,Network(Toner071)",
+      "Warranty": "1 Year"
+    },
+    "mrp": 28895,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "MF271DN",
+      "price": 20499,
+      "url": "https://officeessentials.in/product/canon-imageclass-mf271dn-multifunction-laser-printer",
+      "retailer": "officeessentials.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "MF272DW",
+    "name": "Canon MF272DW Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 21990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Duplex,Wifi Network(Toner071)",
+      "Warranty": "1 Year"
+    },
+    "mrp": 32695,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "MF272DW",
+      "price": 22499,
+      "url": "https://officeessentials.in/product/canon-imageclass-mf272dw-multifunction-wireless-laser-printer",
+      "retailer": "officeessentials.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "MF274DN",
+    "name": "Canon MF274DN Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 23990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,,Duplex,Network,ADF (071)-New",
+      "Warranty": "1 Year"
+    },
+    "mrp": 32995,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "Canon",
+    "model": "MF284DW",
+    "name": "Canon MF284DW Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 26490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Duplex,Wifi Network ADF(Toner272)",
+      "Warranty": "2 Years White Color"
+    },
+    "mrp": 36665,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Canon",
+      "model": "MF284DW",
+      "price": 25499,
+      "url": "https://officeessentials.in/product/canon-imageclass-mf284dw-multifunction-wireless-laser-printer",
+      "retailer": "officeessentials.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "Canon",
+    "model": "MF275DW",
+    "name": "Canon MF275DW Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 29490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Duplex,Wifi Network ADF(Toner275)",
+      "Warranty": "1 Year"
+    },
+    "mrp": 36795,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "Canon",
+    "model": "LIDE300",
+    "name": "Canon LIDE300 Scanner",
+    "category": "Scanners",
+    "subcategory": "Scanners",
+    "price": null,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Catalogue price pending confirmation",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Listed offer exceeds supplied MRP; ask for confirmed price",
+    "specs": {
+      "Functions": "Scan Resolution 2400x2400 DPI Scan Size A4,Scan to PDF,JPG,TIFF,PNG",
+      "Warranty": "1 Year"
+    },
+    "mrp": 5295,
+    "submittedPrice": 5490
+  },
+  {
+    "brand": "Canon",
+    "model": "LIDE400",
+    "name": "Canon LIDE400 Scanner",
+    "category": "Scanners",
+    "subcategory": "Scanners",
+    "price": 6790,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Scan Resolution 4800x4800 DPI Scan Size A4Scan to PDF,JPG,TIFF,PNG",
+      "Warranty": "1 Year"
+    },
+    "mrp": 6795,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "Canon",
+    "model": "DR-C225II",
+    "name": "Canon DR-C225II Scanner",
+    "category": "Scanners",
+    "subcategory": "Scanners",
+    "price": 27490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Canon Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "FD Cap ADF:30 Sheets;Speed S25PPM;D50IPM;150-600dpi;ScansixeA4/LTR",
+      "Warranty": "1 Year"
+    },
+    "mrp": 33500,
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "Epson",
+    "model": "L3313",
+    "name": "Epson L3313 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 12690,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Printer,Scan,Copy",
+      "Warranty": "50,000 Pages (Or) 1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "Epson",
+    "model": "L6460",
+    "name": "Epson L6460 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 27490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "Epson Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Wifi,Ethernet,Duplex,ADF",
+      "Warranty": "1 Lakh Pages (Or) 1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "Epson",
+      "model": "L6460",
+      "price": 27000,
+      "url": "https://www.sunnyentps.in/product/epson-ecotank-l6460-a4-wi-fi-colour-ink-tank-multifunction-printer-print-scan-copy-auto-duplex-35-sheet-adf-ethernet-lan-usb-24-colour-touchscreen-white",
+      "retailer": "sunnyentps.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "HP",
+    "model": "525",
+    "name": "HP Smart Tank 525",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 11990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy, Warranty: 1Yr/30000 Pages",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "525",
+      "price": 11900,
+      "url": "https://www.laptopstoreindia.com/product/hp-525-smart-tank-printer",
+      "retailer": "laptopstoreindia.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "HP",
+    "model": "524",
+    "name": "HP Smart Tank 524",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 12790,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy Warranty: 2Yrs/30000 Pages",
+      "Warranty": "2Years"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "524",
+      "price": 11150,
+      "url": "https://ltonlinestore.in/hp-smart-tank-524-all-in-one-printer",
+      "retailer": "ltonlinestore.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "HP",
+    "model": "584",
+    "name": "HP Smart Tank 584",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 15790,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Wifi, Warranty: 2Yrs/30000 Pages",
+      "Warranty": "2Years"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "584",
+      "price": 15800,
+      "url": "https://www.laptopstoreindia.com/product/hp-smart-tank-584-all-in-one-printer",
+      "retailer": "laptopstoreindia.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "HP",
+    "model": "675",
+    "name": "HP Smart Tank 675",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 21490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Wifi,Duplex,1 Yr/30000 Pages",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "675",
+      "price": 21999,
+      "url": "https://www.hp.com/in-en/shop/products/printers/hp-smart-tank-675-all-in-one-28c12a-acj",
+      "retailer": "hp.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "HP",
+    "model": "750",
+    "name": "HP Smart Tank 750",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 26490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print, scan, copy, Wi-Fi, ADF, duplex, network",
+      "Warranty": "1 Yr/30K Pages"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "750",
+      "price": 26299,
+      "url": "https://bbnow.bigbasket.com/pd/1200049716/hp-smart-tank-750-all-in-one-wi-fi-inkjet-printer-with-automatic-ink-sensor-auto-duplex-printing-black/?nc=l3category&t_pos_item=21&t_pos_sec=1&t_s=HP%2520Smart%2520Tank%2520750%2520All%2520in%2520One%2520Wi-Fi%2520Inkjet%2520Printer%2520with%2520Automatic%2520Ink%2520Sensor%2520%2528Auto%2520Duplex%2520Printing%252C%2520Black%2529",
+      "retailer": "bbnow.bigbasket.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "HP",
+    "model": "1008A",
+    "name": "HP 1008A Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 11790,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print Only(Toner 166A)",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "HP",
+    "model": "1008W",
+    "name": "HP 1008W Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 13790,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Wifi Print Only(Toner 166A)",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "1008W",
+      "price": 13999,
+      "url": "https://www.hp.com/in-en/shop/products/printers/hp-laser-1008w-714z9a-acj",
+      "retailer": "hp.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "HP",
+    "model": "P1108",
+    "name": "HP P1108 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 15290,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print Only(Toner 88A)",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "HP",
+    "model": "M208DW",
+    "name": "HP M208DW Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 14990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Duplex,Wifi,Print Only",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "HP",
+    "model": "M303D",
+    "name": "HP M303D Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 15490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Duplex,Print Only",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "M303D",
+      "price": 14600,
+      "url": "https://mdcomputers.in/product/hp-printer-laser-303d-a58wca?order=DESC&page=493&sort=p.model",
+      "retailer": "mdcomputers.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "HP",
+    "model": "M126a Plus",
+    "name": "HP M126a Plus Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 19490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,(Toner 88A)",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "HP",
+    "model": "M126nw Plus",
+    "name": "HP M126nw Plus Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 23490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Network,Wifi(Toner 88A)",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "HP",
+    "model": "M323D",
+    "name": "HP M323D Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 20490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Duplex",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "M323D",
+      "price": 20344,
+      "url": "https://www.sysmantech.com/product/hp-laser-mfp-323d-printer",
+      "retailer": "sysmantech.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "HP",
+    "model": "M323DNW",
+    "name": "HP M323DNW Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 22990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Duplex,Network,Wifi",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "HP",
+    "model": "M323SDNW",
+    "name": "HP M323SDNW Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 24990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Duplex,Network,Wifi,ADF",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "HP",
+    "model": "MF178NW",
+    "name": "HP MF178NW Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 36490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Network,Wifi",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "MF178NW",
+      "price": 32735,
+      "url": "https://tonerland.in/catalogue.php?id=61",
+      "retailer": "tonerland.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "HP",
+    "model": "P4104dw A4",
+    "name": "HP P4104dw A4 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 33990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Duplex,ADF,Wifi,Network (Toner 152A)",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "HP",
+    "model": "M438N-A3",
+    "name": "HP M438N-A3 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 45990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Network (Toner Model 335x )",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "M438N-A3",
+      "price": 34000,
+      "url": "https://tonerland.in/catalogue.php?id=264",
+      "retailer": "tonerland.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "HP",
+    "model": "M438DN-A3",
+    "name": "HP M438DN-A3 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 48990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Duplex,Network (Toner Model 335x )",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "M438DN-A3",
+      "price": 38500,
+      "url": "https://tonerland.in/catalogue.php?id=263",
+      "retailer": "tonerland.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "HP",
+    "model": "M438NDA-A3",
+    "name": "HP M438NDA-A3 Printer",
+    "category": "Printers",
+    "subcategory": "Printers",
+    "price": 60990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "Print,Scan,Copy,Duplex,Network,ADF (TonerModel 335x )",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability"
+  },
+  {
+    "brand": "HP",
+    "model": "SJ 2000",
+    "name": "HP SJ 2000 Scanner",
+    "category": "Scanners",
+    "subcategory": "Scanners",
+    "price": 27490,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "HP Scanjet Pro 2000 S2",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "SJ 2000",
+      "price": 22419,
+      "url": "https://tonerland.in/catalogue.php?id=119",
+      "retailer": "tonerland.in",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
+    }
+  },
+  {
+    "brand": "HP",
+    "model": "SJ 3000",
+    "name": "HP SJ 3000 Scanner",
+    "category": "Scanners",
+    "subcategory": "Scanners",
+    "price": 34990,
+    "priceDate": "2027-01-01",
+    "priceVerification": "Latest supplied customer price list — January 2027 (1 Jan 2027)",
+    "source": "HP Printer January 2027 Customer Price List (1 Jan 2027)",
+    "priceNote": "Mano January 2027 customer price list",
+    "specs": {
+      "Functions": "HP Scanjet Pro 3000 S4",
+      "Warranty": "1 Year"
+    },
+    "offer": "New Year & Pongal 2027 offer — confirm validity and final availability",
+    "marketComparison": {
+      "brand": "HP",
+      "model": "SJ 3000",
+      "price": 35401,
+      "url": "https://www.hp.com/in-en/shop/products/printers/hp-scanjet-pro-3000-s4-sheet-feed-scanner-6fw07a-acj",
+      "retailer": "hp.com",
+      "checked": "2027-01-01",
+      "validThrough": "2027-01-08"
     }
   }
 ];
